@@ -1,0 +1,270 @@
+{
+  "address_components": [
+    {
+      "long_name": "Angle Avenue Echouhada et",
+      "short_name": "",
+      "types": []
+    },
+    {
+      "long_name": "Rue du Temple",
+      "short_name": "Rue du Temple",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Marrakech",
+      "short_name": "Marrakech",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakech",
+      "short_name": "Marrakech",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakech-Safi",
+      "short_name": "Marrakech-Safi",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "40000",
+      "short_name": "40000",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "Angle Avenue Echouhada et, <span class=\"street-address\">Rue du Temple</span>, <span class=\"locality\">Marrakech</span> <span class=\"postal-code\">40000</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "dine_in": true,
+  "formatted_address": "Angle Avenue Echouhada et, Rue du Temple, Marrakech 40000, Morocco",
+  "formatted_phone_number": "05244-24100",
+  "geometry": {
+    "location": {
+      "lat": 31.6222874,
+      "lng": -8.0012547
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 31.6236890302915,
+        "lng": -7.999778319708496
+      },
+      "southwest": {
+        "lat": 31.6209910697085,
+        "lng": -8.002476280291502
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 5244-24100",
+  "name": "MySky | Rooftop Lounge Restaurant - Bar",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0200"
+        },
+        "open": {
+          "day": 0,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0200"
+        },
+        "open": {
+          "day": 1,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0200"
+        },
+        "open": {
+          "day": 2,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0200"
+        },
+        "open": {
+          "day": 3,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0200"
+        },
+        "open": {
+          "day": 4,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0200"
+        },
+        "open": {
+          "day": 5,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0200"
+        },
+        "open": {
+          "day": 6,
+          "time": "1800"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 6:00 PM – 2:00 AM",
+      "Tuesday: 6:00 PM – 2:00 AM",
+      "Wednesday: 6:00 PM – 2:00 AM",
+      "Thursday: 6:00 PM – 2:00 AM",
+      "Friday: 6:00 PM – 2:00 AM",
+      "Saturday: 6:00 PM – 2:00 AM",
+      "Sunday: 6:00 PM – 2:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/105110133922588867970\">Sharon De Hooghe</a>"
+      ],
+      "photo_reference": "ATKogpe-bFAmIHVoQthlhIoYve4lGJG-J9Phc0cMyKD96jFmuSRxdqk4YT6FZDUo8bLkMxhEfwMV34POl9HIKvBspOLdNOFbQOm5szdSgc_SCrNpb-lwAyrHZK2PBZeASsfPiPLsF8utPuyA4rh-HHSu8rFM7eEz1klw6ybNB0sW8fyATO1tJFQDmwVbNMMEkt-U6hWgoiwlzjIVkshRkD0s9TRp6WroOqovka_-X3Mo9uOQihsjIgaqZxTjoX53b1O4yYbVnc_widlkyXkqDSJWrDtyqfyTIZBpaXqBrdT-hLa0CJH6SqLM7pp2P4FzDxjSBbqZGrNar7IZBBcPUPnjNVgnS6pvXF8ZBsFYrAxAkWeG3T00ksFFUiYT1LasiGBjRQ1-t-nzjlkXu9nhGd9qhslxNBHfNg3cmW-oT3rkDh_G-Grt",
+      "width": 3024
+    },
+    {
+      "height": 3201,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116429087384275169152\">MySky | Rooftop Lounge Restaurant - Bar</a>"
+      ],
+      "photo_reference": "ATKogpc0scSb8gyMHvwsq2b5FgArI5K23df8RBJFbJvScw47oVpH8HeP2L4tupaQSUk7d8bNMj9SmcePMGaaFGspHHYYd8YFwAzemF6AZ1jlYj01OWVT5c5cUzLCFSjFRoRZyc18Pgm4YhE9Xwt9SG4Qja_0ScDEZYB4ZQvt3ODFFlQGfU1Rk_AUwgnvqTCFmWNGSmvi1ER_DQBzwB-gnqVaaFFKFZRP9tmXmuKHF6Ic-5OMbsVKHTkNxVg31TbDCOz3fpS_vQbqcSv_sQKlxYIVlv-ERQefzKWXAnNFONu2946qzg",
+      "width": 4800
+    },
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113585591699989925412\">Tainá Dutra Nakano</a>"
+      ],
+      "photo_reference": "ATKogpeUFkqtslftJVOq9mgmPR41fkBgWk33bgx2VqiptvqqsJcm0r5HDSAHfU6Hc4KU437TjL7H5HdX5Qgx_cvkYyqeHHyet0NdiVNTgsNNlc__7lKAMl473GxI1xWAHzPNw9DiiM-J9rrh9lCkHboByFVA7FK8gdAek3PD6RqjTYDMX7B62hXjCjl6vmLdQkfbKtLg_5JdkQajj0LBTjM6T2J25mY30grpwEfEPFmRh9N_7JhSB2eP26Mw_WoW4SQhnC9-hMelnyyoreSiDaYzGp6kLRyTCU1ZagQf2o2iwTgUrKxRODdKHQxE_9qcZLFdF-vHKkJmuIufNlMAuMeaxTqusKSPlaZnYYBfbHwkjhM-Sl4wPJWxdL5O2qRqEvuWGULuFqG2EhrRKqpuM-71cJmFAnOzxNUOiefTmVPNd0DQums",
+      "width": 4032
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112287786181705241708\">Алексей Златолинский</a>"
+      ],
+      "photo_reference": "ATKogpfh4nb-Q6Coe2EnaWq3q1YEZxTC7mvUoTBgh2z9l52UyJhTutfptaX1M5qsjZfXsoge5J3WxDSD2ddA0UpFPLPExRFJGfodQkh2aF0VLs5Bn3x7qHijuzJB1VCSfkeWySJGtHQXw8ddmwoDgmr5mimWTibVDbheJH1Rjmp26nyeiTFRhLSdujQfMuXnEBSVr5U3SDOgPDW_AzqMw7jOeMyIy3rUAqLE_A5ytAK32dXzIVsMqZqy7TM6rzGteWauD5mbb-B80rr3P2qa4J9mUz0DyyV5Fv3gqQKXAcb2kPYCXo1wWp8DrpqSiz7vbcBTBjJ0nf7UKaiycNE4vZfK8h0oA7wfC5gscRYhCPCRUNfSUc75jdJGx6iJIb6oWwq3qg8BOx9C_F1TqSR98BIEK5r3RxZWwIWl4nS0098egGTDuQ",
+      "width": 3024
+    },
+    {
+      "height": 2268,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100344641068251913843\">Luis Moreira</a>"
+      ],
+      "photo_reference": "ATKogpcC884tMoRLw4BOjTFRjB6kgxixr0DD9RWVXfn8E0kF1FFLQAl1pLj5c5Gxgh3tT7wNcLmbtP661EYNRN6KGL8nJMDY3SbpfGESHAxBhBvHO4ySa9PLj2DDnxakhzc5-jGS_IbXGYIqG0tLshVxQjwIIxrV9_VwVegDBhAeuu8c64GqQTOtem2DM9xPbM5Q-sUXxr96uScuHOkgQuiFm5hHY6p1WqgCg2iJeTkdFJ8gVPDRRwvzLeuKptEIctQijBhNx-wYKrMzBedOpK3wDQOE4PTtvPekx_fAJpdno50DTndyn82G6TZUbOgjH8ZjFKxwVF_JRXcz2OSGtCrSA3s6RRud72SdDeNz6WaCHnKJTJroSmEWhDfOyWRVrWLVT5EqJQdt69fNoHNbdH4stqMQePgQAdOCXD77TGbalwdm9jE",
+      "width": 4032
+    },
+    {
+      "height": 3201,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116429087384275169152\">MySky | Rooftop Lounge Restaurant - Bar</a>"
+      ],
+      "photo_reference": "ATKogpe99s1VbjqDZ_1DnchVxDpaX0YWc2VEdNIAfnae6krS0ML8UC6m0nj_Cg92T7b7NelaTuW38YI31rqeFd2N-1hqJ8B25aCf4PRdN1qqqiVVY_GvueVINd0MD1g4TTNIbmzaIvl062sOq3-l5uzZpQbSGJvHwQ_IQLcDWWNwm8WmLrI0XQLLlidx3LhdI6buxU7uIFCit6QH6zt0Turhk28bsWGF6HTaSknblGwARvIYdqBNOVcc5Cjb-lkGRLtpSfrsN01nyjHyj1QSnbKFto0O92CvNUWrHCi2IPVafmjuXQ",
+      "width": 4800
+    },
+    {
+      "height": 3201,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116429087384275169152\">MySky | Rooftop Lounge Restaurant - Bar</a>"
+      ],
+      "photo_reference": "ATKogpdoQKn1RAvWcNvgBdKtyqCMNv39nnhNnat5zzXfQQM04SB64gskv2TXCtTcT0B1frfrKMFYcMV1xSrHiJfyat-8SdVYujtKxA_P5OiStZFK_eTuHjLdkj4kD5n10CfIZNIj4ese6EgWiP8dht-gejgbV9JYiOYpvbrViBPaUt73jxgNp8FIwy_IEOQeZbYMA9vS3v8-khBkJxiEZC2E2Zoj25hqgR-e758I5J365nVJ8TOIiS_1B5H3C5YK65KEVa2BEKzlRDGGQpZQgFuRXcxYLOg4M6Y3bA9bKMJHnOjrpg",
+      "width": 4800
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101295450298421571210\">Marie Mobaya</a>"
+      ],
+      "photo_reference": "ATKogpfxMv4AeAx4VNRwZzAn8D1wCT0I3GxLWdUNLLtcjECYuEXcNTUD4rEnRbFjoHsvT0x7NulnHxFOfLe4crad23pzI-cNvPdO3xegbDVbqD1KyNSEkNg_hI_t6cGc0HOlMeK6cIp9I2IQOCTadB_uZpeIpHE2nu3Gy3rAMM9TLL_hmCXnGiKCQHi_DZgPpvDueQmAaOg_w6nOWGkJiu9SI1cDZjAFe1VFb5IfeYM5NOJf3fwxBUTORJdyhEw5hktIwhoEVEuMaJvm3Ong71-WP8p_q9KF7l-GDZn954hwNPXSAG8NezvzjlWWfJkX8gdQxc_BMrf3ab8TGFYyhidpnW4G0sxFMm6SC7g4q2Hq4V18GKsnxZk6N3-CIj5tsl8LllUHnrxuamsMx8TqqBS0XTRhEGq7cUGe3EAGfu9ohTM",
+      "width": 3000
+    },
+    {
+      "height": 2268,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100344641068251913843\">Luis Moreira</a>"
+      ],
+      "photo_reference": "ATKogpfYr8vuZGPdXBzDgN536D31D2kf4oZwKxq1TZkMEkEGCXHMFWIsxBMICwr3ah0tzBIOCv_JNCDwAE3WrCtZHOYO8Rg6shxR23I_YPPjnJBQJ3S20owH2TItgNR9XwK5rxBQoS9ekHfQhZl1fmF7M6fC_5noRCoIC604PQ2X30_FICyo3ksnJBFamsa4NIg91Fs8zlpBcGX-aewMt-SYcKWegk3GxJTwLfW2gCFLuWZtm2E6vcO_xEMk79nsAIOGizm4B6NFaQR6Y51Scl3ot3z7LLeTmh67gfLus1DSx9P4r06iqR8W18XmyYL8wh3zeaNOXXRgJY6iLkZ1CggoS0vOJ-XAUqgNoJVbz6Ppgj-B-61337w1AqSo04zYGVAA1OJmEgb3_fPJsQgQVCgAvNiuIVAkOsApOQys2Ja-mbw-qHY",
+      "width": 4032
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116429087384275169152\">MySky | Rooftop Lounge Restaurant - Bar</a>"
+      ],
+      "photo_reference": "ATKogpfiyBd6urESzSMUfKyLe4MpSypHH6lGRx7sCg22TKIvNAt6sfaOPB6o8rDWygz0cqn6OlVMeWymOt_yP1C4fEFZtsUquUPs51Tr26M-Gxf1H-Obft8ZE7ABbzVbxx1W9KBrnaW1CvM-qW3raBwv5jnW9DiKV1omILUvbzGN97B6_1Ypm-rr2-UWfTDrTSfzIOAZQsy_YsglI7OoMsJmMmFx3Mvl3me6CscRObcEAN9X9pk4exL2nmGZ8XtCSWENqrdH_a1K5QF36PEjFY1BFcMeEhnGlx4NaLr6sQDO-tD2VQ",
+      "width": 3201
+    }
+  ],
+  "place_id": "ChIJYVOhjgjvrw0RHqluiopiciM",
+  "plus_code": {
+    "compound_code": "JXCX+WF Marrakesh, Morocco",
+    "global_code": "8C3HJXCX+WF"
+  },
+  "rating": 3.5,
+  "reservable": true,
+  "serves_beer": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "types": [
+    "bar",
+    "establishment",
+    "food",
+    "night_club",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=2554212285840009502",
+  "user_ratings_total": 76,
+  "utc_offset": 60,
+  "vicinity": "Angle Avenue Echouhada et, Rue du Temple, Marrakech",
+  "website": "https://www.hivernage-hotel.com/mysky-rooftop-marrakech/?utm_source=gmb_listing&utm_medium=organic"
+}

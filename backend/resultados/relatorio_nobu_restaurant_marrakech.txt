@@ -1,0 +1,255 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Nobu Restaurant Marrakech
+Endereço: Av. Echouhada et, Rue du Temple, Marrakesh 40000, Morocco
+Telefone: 0667-785152
+Website: <https://marrakech.nobuhotels.com/nobu-restaurant/?utm_source=gmb_listing&utm_medium=organic>
+Google Maps: <https://maps.google.com/?cid=3348624261207589069>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Av. Echouhada et
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: Rue du Temple
+    Short Name: Rue du Temple
+    Types:
+      - route
+
+  3.
+    Long Name: Marrakesh
+    Short Name: Marrakesh
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Marrakesh
+    Short Name: Marrakesh
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Marrakesh-Safi
+    Short Name: Marrakesh-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: Av. Echouhada et, <span class="street-address">Rue du Temple</span>, <span class="locality">Marrakesh</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Dine In: true
+Formatted Address: Av. Echouhada et, Rue du Temple, Marrakesh 40000, Morocco
+Formatted Phone Number: 0667-785152
+Geometry:
+  Location:
+    Lat: 31.6223161
+    Lng: -8.000673599999999
+
+  Viewport:
+    Northeast:
+      Lat: 31.62361943029149
+      Lng: -7.999440019708498
+
+    Southwest:
+      Lat: 31.6209214697085
+      Lng: -8.002137980291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 667-785152
+Name: Nobu Restaurant Marrakech
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0130
+
+      Open:
+        Day: 0
+        Time: 1800
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0130
+
+      Open:
+        Day: 1
+        Time: 1800
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0130
+
+      Open:
+        Day: 2
+        Time: 1800
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0130
+
+      Open:
+        Day: 3
+        Time: 1800
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0130
+
+      Open:
+        Day: 4
+        Time: 1800
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0130
+
+      Open:
+        Day: 5
+        Time: 1800
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0130
+
+      Open:
+        Day: 6
+        Time: 1800
+
+
+  Weekday Text:
+    - Monday: 6:00 PM – 1:30 AM
+    - Tuesday: 6:00 PM – 1:30 AM
+    - Wednesday: 6:00 PM – 1:30 AM
+    - Thursday: 6:00 PM – 1:30 AM
+    - Friday: 6:00 PM – 1:30 AM
+    - Saturday: 6:00 PM – 1:30 AM
+    - Sunday: 6:00 PM – 1:30 AM
+
+Photos:
+  1.
+    Height: 910
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117384612323130691927">Nobu Restaurant Marrakech</a>
+    Photo Reference: ATKogpfJmK0lQQJugdsCQwD0_W0eusMiNZNNIcrkcLtnPBC5WG3JcyCFob_Q8PXzPvB360neuQzn0kiGW9iKCwk6rkHj7nxWWP5SfecHlVHEMSs78a3aGQs7RbhJlBRckQ2JbYt3Vi8kXtaHqlmX86zZQ84wIxFKvr5BHIe62vvlQZOVs-vHVPJoZNXN1Ztiiau5qo1S2Y3z6m03c-jR15JJASwWHr8CdJTXJJglhpn0nqBnRjHRbyw8C3NtdRtPKv82taXzM7rVTXZMuPR5-X9q_1_MBB2gxxTKFT7j5Ya0BVJPMA
+    Width: 1360
+
+  2.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107318476658575763147">withredwine</a>
+    Photo Reference: ATKogpdd8otUF9r1SrHkfDhHulhZ7uSAgRAMwsfDkF1zUTCNtG_9eqVxZX1kTRCNdn19xjpot5XfxCPrue-atdpsCAE72bQ0NUmNbBHp4JUxBhMgOa2yTVXlKXbRVodJArUbTaJ5uJ12sPBSlQer5c5tFZ4PjO3pT5bcL2szGQnGQukR4B2ujc724kiTr-D7Z7n0Juu_lZEsqfbTjFw8CrY5o_fKuPAhh12cvy4Yb9Syt-FO4AaoikYAhWNlpkj9eo_ws0kmzxFY6UCcpJwqGIGLv6mDsDPd1Pg_aVsyfszVnOzhY456R_OkjMdpKNMJn4sMGb0hfq1wdUXYJ3nbgrt7zpr2RBI1BiZOlrL0pVMAUMPk6r2HscBCpVS3nAQUJfgKnJHMbmalSTTFqRWImxSPN2tTqm7SlcxOXffcQMJSXVmIDg
+    Width: 4800
+
+  3.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100722261666721721198">Karl de Borbón</a>
+    Photo Reference: ATKogpeGt1vmor7RQvc5hxIJLyMx1By6u0L-tlIEJACChubZdg2s6hqHUeaLD1RbzZgXrlj3YO_47vVYHXjOIZtVp3aeLTuRMyKblRVKLqimZeO3y2AgPg-yuqV1pDnaEU_1E_PRvQVpVgObNdRYhpx2wvtcQXQhRcdSeCzmNd5qF5072wYJFhm1XyCTsi2akKBcUYWKxUY-wTlADhoteiNHgnhPUbKF21MRL_F5rtL1UFko7DSgSBlNhI6A57COD9qR1nx4XaWmmDytXSRYwal72ovtvv-HsViKDdMADM_tOyNK5x5Jo4YPhF0v3X0r98AZqYQqzjrgaFlEMXXrJkqST8r4H1UXnfcxhv9w3mAANLdASavhsktQuo9BNn6eKxPlVFY1oADCt2q0fDyH-wju1ijIACamthE59AXn0uVgI5cPYKqPzcTgXRVrX3PBeQ
+    Width: 3024
+
+  4.
+    Height: 3000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/105767526209502915014">Arnin Akhanda</a>
+    Photo Reference: ATKogpcqUkxjG5vUE2yPnJbitAaYT17UhsVYHt3sPHSm4XWmXZ-09bbxb0RsjEm7ztXBuBLZKbrspMvx_NWL6NgMWo63Lp-HCIsSJG2pf0vrCrV8OJGVJozOoL4vkmAlV44iL8l6Y5EFt0XQKq-eiQJe5sG_VNQlhK5OciZh_9TPgLa5fCvXXHb1Qh5ix_xowEQh9rRsayofmL5wIUxK1EKe4SchIJe81XGKVr317nGuGhmStg1VJVXoBRxjRFw6cTD5vrwNhbZTekfY55hlUwb0UWabRiwOuZ6fc068IgBDxdf6C1fuYYeeWmj78Roqhubs4kCwkzdmNryg1DCHRPwd6XEkRzizkHNESZULNvVzD7A5fclqrVfVpvavofKEoH6NPdgJsOnD527qdQ2cIMgiT_jisEhNzUGXzJEAqibmI8NVkF6D
+    Width: 4000
+
+  5.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100722261666721721198">Karl de Borbón</a>
+    Photo Reference: ATKogpcPmzEeBkUtpXCjBKD93amsCVFUhgK3KdPYG3y-FLS71qrKmdsgbMm3kvGxzW95ftwT1jLXt723-Mf6G4v3_SHprEBRCSsh-q5yXUoXIwtPMOxx3HEwMgJBcJzwJBFS-62AOU0ovT7YB4un3U6wx8xvZ25jFQt-ScGpG7SNo5m8fWwDdpjeYr-3mF5GydEWcACdDMyAfiSGUK7nHEDgmACIIpb4KCmuH1TWSWU910MOgFgD1L09jgcZNLfMMtucPry2E17sLOeq305r8essrudgM1OUIFdonEmYkm6j4NKtLJ1aazzKuSg24Jozu5xsdfhI454r4vEUdDpVINt9m-_NrZ7UgU9RH6xW8J2h_dNM1IjJD78UiOJj1Et7r5M84kOZ7x_0vSkg73KgOCfh6DhIrz_7phXd8Oj1H-Lsf1-5_k8lOL-W-kKBfNjyFdMF
+    Width: 3600
+
+  6.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114809937660452160535">Nine Humez</a>
+    Photo Reference: ATKogpcV6t-BiqzKGiyE7yW-PMKSzdnQA25OYsn7s140TkRlqZml0CGZ8HA1PzEaXBKXqa5AkLevhxqOyfMYIGjdb54tsGARWNHASrCrcSRLRnmO6dDK8MHFScr90-aKyKilnK8wCSmteDXMRQo40smFWV6b3OsmV40frswFz1T1kHiPQGp11YZj1COEqI5SMJhJ-Gs3yJY9Lqtrn_mQrArPVM8l75F13PyuMXmKio1pZHaz4arlrzqoZ_XcO8Q6AgPjRWEwl_oXNseqkqF_p9jjWEOYY5FrUuOIRWoGTlX_frbg0lXel6QVXlVc4ws1w1kuSdqlCAcfzhsDzV3V2r0lEJKKJ8X3JW3bD3352HogO0vD1LGVLQ0k0zK9HjlK-EXXpl3BC89c6gX2akv-rNX8s1W1f3p4PpN6tHBbg9d6RzyNOA
+    Width: 3600
+
+  7.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100722261666721721198">Karl de Borbón</a>
+    Photo Reference: ATKogpftnpmTUiLr98H9efIBxq90rAtjC5OuEjiCMD5FjGwCavZLx_69p7ABMGwKBWkeqJXdvj-ZR_t6xSJticnVK_YOPHLEN1lJfBezUmla8y5dNbf0xkwxPHJLGmyNzGFUz40LdvFWmBGCWk6ewlsThV2nbecS4DT88u3G3_JMAXrjCF47DwzvM10YirWHQjLfEFjOF9uvGZWGHc5l_GrPnFmWUjRoydX7x7LsAU69Cz7m6puSyPrfnBpNAHYNcSky0PPmyp2EaoEsbcVtJ4wYbnT7HTQfCItp5s45BFtbmp-7pXv8g55pqprDgqeebXNEJlGYZVn8efDUXu-nv_8_eimjQdqrVV5Gwjc4TnK9klyNVD23-bm9_pihNptoKPE8rGGUL3zeCQYYgiBG11oInp-IAUbvkpI8SnSa1Me1N0S8BHj0gsAE2tfy4INTiveD
+    Width: 3600
+
+  8.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112718744355224114338">Helena Maboussou</a>
+    Photo Reference: ATKogpfnCvuQcvph_VFffVpabLfbqmt2rjSKBsKLnCG7bH4wo1YQiX9IWR1Z7esUK6FW2d17TaNPoQ27HuMLmYRFhuvXEgEAVXTXv7fv16ReCK4JQrYqk-agX4malB55wVlXBP596Lj5oWmNs6VahMsERP4uzHzxFv7V5DujTfBLNYtlwnWOeOtrSbJ6-qZS36NxbXKzgDcjPwW60HFTP63nfaWf5DunuoTSe9EUraF1sEVnoBelBhzIlAs48Og96eU4M4UvsCaRROc3dkjAJxUMf5bhMEUAxXFc4mty2d4k43i2Yzsxody3si-83MqF7f3aKcMKjJpqKHCXo-eOea88vC9GKuZqYoYnvQ3sX9jmNsuygPHqIXdspe0K3iVDQrKNGah68c3Kn_lRaSfWKY5XaXfA_OyToxhF7v2kW4xtp3qzgYW8
+    Width: 3024
+
+  9.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/106602873022616344953">Tanja K</a>
+    Photo Reference: ATKogpdRidBEvz5gZeGkBmc6GX0LNKweERagEVs4nHY8vaEv-U7JzCyNAwwxuZ9APVq5NrpjWfX3fYCKW_z3qp7NQwZcyscaRNhZn7CVgvLOOxhCkFuHvMfONX1UUYDk9DuSUCAaGZFE6CnVwVfDCVXqI4UU-xYYd4d9HchIbX-SYRLYiZ7CG0tn-EtVXoslLboJIYzGQWQIbSXQ6-SC-PmfpLLPQrAl_NZECcNsQgZdvgBL_HKXW-DqpbX_W_P-QN7YAoMgP7o3iKUIjWVTXP4ac5KLFdl0icCCuo9j2LPpar7k6ym2kMzP_XjsDaN6RkrjTlbERyGd_YwQEuR9BZG1UD6fDNIWHemwyMfj3iDyik4mjUS3WfjjDd8Z1pttDQITQKJX04phm1yVh-AqqcPjPTki4EnSOkYZAyO2T4uFdkF3Ig
+    Width: 3024
+
+  10.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107819046210998297827">Phile S</a>
+    Photo Reference: ATKogpfmXkBtCYPWOJP83wG4PBmjStCBkt_SxBBGXdJ3wURGiPodjrBKrAl_qM3FGytF84BMptR1pkUwF2ASgHxXlvWb-g3g_LFRwvTcRyVq__gBpjfYeBGUTBukmacy5B6mXrx_q8F9C6ve3xvquQ01WA9t2756AQmkAB6UTsdevGQezztJWerXONmc-kZXE726B-PqVn7I42Oyk-7n8zbL1VPCovaKIdLnh5lrWSM73-nxBpMafEy7BdMx8DTRzmuFGfsnPQCe1Catv0r2whhRpTEf0psUwjmGhrvFavYaefm4G0oeH0pTx_fetQMjcUJJyPbHwtkawottosTzQOeVlWRBW2BsAYmPzdksgjY2DXmo9xghIkX_KRidLmZNrj85Kd_6_PgqXDV5oNplh-GOhc6djgqnWFxxNo53qPuq-pUXaxw
+    Width: 3024
+
+Place Id: ChIJ-w4cXffvrw0RzYCIFwa0eC4
+Plus Code:
+  Compound Code: JXCX+WP Marrakesh, Morocco
+  Global Code: 8C3HJXCX+WP
+
+Rating: 4.2
+Reservable: true
+Serves Beer: true
+Serves Dinner: true
+Serves Lunch: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=3348624261207589069>
+User Ratings Total: 906
+Utc Offset: 60
+Vicinity: Av. Echouhada et, Rue du Temple, Marrakesh
+Website: <https://marrakech.nobuhotels.com/nobu-restaurant/?utm_source=gmb_listing&utm_medium=organic>
+Wheelchair Accessible Entrance: true

@@ -1,0 +1,185 @@
+{
+  "address_components": [
+    {
+      "long_name": "Route Golf Royal",
+      "short_name": "Rte Golf Royal",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Annakhil",
+      "short_name": "Annakhil",
+      "types": [
+        "political",
+        "sublocality",
+        "sublocality_level_1"
+      ]
+    },
+    {
+      "long_name": "Marrakech",
+      "short_name": "Marrakech",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakech",
+      "short_name": "Marrakech",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakech-Safi",
+      "short_name": "Marrakech-Safi",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "40000",
+      "short_name": "40000",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "<span class=\"street-address\">Rte Golf Royal</span>, <span class=\"locality\">Marrakech</span> <span class=\"postal-code\">40000</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "formatted_address": "Rte Golf Royal, Marrakech 40000, Morocco",
+  "formatted_phone_number": "05242-98888",
+  "geometry": {
+    "location": {
+      "lat": 31.60390469999999,
+      "lng": -7.951008799999999
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 31.60504198029149,
+        "lng": -7.949990369708497
+      },
+      "southwest": {
+        "lat": 31.60234401970849,
+        "lng": -7.952688330291502
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png",
+  "icon_background_color": "#909CE1",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet",
+  "international_phone_number": "+212 5242-98888",
+  "name": "Mandarin Oriental, Marrakech",
+  "photos": [
+    {
+      "height": 683,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113878928308040233334\">OUSSAMA BOUHAOULA</a>"
+      ],
+      "photo_reference": "ATKogpeJv_OZ5woEPiwUsOAOG-9zuhHMiO5YCzX1k--KBBZJN0Tt5xwZiVpkgfmc1j_XOtMGnftjiRC8y_waQz0HvdIPH6djdCObAtKYWVMIj9A46dlfGusrB4Yvy8Ukk1zPbxxoi_rpbEBJpbKCDh1Kag2sKsIOrdasBRbm6ttqvBohyCmIb0Uh2HIeUTkISXNTmvP66pxBzX_FnV-uBoF-vU24moHKSZQbIh5SHLKoVSGDYATirUEbN2hoQoX33AdB_J2sNKdIqBoN__2uyasSgoswzLAljiBU_TKlYTdgkIz3WTDzuZz6TVDEidZLBvUCA5cD3lpQNUvQKE1aUS4XS8Y6W26Jwd8jggWgYPm3HM20nVphMqI8B17yw4FHHYSTN3fzfDLx4Aa9-A9s4xyKQKz8nPYpg9VszgVylZLu-cTdahZD",
+      "width": 1024
+    },
+    {
+      "height": 683,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113878928308040233334\">OUSSAMA BOUHAOULA</a>"
+      ],
+      "photo_reference": "ATKogpcrFpqbZebX_5xQx5aK4hJvbPjs9NP289Dj4_VOAtB-RqJpZXMy5zDpoSP3qNqiMYVTzgivYj3KnOo_bw_2hs2JD_4WnnWhYpNWTLKFiGTtfH9GiqAGO4Ux8UXifBEO2a3T5nSl6JBpQlsFmfiPLbdFHODN21D8X19i3NMxbzndbXYhPQ7JmT4A_Na7PRtYAkTy4gyvNqBVzaa7nsT0GeoENz_6yHGHk6F9LZ4J7PNqzgpXKHbZrEd65DpaRIA3N1ACy6dGGGBeW6OowmhOU-BzxAk9WSQT1iIJHYMzl--dsGGULWjkT93Htj68cwPLB0QNmJwffvazEJExvfQvC7KtjqK-vg5SsCwM2Ut3-Cr_uANHjFMw1fM9_o9RSX2eZVEFiCBgOknjcoQMsSIzfRJz0FB8uMNUhlMuZ36dTvc5f_yF",
+      "width": 1024
+    },
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/103475781178080020721\">Tristan Plath</a>"
+      ],
+      "photo_reference": "ATKogpfXk095vXJw3ebo2e7D2ux2ugeQ9V8lynk-KRYllnQq5Q54zty8_S7oMyPT89nJiN_uo6mmmt-cIRh7H0_MHfDRrO9A9y9ivexVjuRtuaP_kOV9-7-1YsSnakrONHxpPm65E5DSYkJp4CENFddu5bi-XNfExXkBF5fiQQ2f7bbRwf-PdJ1xxARkf9SLZiiVo2gCggOiLtPHvw_jzGpVut8EnLeHJ2puI9u9TZYPIYL6jR-tYjpvomes0A0hQ7SQbXFzZPMHteJvNoFMa6HsshL8vNxQmHGEjqgxSQ0oPrgpfk8eJIpsZlmyIZlUEpApB8TQc3NS9oAjw6CIB0tFGbUYmBNTdbeiV-4levKTnZGhueJAOF9Jvkdqmj21t5h3EcvbttfLNn7aLc_50YJjxCSghp_bBdG8VOicOMXozh_C_R4W",
+      "width": 4032
+    },
+    {
+      "height": 467,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100351674104365372816\">Mandarin Oriental, Marrakech</a>"
+      ],
+      "photo_reference": "ATKogpdKRnKVY2tUUU6R4_Lhwb3L6JFORzCmyqe5TVsfEJahEnS07w2l8CRbDsRCpgvI5xW9yF4tXe39cOstjEqyZi333HKBrQcznn_WXyTVe0vzkdGuaDl5KHAtTCYVsGVHEdDV0ola33LX00eTsBzelJYyITe8JHs9GUzv6-J6e041ejFAW-4xRx0w_-42KPbXHKeLgF97N_zhk8trVs-yHcTNmW8oBMoySGBNG-t1eDbTMu86vJy-IQsB8tO-7kXnUiAyAsnJgo-SHXkLC58zxBUuu_TEZ8TllkDVSwsWTRTqrQ",
+      "width": 700
+    },
+    {
+      "height": 467,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100351674104365372816\">Mandarin Oriental, Marrakech</a>"
+      ],
+      "photo_reference": "ATKogpfyfJiDJdI_aDrmijDYzE_MmBCyz40SbmD3eKKWvJR0CUroWvosafzFNHXhJ5y__xMJPh9M0RTziW79UmJlQVYJYzTDWFA5WCkKLywp67j3zkbSaAej7r2hEuip8PJUGHgj4Dv9p2dS_ZfAhj5XO65Y4NA1Y01o-bEtBCYN7LQpVHOoAut0xRcyfLZmCABtuMz5OhTs9W95Gbm5sGoZ2QoGGepcSb08GsQywx_vzsjrkN_x9ItcopQSd1PpcXauiy1UuFqFcgM8WU9XpXCDBQbUHmQZVa98zDc3gJsAFRuHBA",
+      "width": 700
+    },
+    {
+      "height": 683,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113878928308040233334\">OUSSAMA BOUHAOULA</a>"
+      ],
+      "photo_reference": "ATKogpew2sILF_fEbUqrcpoXQB67KxmKsF8thDdXSYjumGlibcKf_keKQv9P2yz_YGAYIZA0vTWWbGaTQ47XQXVLl_n_tl9230ObFnZXzse9zxGdFVWuai6tWXuaeuDqt3zsRcYMAUdVmhV57a25SrONu_0gAodzt6nRCY_gyoyLXZvvnSvRgcEhnDt24s7e8-pta1Vt_MZ0-DuGh1ObONaqxAnrweQcj5QlqfZLEJl0Vebwe3JFJDj_PYpuMq9s5-D2v8Ll4zDRNK7R1ZzurW1pjfCReVAx8UOqUCtCYs7Owc5Z6gRn51dicK6_RnbBaX3bv-EqB58AVzGfEH1NuBoo-yIDL24VZmoOmYuLJO2HBtkyvttLaae_NEFqVu5tCApu3u6sQmUKJg4srvAxQVGrYQGfoyggMR13rUi07hbd4JdbjUq3",
+      "width": 1024
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/115215245218981463369\">David</a>"
+      ],
+      "photo_reference": "ATKogpdOrzlqIsgOcJkWxYGfuEvDfysnf87Yan7OfXIqrNUWkkjjeFTEBDEW-bymVncul5_egARU3FipZ4L_veaal2XyAizKDKFN8LM7m-MbbWOXNQkPLR0-iQWunQQr6vZCqC0oTsuG7LIICjH9hc8QScE-DGvSLbVVtiE-I17OTirqCPJ-EqDjcJPxCOUAX6yp8llP3blW-GoS4VA-ThZqQa7KsgfLNvcNWOQZ7ItT7lkJc-uwr2afkUI40oY8DQGByrZPHd4FrJoyFuBd_WJH0fqsiOgoCluVKUe6VxqVLF5RrHArSrlWacnPaXz-RquMLPysR526QHFQfjT_mbrpLDz7AiBb_X19tRsYWRDUpqGySqF-lQKNPbmdU2Zf9Fk_3aIs2LppEr-SIZ4zaJNSr74bW3MnQ_OhLG2KKNxiqz07wyxJqaDxm8jP6L8VwEye",
+      "width": 3000
+    },
+    {
+      "height": 1536,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116398098281528320012\">Jihane El Houari</a>"
+      ],
+      "photo_reference": "ATKogpdZcvLYTZU62obqpaZyGE9iH_5eYNlA_ww3BNkKyRPUjxQOtfyFPioQEZjtp1uWqMVPrdj6VgG3zRazK_rNKQhPw1rhT05AI1n4PnwPWi1F7F5fq_fY7tqr25vngUa5uc6AAgHMJ_qdoEzywj1ghAF529JJlBkteMa5YNIfzGoBdQDowexz_srn9BIJrkedrOuiV9Efr1BjcZid0Q-0vr-3bIBPayQIkh1r1ERH2MB3quv1yxlzzsyfVDo-eGXba5LDLgx-Z66puR8ltV-DSinIJ82qkfC9VaKlz20eym7_yI6Uu_nclX5xnfliQmP8RE143mKoYC-h7UJkj6NoCdSa7q69kylE4i7DcSeBS2838RyvOSGLmzac_b7bM89Pfh06yLL05jkDRSqT5Cz4TaAixbJSdgGchN9lJpHN5HJxcYAy",
+      "width": 2048
+    },
+    {
+      "height": 683,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113878928308040233334\">OUSSAMA BOUHAOULA</a>"
+      ],
+      "photo_reference": "ATKogpdSOk2V4pYAindAMM1WF5v6gTAbMmN28chcREs_5bbyyCwBwieFmpHCidfF9D4oetiPLXXav7nRAIpsQj0B-OcjfHCzmVU5m0JQZvzqM6WVuP5SoGr6iFM64vcfvn5Tb3U1y97lFg9IK0p_597E6K_U5DndPbyjJcxPPgEbCMyq5awprWslYgWaUPotyeiNkDz1mKfGnpWTgFQCQgWby4qzuSEwgz0wDU0ED14sq-o4M6LGXurQP_gR5mrFDEynytE8i7alf11E49GQeodfbaZEPrN9UG0ixV30RZ-1PKOZxJ39pL0rMHtdl3Ss__hGmRRgtayJ3S1tDBIZzaqM3ZbEMG8dT7LOnqVSkCRNQgPgjYyJ5bSpXMa0kYT1OWLkYGwIzSjm9r9ey3h4v4QHWPiZLKQ-cfqSibSomuYVjtcqrg",
+      "width": 1024
+    },
+    {
+      "height": 1536,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116398098281528320012\">Jihane El Houari</a>"
+      ],
+      "photo_reference": "ATKogpdicPpoj7OV7_ZxUqvEXv9gjzuJfn3LFYcJ_WHjTyVOJQHsCVnA8Rs0vRe9FKHCzW4XHwEgjTDRAsTUJg7F07BT5qkMiy188vVld-hEvm_3QGWeie-GhQle3nhSgAvZbVrYbs_M8SZWtpKi0F2H6f8bpEfYi8mAFKfSURnz1EkLzS5qnPNdflwUqJaX1DI2DSwuBBpRMweedVlKKWL-Ng10ErsYvEnPVHsIZfmHULqVi6ZS2LRSCpxNF1WLorNPLzdhMn5NLNZ7sanz062DyYe0LFm8uH7TGzMncHCa48NyveUynw5kLBs3vwQQ1BGqmi5c5RESZ5CquKLqhLSPyXvmIoeOE3ddtYxZ3gxTID5bELEkvrdZRSibRrovay0ZDvnrb7Q7TkA3Ypb4id-WcycxLc52cPGlnJExCmCVBwM",
+      "width": 2048
+    }
+  ],
+  "place_id": "ChIJo089nizwrw0RcEmYZzbdCj8",
+  "plus_code": {
+    "compound_code": "J23X+HH Marrakesh, Morocco",
+    "global_code": "8C3JJ23X+HH"
+  },
+  "rating": 4.6,
+  "types": [
+    "establishment",
+    "food",
+    "lodging",
+    "point_of_interest",
+    "spa"
+  ],
+  "url": "https://maps.google.com/?cid=4542686399892572528",
+  "user_ratings_total": 684,
+  "utc_offset": 60,
+  "vicinity": "Rte Golf Royal, Marrakech",
+  "website": "https://www.mandarinoriental.com/en/marrakech/la-medina",
+  "wheelchair_accessible_entrance": true
+}

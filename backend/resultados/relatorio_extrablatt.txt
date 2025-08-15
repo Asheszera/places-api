@@ -1,0 +1,255 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Extrablatt
+Endereço: Hivernage, Marrakesh 40000, Morocco
+Telefone: 05244-35043
+Website: <https://cafe-extrablatt.ma/>
+Google Maps: <https://maps.google.com/?cid=16354029412548728841>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Hivernage
+    Short Name: Hivernage
+    Types:
+      - neighborhood
+      - political
+
+  2.
+    Long Name: Marrakesh
+    Short Name: Marrakesh
+    Types:
+      - locality
+      - political
+
+  3.
+    Long Name: Marrakesh
+    Short Name: Marrakesh
+    Types:
+      - administrative_area_level_2
+      - political
+
+  4.
+    Long Name: Marrakesh-Safi
+    Short Name: Marrakesh-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  5.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  6.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: Hivernage, <span class="locality">Marrakesh</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Dine In: true
+Formatted Address: Hivernage, Marrakesh 40000, Morocco
+Formatted Phone Number: 05244-35043
+Geometry:
+  Location:
+    Lat: 31.623604
+    Lng: -8.003051
+
+  Viewport:
+    Northeast:
+      Lat: 31.6249294302915
+      Lng: -8.001759719708499
+
+    Southwest:
+      Lat: 31.62223146970851
+      Lng: -8.004457680291504
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/cafe-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/cafe_pinlet>
+International Phone Number: +212 5244-35043
+Name: Extrablatt
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0200
+
+      Open:
+        Day: 0
+        Time: 0800
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0200
+
+      Open:
+        Day: 1
+        Time: 0800
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0200
+
+      Open:
+        Day: 2
+        Time: 0800
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0200
+
+      Open:
+        Day: 3
+        Time: 0800
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0200
+
+      Open:
+        Day: 4
+        Time: 0800
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0200
+
+      Open:
+        Day: 5
+        Time: 0800
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0200
+
+      Open:
+        Day: 6
+        Time: 0800
+
+
+  Weekday Text:
+    - Monday: 8:00 AM – 2:00 AM
+    - Tuesday: 8:00 AM – 2:00 AM
+    - Wednesday: 8:00 AM – 2:00 AM
+    - Thursday: 8:00 AM – 2:00 AM
+    - Friday: 8:00 AM – 2:00 AM
+    - Saturday: 8:00 AM – 2:00 AM
+    - Sunday: 8:00 AM – 2:00 AM
+
+Photos:
+  1.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103946090984520491257">Ouajbir M</a>
+    Photo Reference: ATKogpfVvmnrDnOX9IWS-qTql47hg-DnmeFNfoQSjfiBltsIG9Wf3Q6UOkQCldfwpjTI_lUP_58woswnXNG16J5wxBuKZ5o4bfDcUZPSD6h-qt7Ueok_UevzTKWDEYb0WLTLLVi5oNAYNeQwiBy8O01-deT7b1KU-O2ryGN52a8WKG-_S8h5-yRPYpFealKUx3nAWcY_Xsfnel-wuAeQS73wzYMjjt1DHTjPQsI1-qex-MW6WTLQoDKEvj9JTGY30WNor7KtlwvCp38QOY-K5IKr4ikS3oFc6wDtX2bh-3unyUG87Z2KLDWDaPOv77YjJ3AqinZOOarIFjPwBOgpV5UkxZYECCHUjn73XujiaQJ5mF6bridVmfr4T6UK_0BT5CsU4kezC9r9Wo0iXm_P-tt2qNpjM70yQ4pmS-tBIKEQYtK7QOU
+    Width: 3024
+
+  2.
+    Height: 1884
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109993448535452975535">Bo Nus</a>
+    Photo Reference: ATKogpeJ2OFVOqdcoHOIPFBTlpTm7ALry60czL7EQwqYjd2Rb6ARN47vJWhNncKWT6EpDB_ju7V7VEz6IBbMM-oWthbZFmyl2fJGvsKzVgFJE6IRzkTsPM9WhprAFYerGE67WxdulmmVaVIssex9EP7HUOINTOgYEJmJgVDEEArLMXe22Fq6Uupf6w1J6bNUV2Y3LpCVM2LXWZDW_oYDzLZJjkFsdQWNtea-co7gVNLMLtb-Y2w39UpObdh2JR6sN_NqokDgZPBqELvVibYwjfKjkacR4-GZ9FXFwGlFcyemoFjRzkhVPDzWZf7t--VeFg6w_1SBNrQoEI0QBZxkFmaGr8WGzXrGm7X3hI997PpBVPxkGjDAr1xkNSvKd03OFk5NdkF735pbPZXH4Gpp7r0ZaPWRnuzzZpb2BdT2fwHh0iq-7Q
+    Width: 3815
+
+  3.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102748620260331093669">Sania Benz</a>
+    Photo Reference: ATKogpfkW9QFz4olRSrc99tf0uhs3Z0BBRd4aVLoKwAxNePlCbQtCQSP8hoKw8pxnX4prmybQe3676wQ_BXEZ9PzoInaXmOiKceqWA76028_7Ci3g7T2n5T70O4S4cVFHYEvLhFdju0yH1KxeAoEJ9jTOHNAu4RmnENaVCZQ0QDUuZgtnbRaGfdu4J6p3aaseRHCTScvltNimml2UVSjNOI5ewikbZMux5qSEOz5ayiPAbmz53OIUBEkDRvN7bkY1Q3e7CE84O9rOHivohFTWRd2qJ7zh75bOjI4OPS-bVRd2HIrNuWC1c2FHCzQfiknqm-oj4JO4Jv525Q98fVv-iUQ6I2cALV7T_km917AXrhYE6RY6S9HHv_yU9UFJJtCKddEfk1q_6Ry26u-xyFW53iAGwh6NZ0Lj7IGMQod28PlQ6cpMsEhIjJyHAk-zQF9Fw
+    Width: 3600
+
+  4.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117582620537476734663">Colin Scott</a>
+    Photo Reference: ATKogpcYUqV2QirMZlgK1cGdplXvdbhJiA3bVpgFBk79xQTdMjkvSnY_u0x3XLBOmP9SwtRAd0C7hi1q6I50jvWVTMWvBQHdhjTb6Xdv95hP_jAMPVeCDpHnK-5DrUJoj0oNgZWcJ670eu6yWUuw94z4pFg7-NOJ_C5siv524-g2WvWH9fJ_29h3_YMGjfzPhTuY067huWjtP_pmqrWtL5fDVHA1OqBRcduYe9O-WbWY5YP2sqCxN7uTjw1ZIne1gGPeA82GzVO5g5aYvBkSTrHNzQCVK3wtRLtzXAYgLr2_QNrD79FyUdsCsmDcLt8mWHz2ZNBXcxss6zPxOjdamVOiHSZ5KJyboxe2kYzFD11C_3YbpTZzdevMLYUiHZ5pMcqrfZBb9pb63Qq2Nkmsnrkf5ephjpbc3g-TXrTNiR37gqdgMe8I
+    Width: 3600
+
+  5.
+    Height: 3264
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116280098427578097257">Gustavo Calliari</a>
+    Photo Reference: ATKogpcrHCHTENXJE0x4mlOfUodw20JlPloYbUSz0CWLYkrqYciGBs88-6iXx_ZCWlO1syeIBkIFvXhdgYNRXUQ8GaQO5jjXU5xZw8rZEgMquurHm8agDemtnm7zRifknEQ634BxF54sak9wT_3c53ZMlXlsR-XfFBw_DioQG8phFWCr9qDtJYsB82PShqev2iO_JQg5aKFggwSuJkcgXuVo51kTkzPBtt9gyyYP2rJOidvK2Uxqft9PZPPDThXT6pZZVpjDTPDhcjwaT2Zjfjeh9mUSXFm6E_DhNUqpXZpQ5jtEfQ-BeYENCLKUtR8JRxuit7rXG6kgNkxIfrLF9FsOPj-klQpSYs9MySxSXdpUISVyH8-1QygrlO3KUzAy9EE9JEeTC6VQzXUbdzVLSUKVmcEwyycrDQroPBIUn9O3FqSG7Lwd1FnfCudk8uY11Tq2
+    Width: 2448
+
+  6.
+    Height: 3199
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102631644227695364481">Taoufik chaib</a>
+    Photo Reference: ATKogpetjScDrGFXriG4Y4Ufc11zKFmGtsoD1wmmfeAEm8rGK6MBWOUjfs0WzP3qjKYc8piou9vpR2twi8BKwN6CKH8EwxRvMtBp5QqNcKAp9NMkdGe6t1U3MNiyb4U_uh0a2zx2RYWBKxNzoG2AH2spLdkBaKxdZMLW99qNZi5NiASv_2hbUPw-1ZsNhQugQRPaaieHh31nHlvmskErw97RmG34Pl5re5yLl6bo-5YYmzm5xBXsxhYzfOqkWtGzUZeudRD6TcLpqwyPVUeymDZPlrZ7rlTVjhHZHUFdI2AiRPyv0V8skV8TXeqj2GHlzPvf-x35OFo_LHZkOOGCrl_rsvJX6I89Kj22hGQBMhUnQqvMY_h141fR9ed9kA35OX4ofc-bvFox-FSfgKF12Qh_rTAL0vxp_uXkuF7LnYupWmc
+    Width: 4800
+
+  7.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103073231733605080313">Fadoua Atif</a>
+    Photo Reference: ATKogpfE4zlOB1HabfUlzikqqtIc9_ayzuel4hvklz2jzUyWiDp3B05NK29Ic_ZUP327xv5-rFvyOZ6Ng5ZU1qPCcsK8KILyc8DYYy48Lx842OGlE6lKX8B379okRmoF3YqDHzm8tkpwI_RhRg6RfwBetx66dXmOSG3FBCrGkr17kSukSehsipnwAFTK7IiA0xXAwS4rtQTPExohK1Rr2qXNVLNZXSMR5Y-7Y7_sNjNKTiWgP2q-C1aHD8Oic4kLgOtCS4q0a0TSSDv4Il26w8-17D4Pgn9fMfDtZNoGohZ2lT_1MlFhB8Pn13jZCt1psIgOd0r4ldgBbqGXfsv29Yfb3hBvVrZ3HmFHDN6FVK8PTR-Al_82BBPUnknvFtCNMBu2sCSK0GZHoQMN3l9IY71TJUwRNOo7YL1NNLvZtHFvLWs
+    Width: 3024
+
+  8.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108667778879439750204">Soudri Fadwa</a>
+    Photo Reference: ATKogpd69p73bA7ytUgEb_T88rPCuQeeWBBbYuxDpN8PAJq7qvJNqIUParYSaUzwYLKa_BDF7Ti17kmO7E2tA8Jj_mb8usCj4rtSqrHsqX02CWLc9eHJl4ZwPjZAQLiIHK7I3Fbje71fOOexUqgCZJ0SVpRcb5UAEaXABPHDCiiUh_U6VybK9SnJcfVGdPkPrB-b8MZyN6SwhvRGvhVkhtwQI1pcy-Fhr8BViiMdHczGpGnuIZV50n17IhOwJ1-xwTZCY3pT3a4ST6N6XV3Gimx5VT18UjaZ-45tUnzRQsIchZnMuQVYiXux4fvhC9wBGHj1VpLVN4qzsWSpoVhhIexAoIQKz-eVpKqyLTvPWAqt_4bU65Cah-mngE7k_q8K5r5dCjsVWUkT2IO2QYWIf9Lm9X0fEuFmtxa5JMi_EkA4tXmsZmLZ
+    Width: 3024
+
+  9.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104732363497990640685">Anna Kocanova</a>
+    Photo Reference: ATKogpeiYN95NBPm_Ew65cJt4HvLsv9LsIyuq3d5BCKYqNJtFYOU8Zj0FHaAMscWlzrVBSsf50KYlPEryuV0tpuRywYqHR2wdrdNNSiKm8eM0sqDvm87wAL94Irm6PEZHiPtc2mYWJiRjbRdqcdgmXBPgVB-Zoq6vT45u27yTaCKIZ-AFJ8zXhloXIsB9sTDaZo67lQnUBFw1UeR-MyOHvv9NNEIMROEvGYSBWfJ34F5WRIUYuD2wvKSElpGZcqv1OX7DRUlpg65rw7DEAnGkUucyuRhG1hQv9eVv8rB4obhcYGiys5EA8wOY6ukJgDngBOzPjvL8Tg9mUItyygkfV1exWvJEtK1-SR-rSBYTkr8FFZS-l10O03vu77wtPCWNRpuHIQVveBR3GWsv5n_6e4FBc4BiAKyc6144H1AKDxfSfPMk6tf
+    Width: 4800
+
+  10.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/115335670530289122833">El yazid</a>
+    Photo Reference: ATKogpf38ax2WWaWrRdWz9zWVHKhpGDZOLgzMz5lysI3WyTYuZQLMQ74GlcCU3WPA-lKk8gU_0y1UWU13V1WdQPDC4K-Oes-8BejNzF5uMqbNdKO98TPYMGnABks6KRDRn41CLsb-76B6UznGO9ajhn0xwLe927v-cOHWPziqW4MhvtOSJnEy7ShNVUc3i06WDw_p8lCWFlPu7sfRkMDeNhn1mzr9ofGMZ-AF9TlLOAoV-zNX6bbgWRF_EFqCpC6aHAU4zRZJSHYkXnPOEdqmtrczsGrg5Da4XBQTwEcMYLmMQ_I_qmzhyONEz-pfgPMuO5Asv9TAAvRyyPZjT0kL05OhVs593XQf4PsvfZiO7p89yc3rSI_F4_OsrcQtcwdQFXEYR28qrmuXnyBaWNOKz0ttWRcwGDGQYoEKTutZy1U2WgSGG0c
+    Width: 2268
+
+Place Id: ChIJR1Fr9fXurw0RCdhBdRov9eI
+Plus Code:
+  Compound Code: JXFW+CQ Marrakesh, Morocco
+  Global Code: 8C3HJXFW+CQ
+
+Price Level: 3
+Rating: 4.1
+Reservable: true
+Serves Breakfast: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - cafe
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+  - store
+Url: <https://maps.google.com/?cid=16354029412548728841>
+User Ratings Total: 2407
+Utc Offset: 60
+Vicinity: Marrakesh
+Website: <https://cafe-extrablatt.ma/>

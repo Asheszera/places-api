@@ -1,0 +1,269 @@
+{
+  "address_components": [
+    {
+      "long_name": "Hivernage",
+      "short_name": "Hivernage",
+      "types": [
+        "neighborhood",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakesh",
+      "short_name": "Marrakesh",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakesh",
+      "short_name": "Marrakesh",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Marrakesh-Safi",
+      "short_name": "Marrakesh-Safi",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "40000",
+      "short_name": "40000",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "Hivernage, <span class=\"locality\">Marrakesh</span> <span class=\"postal-code\">40000</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "dine_in": true,
+  "formatted_address": "Hivernage, Marrakesh 40000, Morocco",
+  "formatted_phone_number": "05244-35043",
+  "geometry": {
+    "location": {
+      "lat": 31.623604,
+      "lng": -8.003051
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 31.6249294302915,
+        "lng": -8.001759719708499
+      },
+      "southwest": {
+        "lat": 31.62223146970851,
+        "lng": -8.004457680291504
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/cafe-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/cafe_pinlet",
+  "international_phone_number": "+212 5244-35043",
+  "name": "Extrablatt",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0200"
+        },
+        "open": {
+          "day": 0,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0200"
+        },
+        "open": {
+          "day": 1,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0200"
+        },
+        "open": {
+          "day": 2,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0200"
+        },
+        "open": {
+          "day": 3,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0200"
+        },
+        "open": {
+          "day": 4,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0200"
+        },
+        "open": {
+          "day": 5,
+          "time": "0800"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0200"
+        },
+        "open": {
+          "day": 6,
+          "time": "0800"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 8:00 AM – 2:00 AM",
+      "Tuesday: 8:00 AM – 2:00 AM",
+      "Wednesday: 8:00 AM – 2:00 AM",
+      "Thursday: 8:00 AM – 2:00 AM",
+      "Friday: 8:00 AM – 2:00 AM",
+      "Saturday: 8:00 AM – 2:00 AM",
+      "Sunday: 8:00 AM – 2:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/103946090984520491257\">Ouajbir M</a>"
+      ],
+      "photo_reference": "ATKogpfVvmnrDnOX9IWS-qTql47hg-DnmeFNfoQSjfiBltsIG9Wf3Q6UOkQCldfwpjTI_lUP_58woswnXNG16J5wxBuKZ5o4bfDcUZPSD6h-qt7Ueok_UevzTKWDEYb0WLTLLVi5oNAYNeQwiBy8O01-deT7b1KU-O2ryGN52a8WKG-_S8h5-yRPYpFealKUx3nAWcY_Xsfnel-wuAeQS73wzYMjjt1DHTjPQsI1-qex-MW6WTLQoDKEvj9JTGY30WNor7KtlwvCp38QOY-K5IKr4ikS3oFc6wDtX2bh-3unyUG87Z2KLDWDaPOv77YjJ3AqinZOOarIFjPwBOgpV5UkxZYECCHUjn73XujiaQJ5mF6bridVmfr4T6UK_0BT5CsU4kezC9r9Wo0iXm_P-tt2qNpjM70yQ4pmS-tBIKEQYtK7QOU",
+      "width": 3024
+    },
+    {
+      "height": 1884,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/109993448535452975535\">Bo Nus</a>"
+      ],
+      "photo_reference": "ATKogpeJ2OFVOqdcoHOIPFBTlpTm7ALry60czL7EQwqYjd2Rb6ARN47vJWhNncKWT6EpDB_ju7V7VEz6IBbMM-oWthbZFmyl2fJGvsKzVgFJE6IRzkTsPM9WhprAFYerGE67WxdulmmVaVIssex9EP7HUOINTOgYEJmJgVDEEArLMXe22Fq6Uupf6w1J6bNUV2Y3LpCVM2LXWZDW_oYDzLZJjkFsdQWNtea-co7gVNLMLtb-Y2w39UpObdh2JR6sN_NqokDgZPBqELvVibYwjfKjkacR4-GZ9FXFwGlFcyemoFjRzkhVPDzWZf7t--VeFg6w_1SBNrQoEI0QBZxkFmaGr8WGzXrGm7X3hI997PpBVPxkGjDAr1xkNSvKd03OFk5NdkF735pbPZXH4Gpp7r0ZaPWRnuzzZpb2BdT2fwHh0iq-7Q",
+      "width": 3815
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102748620260331093669\">Sania Benz</a>"
+      ],
+      "photo_reference": "ATKogpfkW9QFz4olRSrc99tf0uhs3Z0BBRd4aVLoKwAxNePlCbQtCQSP8hoKw8pxnX4prmybQe3676wQ_BXEZ9PzoInaXmOiKceqWA76028_7Ci3g7T2n5T70O4S4cVFHYEvLhFdju0yH1KxeAoEJ9jTOHNAu4RmnENaVCZQ0QDUuZgtnbRaGfdu4J6p3aaseRHCTScvltNimml2UVSjNOI5ewikbZMux5qSEOz5ayiPAbmz53OIUBEkDRvN7bkY1Q3e7CE84O9rOHivohFTWRd2qJ7zh75bOjI4OPS-bVRd2HIrNuWC1c2FHCzQfiknqm-oj4JO4Jv525Q98fVv-iUQ6I2cALV7T_km917AXrhYE6RY6S9HHv_yU9UFJJtCKddEfk1q_6Ry26u-xyFW53iAGwh6NZ0Lj7IGMQod28PlQ6cpMsEhIjJyHAk-zQF9Fw",
+      "width": 3600
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/117582620537476734663\">Colin Scott</a>"
+      ],
+      "photo_reference": "ATKogpcYUqV2QirMZlgK1cGdplXvdbhJiA3bVpgFBk79xQTdMjkvSnY_u0x3XLBOmP9SwtRAd0C7hi1q6I50jvWVTMWvBQHdhjTb6Xdv95hP_jAMPVeCDpHnK-5DrUJoj0oNgZWcJ670eu6yWUuw94z4pFg7-NOJ_C5siv524-g2WvWH9fJ_29h3_YMGjfzPhTuY067huWjtP_pmqrWtL5fDVHA1OqBRcduYe9O-WbWY5YP2sqCxN7uTjw1ZIne1gGPeA82GzVO5g5aYvBkSTrHNzQCVK3wtRLtzXAYgLr2_QNrD79FyUdsCsmDcLt8mWHz2ZNBXcxss6zPxOjdamVOiHSZ5KJyboxe2kYzFD11C_3YbpTZzdevMLYUiHZ5pMcqrfZBb9pb63Qq2Nkmsnrkf5ephjpbc3g-TXrTNiR37gqdgMe8I",
+      "width": 3600
+    },
+    {
+      "height": 3264,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116280098427578097257\">Gustavo Calliari</a>"
+      ],
+      "photo_reference": "ATKogpcrHCHTENXJE0x4mlOfUodw20JlPloYbUSz0CWLYkrqYciGBs88-6iXx_ZCWlO1syeIBkIFvXhdgYNRXUQ8GaQO5jjXU5xZw8rZEgMquurHm8agDemtnm7zRifknEQ634BxF54sak9wT_3c53ZMlXlsR-XfFBw_DioQG8phFWCr9qDtJYsB82PShqev2iO_JQg5aKFggwSuJkcgXuVo51kTkzPBtt9gyyYP2rJOidvK2Uxqft9PZPPDThXT6pZZVpjDTPDhcjwaT2Zjfjeh9mUSXFm6E_DhNUqpXZpQ5jtEfQ-BeYENCLKUtR8JRxuit7rXG6kgNkxIfrLF9FsOPj-klQpSYs9MySxSXdpUISVyH8-1QygrlO3KUzAy9EE9JEeTC6VQzXUbdzVLSUKVmcEwyycrDQroPBIUn9O3FqSG7Lwd1FnfCudk8uY11Tq2",
+      "width": 2448
+    },
+    {
+      "height": 3199,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102631644227695364481\">Taoufik chaib</a>"
+      ],
+      "photo_reference": "ATKogpetjScDrGFXriG4Y4Ufc11zKFmGtsoD1wmmfeAEm8rGK6MBWOUjfs0WzP3qjKYc8piou9vpR2twi8BKwN6CKH8EwxRvMtBp5QqNcKAp9NMkdGe6t1U3MNiyb4U_uh0a2zx2RYWBKxNzoG2AH2spLdkBaKxdZMLW99qNZi5NiASv_2hbUPw-1ZsNhQugQRPaaieHh31nHlvmskErw97RmG34Pl5re5yLl6bo-5YYmzm5xBXsxhYzfOqkWtGzUZeudRD6TcLpqwyPVUeymDZPlrZ7rlTVjhHZHUFdI2AiRPyv0V8skV8TXeqj2GHlzPvf-x35OFo_LHZkOOGCrl_rsvJX6I89Kj22hGQBMhUnQqvMY_h141fR9ed9kA35OX4ofc-bvFox-FSfgKF12Qh_rTAL0vxp_uXkuF7LnYupWmc",
+      "width": 4800
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/103073231733605080313\">Fadoua Atif</a>"
+      ],
+      "photo_reference": "ATKogpfE4zlOB1HabfUlzikqqtIc9_ayzuel4hvklz2jzUyWiDp3B05NK29Ic_ZUP327xv5-rFvyOZ6Ng5ZU1qPCcsK8KILyc8DYYy48Lx842OGlE6lKX8B379okRmoF3YqDHzm8tkpwI_RhRg6RfwBetx66dXmOSG3FBCrGkr17kSukSehsipnwAFTK7IiA0xXAwS4rtQTPExohK1Rr2qXNVLNZXSMR5Y-7Y7_sNjNKTiWgP2q-C1aHD8Oic4kLgOtCS4q0a0TSSDv4Il26w8-17D4Pgn9fMfDtZNoGohZ2lT_1MlFhB8Pn13jZCt1psIgOd0r4ldgBbqGXfsv29Yfb3hBvVrZ3HmFHDN6FVK8PTR-Al_82BBPUnknvFtCNMBu2sCSK0GZHoQMN3l9IY71TJUwRNOo7YL1NNLvZtHFvLWs",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108667778879439750204\">Soudri Fadwa</a>"
+      ],
+      "photo_reference": "ATKogpd69p73bA7ytUgEb_T88rPCuQeeWBBbYuxDpN8PAJq7qvJNqIUParYSaUzwYLKa_BDF7Ti17kmO7E2tA8Jj_mb8usCj4rtSqrHsqX02CWLc9eHJl4ZwPjZAQLiIHK7I3Fbje71fOOexUqgCZJ0SVpRcb5UAEaXABPHDCiiUh_U6VybK9SnJcfVGdPkPrB-b8MZyN6SwhvRGvhVkhtwQI1pcy-Fhr8BViiMdHczGpGnuIZV50n17IhOwJ1-xwTZCY3pT3a4ST6N6XV3Gimx5VT18UjaZ-45tUnzRQsIchZnMuQVYiXux4fvhC9wBGHj1VpLVN4qzsWSpoVhhIexAoIQKz-eVpKqyLTvPWAqt_4bU65Cah-mngE7k_q8K5r5dCjsVWUkT2IO2QYWIf9Lm9X0fEuFmtxa5JMi_EkA4tXmsZmLZ",
+      "width": 3024
+    },
+    {
+      "height": 3600,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/104732363497990640685\">Anna Kocanova</a>"
+      ],
+      "photo_reference": "ATKogpeiYN95NBPm_Ew65cJt4HvLsv9LsIyuq3d5BCKYqNJtFYOU8Zj0FHaAMscWlzrVBSsf50KYlPEryuV0tpuRywYqHR2wdrdNNSiKm8eM0sqDvm87wAL94Irm6PEZHiPtc2mYWJiRjbRdqcdgmXBPgVB-Zoq6vT45u27yTaCKIZ-AFJ8zXhloXIsB9sTDaZo67lQnUBFw1UeR-MyOHvv9NNEIMROEvGYSBWfJ34F5WRIUYuD2wvKSElpGZcqv1OX7DRUlpg65rw7DEAnGkUucyuRhG1hQv9eVv8rB4obhcYGiys5EA8wOY6ukJgDngBOzPjvL8Tg9mUItyygkfV1exWvJEtK1-SR-rSBYTkr8FFZS-l10O03vu77wtPCWNRpuHIQVveBR3GWsv5n_6e4FBc4BiAKyc6144H1AKDxfSfPMk6tf",
+      "width": 4800
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/115335670530289122833\">El yazid</a>"
+      ],
+      "photo_reference": "ATKogpf38ax2WWaWrRdWz9zWVHKhpGDZOLgzMz5lysI3WyTYuZQLMQ74GlcCU3WPA-lKk8gU_0y1UWU13V1WdQPDC4K-Oes-8BejNzF5uMqbNdKO98TPYMGnABks6KRDRn41CLsb-76B6UznGO9ajhn0xwLe927v-cOHWPziqW4MhvtOSJnEy7ShNVUc3i06WDw_p8lCWFlPu7sfRkMDeNhn1mzr9ofGMZ-AF9TlLOAoV-zNX6bbgWRF_EFqCpC6aHAU4zRZJSHYkXnPOEdqmtrczsGrg5Da4XBQTwEcMYLmMQ_I_qmzhyONEz-pfgPMuO5Asv9TAAvRyyPZjT0kL05OhVs593XQf4PsvfZiO7p89yc3rSI_F4_OsrcQtcwdQFXEYR28qrmuXnyBaWNOKz0ttWRcwGDGQYoEKTutZy1U2WgSGG0c",
+      "width": 2268
+    }
+  ],
+  "place_id": "ChIJR1Fr9fXurw0RCdhBdRov9eI",
+  "plus_code": {
+    "compound_code": "JXFW+CQ Marrakesh, Morocco",
+    "global_code": "8C3HJXFW+CQ"
+  },
+  "price_level": 3,
+  "rating": 4.1,
+  "reservable": true,
+  "serves_breakfast": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "serves_vegetarian_food": true,
+  "takeout": true,
+  "types": [
+    "cafe",
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant",
+    "store"
+  ],
+  "url": "https://maps.google.com/?cid=16354029412548728841",
+  "user_ratings_total": 2407,
+  "utc_offset": 60,
+  "vicinity": "Marrakesh",
+  "website": "https://cafe-extrablatt.ma/"
+}

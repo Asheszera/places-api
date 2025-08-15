@@ -1,0 +1,264 @@
+{
+  "address_components": [
+    {
+      "long_name": "H9VG+7QR",
+      "short_name": "H9VG+7QR",
+      "types": [
+        "plus_code"
+      ]
+    },
+    {
+      "long_name": "Boulevard Moulay Hassan I",
+      "short_name": "Bd Moulay Hassan I",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20250",
+      "short_name": "20250",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "H9VG+7QR, <span class=\"street-address\">Bd Moulay Hassan I</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20250</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "dine_in": true,
+  "formatted_address": "H9VG+7QR, Bd Moulay Hassan I, Casablanca 20250, Morocco",
+  "formatted_phone_number": "0703-151208",
+  "geometry": {
+    "location": {
+      "lat": 33.5932401,
+      "lng": -7.623107399999999
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.5946506302915,
+        "lng": -7.621793369708497
+      },
+      "southwest": {
+        "lat": 33.5919526697085,
+        "lng": -7.624491330291502
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 703-151208",
+  "name": "Misti Roof Top",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0100"
+        },
+        "open": {
+          "day": 0,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0100"
+        },
+        "open": {
+          "day": 1,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0100"
+        },
+        "open": {
+          "day": 2,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0100"
+        },
+        "open": {
+          "day": 3,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0100"
+        },
+        "open": {
+          "day": 4,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0100"
+        },
+        "open": {
+          "day": 5,
+          "time": "1800"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0100"
+        },
+        "open": {
+          "day": 6,
+          "time": "1800"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 6:00 PM – 1:00 AM",
+      "Tuesday: 6:00 PM – 1:00 AM",
+      "Wednesday: 6:00 PM – 1:00 AM",
+      "Thursday: 6:00 PM – 1:00 AM",
+      "Friday: 6:00 PM – 1:00 AM",
+      "Saturday: 6:00 PM – 1:00 AM",
+      "Sunday: 6:00 PM – 1:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116364472634852398882\">Emeraude-bay</a>"
+      ],
+      "photo_reference": "ATKogpcYi9WPK2S7Jy4_LL5yoha53MLxSYsHiWeA-R-MyjbeQlRRiIRuQd41pgqi_rtdU7d15jV_gyRJWqN-jM7XcVrsP8ZCpoEq33vevt-o5TEHHDcdbMLA7G5wU8EwFyD_nTuABH98IyClBR8eGwii2uf9EOYUa4KE4eC92BWD4e_O50fAhGPap2j_uRtQgVMK0vFUCtrp7HSCm7AtoUg15gZjE1VoZ0Sifd2rgBsTBZSWrggT8mYUKOdk4zyc4zzFagn8aHbjfdyNwniOss-D7E0Gy5jpvePJzXG_ikIu0-Rmb8_SauQFjcJv_cjrA1NZsPYAPa4-PCsYoIFJMfNA91wOaKExCGNiujlcpZiGTcpYDNJC51LIrknItLt1lvRHrL8WTFwot2_uT5S2UT1QO_8uir0nKfkbtfWeeoXSP2XKTok",
+      "width": 4032
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101922176494163739734\">Luvly Apple</a>"
+      ],
+      "photo_reference": "ATKogpcMh73MHGrfWDOanF2joWUVM0pT2A_5JKiNjZdWoVc2avgwDoqdzPfxnBPqLbx3lB6RMhWM4EhuxZaz-jiPJuV-RWgAuHTGT9gRZHHMc9qHfuA6VvLGRaoVNmS5YGvv880fdMSKrNlBW77VKmWt3Q7mePbh5QUQD9V8JjkdKlpiclY6LciSHnko_nQCCCoinG4TXZ2VtSbceLHdzBO3lsfZ_c91LfwYrL97PalOrqONw-qXxnco-E_BngKK0S_yYqVTNerzhDqzatZKJOqwUw1DJ_Eq25DF8Lf4g-a4Hq1gdnkBT-MHxZtpNwGgA0kehRWhfMUYcf6B5WeR-2PEgC_KTJamXEzcu0Gxi4e1wVMaNvbmLyi7GCZ95HLqfvSyyIr84KUsJrgtsn0JtcUkwVrvVtM9XaUj3ubVDnPMjec",
+      "width": 3024
+    },
+    {
+      "height": 1770,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100766294691491454842\">Nizar Bouhoute</a>"
+      ],
+      "photo_reference": "ATKogpc-mT7dAxEdtJl1b5MDkMzD42qI0sUmN6STYx0Gk3tnkD2rjBshKaKJWPvMVExg_30EYK2tLb7GQw-4DoDRje_i82U-nm1NLJcJYbtf6e_aFrHB7CxnrVTPSGYPovcGdUAh4eNCQ5vqrpV9U8_inguX_MP_MAZ_nt9GCNhJa6Q7Krhhpqxa4P71wHRu63RA-1h4qkt1CmW-YoGAcOOZNZm34D4TI0jNG3pqQrLIKgJZ1CWDu2nEM24OsVKnUHB1GdVPXTcgtP8hwp9Ibi3jSaHuJTKap2ftFiNNwfXPpccYShkmv6h0y38uIj8BOFUAe4sge1Lh2_nQlldVBz88ALgSS-QFB8vLk9F8RtV8CYicjLt-EnTdp6hPteAgGpBwvR-3s5bpbwDH2yZz1b-TDjlDTwnstKzE9ElBv_H101Yxjw",
+      "width": 1284
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101922176494163739734\">Luvly Apple</a>"
+      ],
+      "photo_reference": "ATKogpcTY1Lfo1mWLn8U1BwtrGc2G8b4oAgZgH6rFSSTLcoFCSOrc-okw2lVMEsziuBszGxWNexfYNxsekGLCmaeyxtjtcIC3L9clKfG7lAzEoFqU0ytpm6u4zBImNSRjl355rRsGjkBOsCoevR9FvfQL8wfjWHS7Wjn8RQ5_jJd2DEnff7vFdxjYAMkJXr8kp8CRDKivN7gnGyZfeve8PtOJ52cnZn4-eZnJiuSuMkFLNxP7nJ8fCp27QQzKgf-9XAEV7Vc7ZLj8dKVwmLseY26r3Sbnip69vMCYq-7Qx20B4qwborxSP8CwcT75uTH4JDnZc0tW-IyLExNEAULXqwdFNCYS0SxNKd7C6IE0I1szLZNvb8zY080mSLUh6PVCrpTAzgN15mCgJU3DotCiNCxpK9QRVo8mF8VqNVGPhmkqoKGx5gI",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101922176494163739734\">Luvly Apple</a>"
+      ],
+      "photo_reference": "ATKogpc9IRr2BQMKPy6r3NzUbUVWZr3mc0r-vg6NesVuAzhyB-kUz9yTX-AkMctDtfyJN1eQJTtJdyB0nTK8WmoF8K28YEo1O317Wkco0MVq5jVfX5H3icG2FXTzbBAfDiMdxZdsxW1Gr18TizRh1-sr-IQka6e68JAQfCtBr61-JkEfUuWY2yOzdXIUQsitnLlXsYgoLTY2N3tO-namTCGVK32MLB8ECGDA7mYryI1t2PN6cC7KEQ6f7dAfo9sM4Tpc9P7QCh_baDtO3ysiG01craiV6j_GAx_VW4qOMotXQLzQUAWkmjBfG_lu0sFfxUOE6MEFqJdtY-m6GNQZDB6gf99ZlqGR2jrOmpqt6fCmwXdSW9eO0_y79IevZZaiRjWMZjeHEDM28n39Iw74R8VsMwbEJKbwDnY8N9D57id573mpkQ",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107647211730252802929\">ZumbaNFT</a>"
+      ],
+      "photo_reference": "ATKogpcEZ6oS6Tfwx53SFyfN5e3-lFLuvOoropesDSaLu3r4r9bBAkYqf2JBiq754u14F9Dxhc-6uw10IyPa9Wwzi43M-61J8Zwll8uU_Cj4pHssC8rv9Oqc1-HQt_rdsyF4Bl3hSuqv5mtxavN2K7zAovIESXnHkvN9P1--2FE_C-SIbCyJ9Vc7rAkEPiA-c2A1g3MllcW7LOI4uTMYEJOUHPlK55UBDCy5tQB-TzLkTl0V3mgTkmOEZib73hWQEftmChxH5qdGhzGbPPytCesAWbI3YOeE9XyQ4HrxEamVGyTMawpl0-6EhyngtOR7jD-gjIHv_B72dD6HeiWqYap12r1AJiFq1Pn0P6IO6wA96c1LiP8ZaG85ujdpThyX_VJfKP5Y8ePCitoMwg0bhuT4EukJMhjDyUhPNwTtwxg4JzSZbA",
+      "width": 3024
+    },
+    {
+      "height": 1998,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116364472634852398882\">Emeraude-bay</a>"
+      ],
+      "photo_reference": "ATKogpdaZSKfFCrTQ58P3rJGoHwnyd6clpPvngpPtBlj3ZgW2bGOEaECWYx5ITfVD5cl300PV-L_gU9JdJcu7pCM6QvoLt-Jx8_vL9beu1OfYfxqMSAkLZh1XIwERzT3lPjj_JCx4rUMAfFmlLzH6BAILcjzZZ81IVjvP-9CnPr84gjJ401JzPfKgLxcCW7zsGRtEBn-8zNrpakeeJILipWZfsolHAJhtqWbIK5t3DUVWoDDN-F340Jdn_Q2uViFMgOlYeZWBNX3ATxuCudD_tkxzVuNJxcbzX1R2s-mOAYHRAkSP-ZbfmdKQjeB2Dswwfyq8_LhFIpT8us06OLa3DpZMtyE18TaKTc_4nuhDNObL-AHlABJV8bO0nyg9x0-Kr7aa9RXK8OJbGb4kSCFgl0ZF7TiS1vlL3cYvLn8plb-weo",
+      "width": 2099
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101922176494163739734\">Luvly Apple</a>"
+      ],
+      "photo_reference": "ATKogpfn1-HQCwpzCDFo8eHL-62M4O8-G-BKtYnGyYmarOtC3sWWgB5Bl5YiY_a2psWgyz00xnD8syVxEKBpbfSGne_Y9hSf5cYrbMlyYgGi-e29bJc3-lmwJpqhTAgCnadat1h0yLgEM0APW20NsBhpA7EdZI1dm3uCqGjOsVs5aPvHJyi0GqectFxJ8NjZH_xxSiJfX9kJ2hQq1sO3Xd0qg2e2y3P5y42CPYDhJTtlJnEQsDVEf0A3cmeyaeBhNd29hPbPB0P3Elnt0vgjMeV-RJUfGPrWvQCFAEk02jRfHdRqqhzmjzHR6X4si_6RCam3ePT88ztvAOAhxmOmtk9UcTQBotsKiTDphIa0AWIPB0Sha549nYtKO-de1JPBhh-J89vjD0NmmzYLzox2t7fCWqrUl2f2I3klfBCvDtDlyHmzFw",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/104161472105489176451\">Diana Del olmo</a>"
+      ],
+      "photo_reference": "ATKogpfEIkYQ_WhS2DMjJK7iI8W2ULPVGTUf3BkiD3cIzo_A-w75efHGoNWQB69rEbKKAsTCol_SqfJ_szFAQJORR9GpffklWjFaccGCizeZGZhD4H-L4YJsz3OIlFhMSJoXETdXET239yP7EG3RrKbIiQmUytysaFPcM7Lgvg_p0W9nkfLDEejRtMXHWpsJatJyEW3oj6p9Xvpuns6EFPIBMxl3fR-_kEcUBeDPsQYDVk4t63FC_P7BsZ7xc17eHF6hEmgYqOxesS3G1uo98pD13bmDjZgyhE9NJ5QNirrPtiklDr7gg0e62Otz2kS0JehjQtqEVecnhbVRrnOODtQb6hp-X3L23ryVXcD57h5k9aeaRW3iXq7O_1RCmQjYrTLFdm_z5JPKGi-rQvDK8pwQxgnrzkS74e7fde5y_9xAIEAVegyR",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101922176494163739734\">Luvly Apple</a>"
+      ],
+      "photo_reference": "ATKogpdcVxQUobVnbtGh8SVmWuKN8bNns_cLLYr_SxLrqRQjVOmqx3AdRK95DEVmUe83GeL5evScLF44ulUzjhIVv7Aab07nDWFL6rRYPhVRXKnOGTdhMqyuPyQg8tgBFdSZQ8lmgRfw5HAWfeBvdqOrFEmqK1EuChHXF1sYXXSexMrNBBOk0t_EE5tfEMcQzEr5Koa3FXPU6u07xB57VF98zs9LbztodBOOpZyywJ_3enpivEJNgZCeD_2UHhIncIlUEA_6Pt14zBmYihfSoUFHYnIVrkcmeCwKlvBMSRAvsU1fM6fjmvNU8dv70VzNWNBAdUjUghtrErQpwwjFYBdxoEYYIbQsoWMqCzx9Eum4dfFVLuCZco00kb7sGCo5iTOBZnkPYqs9X87x_MGJL8gcuHm1RhTwGv3yFg8E3v8T_xgx68uI",
+      "width": 3024
+    }
+  ],
+  "place_id": "ChIJhbeaOwDTpw0RHlmpLQk2Bv4",
+  "rating": 4.3,
+  "reservable": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "types": [
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=18304377148542638366",
+  "user_ratings_total": 68,
+  "utc_offset": 60,
+  "vicinity": "H9VG+7QR, Bd Moulay Hassan I, Casablanca"
+}

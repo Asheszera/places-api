@@ -1,0 +1,264 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Lucy in The Sky
+Endereço: Capital Tower, Abdellah Ben Cherif, Bd Moulay Abdellah Cherif, Casablanca 20250, Morocco
+Telefone: 05229-16496
+Website: <https://lucy-in-the-sky.com/>
+Google Maps: <https://maps.google.com/?cid=2847409424908081824>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Capital Tower
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: Abdellah Ben Cherif
+    Short Name: Abdellah Ben Cherif
+    Types:
+      - establishment
+      - point_of_interest
+
+  3.
+    Long Name: Boulevard Moulay Abdellah Cherif
+    Short Name: Bd Moulay Abdellah Cherif
+    Types:
+      - route
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  5.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  6.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  7.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  8.
+    Long Name: 20250
+    Short Name: 20250
+    Types:
+      - postal_code
+
+Adr Address: Capital Tower, Abdellah Ben Cherif, <span class="street-address">Bd Moulay Abdellah Cherif</span>, <span class="locality">Casablanca</span> <span class="postal-code">20250</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Dine In: true
+Formatted Address: Capital Tower, Abdellah Ben Cherif, Bd Moulay Abdellah Cherif, Casablanca 20250, Morocco
+Formatted Phone Number: 05229-16496
+Geometry:
+  Location:
+    Lat: 33.5660377
+    Lng: -7.6593546
+
+  Viewport:
+    Northeast:
+      Lat: 33.56724138029149
+      Lng: -7.657885819708496
+
+    Southwest:
+      Lat: 33.56454341970849
+      Lng: -7.660583780291501
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 5229-16496
+Name: Lucy in The Sky
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0230
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0230
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0230
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0230
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0230
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0230
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0230
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 2:30 AM
+    - Tuesday: 12:00 PM – 2:30 AM
+    - Wednesday: 12:00 PM – 2:30 AM
+    - Thursday: 12:00 PM – 2:30 AM
+    - Friday: 12:00 PM – 2:30 AM
+    - Saturday: 12:00 PM – 2:30 AM
+    - Sunday: 12:00 PM – 2:30 AM
+
+Photos:
+  1.
+    Height: 4080
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112929400117615980510">Hani Bugshan</a>
+    Photo Reference: ATKogpcEXUjT9HFUigZDZK7qP9neCFo-4d3YTnWqZmYRi0gB2UQeCFg1aI2YU7cUcYiwysKmyGhV8ewkB7UZ2aBawN333gYNyhboCZJQQYmvPLL7JnH-w-eDPErbV5lDFZADInOJq0wPU-nShxNfcg_-BW5Tv9yErHZzv5gh8KAi_mFfNcZ1Hi2okmqAglN9COEa6A-L9RlJNnxxHc6nDT8cKmYNO4IvRGDZ9BFY7jGZ-R5fQ4jqL_r5_vKxKJj9Yw4C2Mavw3t4t-sdgg5LH0Son1sdfFYSjySbbEZvzzjW3NodZ6uH8O0RwTxBHDJoxdZeI6BYkaEKAHJn8J5Upz-1m32YxejMFvNIdfNb8JOTsWxGcmaryvococoQhv6MZ_pRce8-JxQva8XEwg-Vz7tRezDaPB8LlNlhYTITiIxCe-V7j7w
+    Width: 2296
+
+  2.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104159506625400922518">Abdel-ileh c.</a>
+    Photo Reference: ATKogpch_MWj3k_rb16HD5cZhT84BTf5N0r6Ay_VnVAh81BCAgXMxb_5LyV9DBGgsn-FrhFL3QvRq1j7B9HNOhqHDVdxc9xXmNj0DYXQ9Ykb3QJf7BmdEqi9l9JDVv83KpDjen8Oau-hw_dnznTwLJ_Qt7EVtNIezaXzU4iRfooEJrMQkisL49kKZ-6iYvs53n6LojUDWbjn9Hcyh9zVmEPdWgCNAfhOSCjn53FHHzZTsSmCw7_7ruf1ara05D97-Vijw-xtai1uEDRTlJ_Ju9EenDlqNVXQPknjKHhjcrqSj0OQdvrn7yKn9_Bn-BWBspHFECOGg9rESpF0dDNOCGgm2ItTQrXGIdZM3XA0ZM8Wkh51Uo3KrEz3eo9RFDBfmgM5pwzmnxgelh3Dd98p3ImmYaabuY8xWdVS58VxcyRBAiYNSEqylfmBv2Y1yqL7HUpW
+    Width: 4032
+
+  3.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111300374148583873625">Lucy in The Sky</a>
+    Photo Reference: ATKogpfS-NBxnKAckprJll79FAz_O6S1MUa1JKgCUKN2VVY6SlGwMfYvuG3HwBB0NCD9lGN7x--zq07MDMykJ9VQx51rm875haE8KdILfw3Z3bf81-qU_TSmafOYsL7IyhwuEoMenFvyGhY92l7KuiHGJlbQi_L0TjD1uvf5BNvgqgsMs62JFvMuGSpNjmPfBeHM7DVpf6TzhfTUMKmf5_iDp6odzmjmT7TIexMDPDe8kZB2I7_is_mJSRV6oSfXXM4bwjF9Pm9ETF80b6GibX8L9qHRCCklspXrqcrJgqYWw9MRLw
+    Width: 3599
+
+  4.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104159506625400922518">Abdel-ileh c.</a>
+    Photo Reference: ATKogpe3IdWinPUuFsd7vDAZNTGJfDwxN0NT65833176P8jb40HQt1x1CQ7XLHWW71Pr29eYihTU2WseWRerFSXkZK2cu0vOKK_fICNWhIPdzSMA5UG31fyx918Msq2iuTXMkOIr8IY5gkV1lWSWpnnnFbZ3rIulKfJGwbJBjn_RAfm3QP4M0TSEQXrFY2yzLb5FE4kxCc4TCputwRDz7z6Z0TNJoCxYldvs5NhwmMfSrfCoptFO4U4XufrdcSX9QyCYnd7WEfIJsMGIc1Mkl6bEymZmnqdmmTXScV6xNB_-NwyZ0SrH3l6HmYScD7oBXLHAHcXOoJZQhddyo6i_3A6Fb1-UlwfwmC-dPFImYxtGuQKO_clw_tZ2z-yT8fLADDKBA3vR0pUOUkopQa57IQhiofyDhHDDeC4XJQhexDL7QL4a9RKzJVvPSTsOddO6bc0e
+    Width: 4032
+
+  5.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112617003738708504397">Ali Bajaber, MBS</a>
+    Photo Reference: ATKogpc0fi73gYf0Q5lANrWcCO8VagdkljuSrprifJFJYpOlRh6oDLEw2MeWup8-AbFbOU0Oz9TP-5q8tup1NnwW_bSYg2eeeChhtADSm_xPP4-z_DA3Ad1f5HRgDefbCwB54ipy3xCU-v_Evl13BeHHb0VUfmIXcnxRwyVHZcUm4aZZGwZZGKfLx9lrVSsLvBqQRnQBnts6rXWQakWC7tQVQZwMjUBUbAn4iOnBSFTTFF2y0nuq3ZYfqPSOc1j38xEu5c66GBp_j4vggO5ORG2Vk539J0nBAbhUYnQcFbtTHXKrWmTCjUTdECI7dpRBQjWGTk73RP7vtJHOsZU2_RH24tCRBZ5t7rvKgvXCClyOuLUVGyWIgaKGGB1tPKVrMD5KdoH2S7dfSN5QKUTxT_eb0q6ay7a0eAfj_Oc8htFIajKqxql_g_YdItY4WdiX2w
+    Width: 3000
+
+  6.
+    Height: 1564
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111300374148583873625">Lucy in The Sky</a>
+    Photo Reference: ATKogpd3UAcnVROm5vVwnl8tBHAz_77usxjShviwmUOM9xQ1TFkYXHjHlU79-8VZnconKywBJutsFnBVvrSg8bMSf7IGmBuJporFsskgbEFvWBci5jscMglOjro6zQ5VPZq4H13Jjj8fqeYw0tEA3goxWYN8-doIi-hSPik13bpGJ8RYt_pp5VjnAmPtRz-O3vJ_AqLC6W1BJaVizyZ-6xXpJVT3iXMi2NHCkAQ0YbEDMRM_D9DsaL-59aysza6Njy3iRfeTDtnVBBVHUC9KO3BFAY4eu5raRPbPI2hVEbgntqDwGw
+    Width: 1172
+
+  7.
+    Height: 2359
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111300374148583873625">Lucy in The Sky</a>
+    Photo Reference: ATKogpeVdJ0vZ7Rvg1LTyAJnq3u2_1uMquPl09jusub8RbcKZMyf2cTWhrIBOWWyzrrQlDeldnIOO8STsOo_tsCJn2QaxmUHJbAOtjkRqH-i7VBIymTfdZ6qNPs2TzM6j8Rll4C2yV2rd0isKKJ4smFhPdUQP1NsQyIEB-h1FFo6MsmXs2IdpcSvLqPrM2TOrHz8k-pMq5jwk588U87FryzlSV61cDf1FvB_aGu0mCgd7C-Z1bQL9nFcn6ovuWo7A3VfLN0BnirtlDpPeo5ZDmziqGmOBwvCp0ZfwYevi-eYR7N8oA
+    Width: 4800
+
+  8.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104159506625400922518">Abdel-ileh c.</a>
+    Photo Reference: ATKogpf3bswSu8Fk72iIh6carV2jDOb05ebUqzEMLufGFEf8PYLoQHjkn2odvgMa2hS9Gk_-YeTy-aBnitE2PwIUFuTMRRUMo9Hc86omJlyJR-YlJQmuVQOQ2SMCTL9P3aeqKo6Ezvw_3uGmEINi5S4pXww7PGjs9anQbHh8Bt2VYYqrV2IfWQlmTaM1n0UaA1my4UTvN8GU7DnZCEH5mdMjrIZwfbwdonnJiYFMXX_bAXQOr4EaJ9ug0G6bqnzAEz2VwZo0pjWC1lzZQR3Ff57nw4pArdudpmm0stgAXK47JLCSRmHwY-wXfML9BZ4BwLdivistvJRtpTIdqZv2ksRrR8cQ2tnP7F8OXdFYkchoNInHfejU4sRWPQw7-axbuPrGTv901ARfP7BRp_4525v1o2YV7KIpCjoeo8t47fYBAHM57mTklwQV514ObGvvYjEw
+    Width: 4032
+
+  9.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104248641646270142422">Charlie Zhang</a>
+    Photo Reference: ATKogpfT9yyD5eo_R-FJTJe5mY6fE3oIlKodBJsuA1NOC0Q4GGKaSKKVRnqNZBN-eIqjHkEuwDJm3iKsroa6HEQHwVDK1uHS2--jJbCYtVnPHWOt523cAcgwfa90mYMkg4gQkqQGtB5zfQZ3kcn5qFbPehSpP8uEY2ZL6GuaJ1WMppQ4q_1SF3NyrvhTNL2NA6xUI9DUNNehSpvlruzTL1w8TAnPQoPNvkuuUN98sQb7y4VVb8iz0uRYt9vGCMjZbZ1Zu3k5weMJFurmXmV1nv6iKDO6527dp9igylEXhrqV8vpAlNT9FRPZl0dAbH9SHK8ynk2aoxW56IZ2aiep_O76Gu9SP5bp1MicsUouYXigl6um9CxdoiScft-mDBwu0d3DW35tzK55A1IZSp1KsKosK2JUm5QqjQGco05-U_b9aMtlYg
+    Width: 4032
+
+  10.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/115945911018010407378">Ralph Grob</a>
+    Photo Reference: ATKogpfEn3miJxC4ZSIvG0Yx_1pM6DsJdHMra7sBm4BW9BR-KU-OwAw41pbI-9BDGi1I16w7mtJH31YxZv30RIwxzBQN0nQTVGgYKP11dEwi8BqvBZSCwxhsqQAUb7pjsPaNH62Dk6WqPtjLRQ3YqgA_AwPQgf0CHc44-OD9ZI5HQdNG9JJY_DZEEGtE4Xw7P7FSLeN83Mn5KJl-X87w7-Z2wP_VfCFzVlBxzxKPGaqWpzGtxvwfF5wbMkGkUCS9Mk4ErFGvYemzpCHtTXEJvtmwNeCG0-0B-gZ1-SUOdyJHkYyjRy69qSm4aIu97h8W6boXq3XdZl9OxDhw243z7EtDN-iwsSMuLcSM22Zbx5ERaEWbg2yvdC3B4vL1bRNgEo0wpoyuLWYYTfAecLC5gJvrqg9DX4SmWjLuh8xy-XVaGZ8
+    Width: 4800
+
+Place Id: ChIJwbGugGjTpw0RoNq-JckHhCc
+Plus Code:
+  Compound Code: H88R+C7 Casablanca, Morocco
+  Global Code: 8C5JH88R+C7
+
+Rating: 3.8
+Reservable: true
+Serves Beer: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=2847409424908081824>
+User Ratings Total: 664
+Utc Offset: 60
+Vicinity: Abdellah Ben Cherif, Capital Tower, Bd Moulay Abdellah Cherif, Casablanca
+Website: <https://lucy-in-the-sky.com/>
+Wheelchair Accessible Entrance: true

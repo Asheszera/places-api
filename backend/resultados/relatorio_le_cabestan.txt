@@ -1,0 +1,269 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Le Cabestan
+Endereço: Phare d'El hank، 90 شارع الكورنيش، الدار البيضاء 20000, Morocco
+Telefone: 05223-91190
+Website: <http://www.le-cabestan.com/>
+Google Maps: <https://maps.google.com/?cid=16113631857245544990>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Phare d'El hank
+    Short Name: Phare d'El hank
+    Types:
+      - establishment
+      - point_of_interest
+
+  2.
+    Long Name: 90
+    Short Name: 90
+    Types:
+      - street_number
+
+  3.
+    Long Name: شارع الكورنيش
+    Short Name: شارع الكورنيش
+    Types:
+      - route
+
+  4.
+    Long Name: الدار البيضاء
+    Short Name: الدار البيضاء
+    Types:
+      - locality
+      - political
+
+  5.
+    Long Name: الدار البيضاء
+    Short Name: الدار البيضاء
+    Types:
+      - administrative_area_level_2
+      - political
+
+  6.
+    Long Name: الدار البيضاء - سطات
+    Short Name: الدار البيضاء - سطات
+    Types:
+      - administrative_area_level_1
+      - political
+
+  7.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  8.
+    Long Name: 20000
+    Short Name: 20000
+    Types:
+      - postal_code
+
+Adr Address: Phare d&#39;El hank، <span class="street-address">90 شارع الكورنيش</span>، <span class="locality">الدار البيضاء</span> <span class="postal-code">20000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Delivery: false
+Dine In: true
+Formatted Address: Phare d'El hank، 90 شارع الكورنيش، الدار البيضاء 20000, Morocco
+Formatted Phone Number: 05223-91190
+Geometry:
+  Location:
+    Lat: 33.6081836
+    Lng: -7.6554723
+
+  Viewport:
+    Northeast:
+      Lat: 33.60948348029151
+      Lng: -7.653993969708498
+
+    Southwest:
+      Lat: 33.60678551970851
+      Lng: -7.656691930291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 5223-91190
+Name: Le Cabestan
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0300
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0300
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0300
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0300
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0300
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0300
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0300
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 3:00 AM
+    - Tuesday: 12:00 PM – 3:00 AM
+    - Wednesday: 12:00 PM – 3:00 AM
+    - Thursday: 12:00 PM – 3:00 AM
+    - Friday: 12:00 PM – 3:00 AM
+    - Saturday: 12:00 PM – 3:00 AM
+    - Sunday: 12:00 PM – 3:00 AM
+
+Photos:
+  1.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116616051168336511458">pescador</a>
+    Photo Reference: ATKogpeZbUF9yltz91sqsfzWdfALMOmfZiAD8j73LiRn8tydvQtENO1EDQIYiFMOsWonof9XwmTXBb627UWRXQgKjidNv_lyw6CDX8RveZARErOyjycVcM4EKtVT3VdGrXU7lVxGxYO-TKOZs5LxyW3NA_KitTpLeuiW73Wjgaa5DPDIOlu9b6r8IUMaAlZCyP6qOw5wJcYAH_rF_4UuwnNVerCPxmpmH9FpexsOvPPb4h88RN3WMWJFLeKxp6NfLzL4IgIuas9byX3nsHnYLbOi0iyu_ylURUBTyUuSGdsRf7V2TDKI2MvUi3XoHbQuM9kpEE1zFF-7oR1CpPXe5QvGJRCLi4OH7P1e_I4WKfLcBtMMvvjs3tKX21P7HoyLSdBYPOsw6l1rbTeBqNrfsf4MS_4F5eruIeRJjpb8tmWwSXOsAGThvwyhZ8CoCo6_BL0p
+    Width: 4032
+
+  2.
+    Height: 1296
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117159170472241326863">Cabestan Ocean View</a>
+    Photo Reference: ATKogpena5dpTK8BHyigr59No_Ctbr36rEmOo7CG9oiuqdgPk0B1kords3QhEJA7530UASY2tmwwl07Pr8n2Nm5QMiqDGmBQYSb0roTiBVVid5tQz8VtXDVEGyQSEyvGqRnfUNoOhinZxNK-sidsx4WJXGfmC3T8NmVX7bsM4wAl-w0C7oRM0XkExhAdqht8eEKl1uBUl6hEN6LqbldXM53x2ZJ4rpoJoSviFilt8wpBKuLMcej5z-tSPk99G6X-uLyUklib2H0Wvt7DvMzUiCE05l3A7FfGf_cRaIt9u9Oh2hGdvw
+    Width: 2303
+
+  3.
+    Height: 2354
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113719170872923768109">Y-Hama</a>
+    Photo Reference: ATKogpcmLEvsBp2eFbp1ZcyEWaDIUgqNL3tmY025UklbmRHXA3ytjr4rmT4VxFQmgMsfoh_p36Hb5dGg0KECMNLzg3OUgUGzLv-gacBgMHhEBqUpkmwRv74VmC4jAQxsT-FQdbTBxcQi4N_OxU-0CDwGYnKZAcKrSMKAwgG5j16VI8ewaA7p9yAO6P7mjkJVhmdvaVaU9mmoVC5Nmc3VhqK4McucqRQL5OSiB_RUeIlhzmMr2IcxOZk1Xn3ZgaEopdsJCFyheMdGx1UkY6CcitcBzGhAZ6wjWQPZsgdBWsLN8_25Crxs0rCxswk8Qqc9D4MRFgHU4DEBu_UCrM1nvaDOx4WRJfNMIVIp7JlT-bJXTOKAOXWyjHKa-I7zW57Lq-pWjfI9lfauwhKolF01A-GC_sZ7lYGRelVnLG1eQpTCs57_wnMm-odxJOhb7c8GTXXx
+    Width: 3139
+
+  4.
+    Height: 4096
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/105622420068752249325">Александр Панфилов</a>
+    Photo Reference: ATKogpfW5-4XyNec7KYomdd2ohlDwJ7g5uB2bk4qxNS2g7Rx2LOv7HQ0T8Gf7IzoPt4cts0laEJjZTXmpNmzpqXSybb0o-rpNlCLU9Yv-vXO_brhU86tlhtwcQGv7Vc6__EmwnZYOmtAg64dU5-IEMib3UdJL8WYwKvqDfocV-b-2IW3lhiCn1O9Zab8sBumSml2spARQkphZcg8tPCNhv8X5ymZbN45_ye9b0zaLUjQ5HKm58bJrGQGF-b1Ueykk2ZnrnQ-cokRWj68zTGqEYOop4P2AV7tSrqpQjMJMb2-V0Flj6UauH9sFugMqqSfNdIrtmoYNbvQ965seBlxY8HFInhx5l0m44PK-s1nK7IQTtASv41eg6ffAnaEn-M0WjdWGX3B42SNBcu-RFV7ky9qzpRyMDUuU2reYl9wzH2tjUZStBTK
+    Width: 3072
+
+  5.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107015149842587328740">J T G Nielsen</a>
+    Photo Reference: ATKogpeqO6iXy-ST4VUrwnIRoLbueDuQV8wbK6KO6a5ZJGRAE1_TTvy7X5m3z_0sqS3KaJ4oQbNq7gxMrVMM7JvbK1zHgmvF7CYpavMJx3alIbVx0OUS-xSUtSB_epXldoXg3-IlRRFs8ruX_qU6AQE5somYcFuwbxHIb_rUcpkGEKxBKbTCMhvQxHJqUh4dMZPrEEOFr2mt4_6PwPRrT8S6dasruU7Khyyo6SFKmddEfdsoB8LnG8Vj0nS5cCzFVXZjp1vkTABSt7sfk8929H5Z2qEhLAsx6UfQyc6gD55JzJgDuZC1ed3JW-BZhBdgDiD5SMeobrLj_p8URFHVDsTo1Xlzr5zb7EY7eW_8GTx5rW5oVlzIglbAMxtYOcTwAZTtQKtbuKBbTY4ChPxJhO9oeupWRUjW71xiZX_OAAZGm7NAfL_f7l_XimENZQtyBUS9
+    Width: 4032
+
+  6.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/110916630616739233035">Audrey B.</a>
+    Photo Reference: ATKogpetqKbpTnavGXOHv_GM-3pdeMc4du1hUzMeP0RbIMYf7MKd7uccPtV8rz_P_qfQPayb-lAvU864Ox8ajaKbIyoZd14TVGB5bj_EzBFaKfAEee0kpRo08ouT6XW-bMzmFiSHyDVQGkCIcYeTpFYwhG1nfz8usl9yOHh8fQLzIY67OgEALU7NHYgBHtIkyJFtsX_mRTj9IHcm3ny9jyJZlRmz3YcGXbl7zB2HbaOi-_mIXjBTLifJWGzMeK0mlwS_XyQeMOHQethbHw-fNwPCW-L2dZwZxUuWzO5UGMgRADTUlQT0yYAx_GXT9VSFWqZVsJYeUr0CydUe89x5FSmBZsBPG8y3fAkEeO4feuv8Rdo0Vi58ZVeGElRlVHZUJVSDD8jV-uBF2faKi1WvThLcfEVGYFSw7XJnaOhR5-IvUwtoKh0
+    Width: 3600
+
+  7.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113156453684502026693">Sabri Kürüm</a>
+    Photo Reference: ATKogpdQDRyrfZoSn-UnJHZquJR4xLd71N0yl4w4CGLwwYtbg6eswyWwXgsOBbTzFeX7NmptyiHO_BOqVQIvBUSNJPHlS1TF7C9AXuFUeiOKeTwMtGBbeV_xQUvwT2YV3zFArQAUPApFeC28iF0JzLi0aZNUN1RjYJP0edA1Z2eh-OWDPYdPOaI-yFlaIaWA5OMnAoOj28vYbU82IU1SVRc3fl1K7hYNLNym9c2Q6DG44t259l2LB1MQeDm81TPTlskkgg4TRcLngblH407SW9QXk3fR5A5IN8DvSQldNsn3YRKFo8mRw9EUI1b_NuSGY85JTzknoj5dTjK0_K_7Tdc09_Kef7aLdSrVlS4GKvg7_eJuvOpMnQVHx1jT1jFDMIrCMVGYumFiMTXgkhINYPJAQfn05UhcoGA0XNqkIQ14KA4
+    Width: 3600
+
+  8.
+    Height: 2252
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102228407075495417305">Rafael Luis Mondino</a>
+    Photo Reference: ATKogpcZxyE4PtfJr6jZe2zdEQAnPLSq594la6uuYEvmhN9uJNx4s8EMYQ_fk_Ezpdjtghm5QPyz2K2NL7cpNOlz88oEsaTZp_l4H3TRgc5kp6fmdc6skZDt_U4o6LVnE9m8Nq3ihEIxlWaHidxiezTBmnLRPm5jFhbgvb7tH5HTo66yzwJIH3uVQ1G0rxb1NGKNfdi3DkxMBU9kSyL80Y6Wes7NFcI6Nf_NDNZoiR1m7COlspsroX5P9fLXYpHUvRC6G45eXTgJuFl7r4t76WVup2ADFxiVyy8URkIDDGRCU6jJteEjCjiUTuQpaPV6qombnqEu-yqAU-hYDKybmo_VPV3BiU7pBQEv8qNcefM9Z5Y2d3Lsh6yXsGemwHrL3MRY4WLXhTh8zrk66hkohun5msXgo2u7jIk42WWWS5V4FYcDim1vBQEVL--ZRv7-zReQ
+    Width: 4000
+
+  9.
+    Height: 2698
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113719170872923768109">Y-Hama</a>
+    Photo Reference: ATKogpcLsv5lCZVX4umFEs-FxLnmwutyl3s9kky_kOJt78gLJOt3qaagdqvkD17Do7tFlHFdwGLUkIJxITmFp-D7xFvq-wuJOiBArAby4ORic0PctNDi0V5SYrxdLGrzzDBMq81pR-1vzil55TBYnXAqhuLftd2M9ShGwVpjD2akzLYT2Yrt5cqyqrmw6qNpNrRSLPiB96_1r0TRCrP0wrN0gLOYzyMi3ocqurUvFw3j-2QQ4WHGOngJkD0X3cnlPBJNAMKSdITG1EdjS9cIHRJ6n4Uu0UPljz7hQLUXragole0OSeqiAJ_ptsorJEu37nY4bQBNwwSiSCgECaTJi0sfG0ZAw2nlq5kVrlaTEFIx53_MKEs8fngOeiLcpjVTMTGfC0XoV4WWpWCitLhryFcE-WPD_SYqQS21Lq6Oz6i_id41WxJKVGKwdRSuXHsubHAE
+    Width: 3597
+
+  10.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109087323244429285049">Ben Tebourbi</a>
+    Photo Reference: ATKogper2XYJvb_gyxZ2pPQDGrkkeTFs9Yb9PzVIRn7NRRM3g9cVMQjOMotjjOFNd1Jc-DqTmaWdUNkP3vw_8uUjYpqkGKvNUcq_CAza9aUXie1rRVhtAEayov5nAjj_pedrnQYy5AAbdFWThdlz7wpC2rCgJnQTETdOAUOUyJ4Z_-694ixIy63LRFAxVUlWlJjW-e1yKSdlu1EUn4aACirmHU-r1HHq5FJbsx1aNUFBer_QX5-gHMznWy2tzhLjB3XKOXYbS9eICHQeFFql1fCK_ogW2MAgp5Iqg0V8RpC9ZYO-_rxiR2vWUjLqcxoPo-922maPSrMtwSTIZog9hzinvMoKt8hPxjXz4Ge_u2uiuziwDNbuKcWT1HkOzj_bweSWIBvwqJwSrvDcpE0RiiCCsk2PsSIHSckoIRwUiwrr3YM
+    Width: 4032
+
+Place Id: ChIJ5ewLT6vTpw0RHuKJ7Mwen98
+Plus Code:
+  Compound Code: J85V+7R Casablanca, Morocco
+  Global Code: 8C5JJ85V+7R
+
+Price Level: 3
+Rating: 4.1
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: false
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=16113631857245544990>
+User Ratings Total: 5163
+Utc Offset: 60
+Vicinity: Phare d'El hank، 90 Boulevard de la Corniche, Dar-el-Beida
+Website: <http://www.le-cabestan.com/>
+Wheelchair Accessible Entrance: true

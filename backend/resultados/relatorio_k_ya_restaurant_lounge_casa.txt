@@ -1,0 +1,259 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Kôya Restaurant Lounge Casa
+Endereço: 408 Bd Driss Slaoui, Casablanca 20000, Morocco
+Telefone: 0662-327178
+Website: <https://koyacasablanca.com/>
+Google Maps: <https://maps.google.com/?cid=18010086597121253275>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 408
+    Short Name: 408
+    Types:
+      - street_number
+
+  2.
+    Long Name: Boulevard Driss Slaoui
+    Short Name: Bd Driss Slaoui
+    Types:
+      - route
+
+  3.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 20000
+    Short Name: 20000
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">408 Bd Driss Slaoui</span>, <span class="locality">Casablanca</span> <span class="postal-code">20000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: false
+Dine In: true
+Formatted Address: 408 Bd Driss Slaoui, Casablanca 20000, Morocco
+Formatted Phone Number: 0662-327178
+Geometry:
+  Location:
+    Lat: 33.5933876
+    Lng: -7.654662399999999
+
+  Viewport:
+    Northeast:
+      Lat: 33.5947558302915
+      Lng: -7.653202019708496
+
+    Southwest:
+      Lat: 33.5920578697085
+      Lng: -7.655899980291501
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 662-327178
+Name: Kôya Restaurant Lounge Casa
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0200
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0200
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0200
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0200
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0200
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0200
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0200
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 2:00 AM
+    - Tuesday: 12:00 PM – 2:00 AM
+    - Wednesday: 12:00 PM – 2:00 AM
+    - Thursday: 12:00 PM – 2:00 AM
+    - Friday: 12:00 PM – 2:00 AM
+    - Saturday: 12:00 PM – 2:00 AM
+    - Sunday: 12:00 PM – 2:00 AM
+
+Photos:
+  1.
+    Height: 1350
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpfHmfAJOSRCNjfUfN-HPp0vWFHROHihdyo_Wb4HnvetM8wfgoSywxMuY3PEbgROALbPpPPIhOc-WRNUH361xqtk3Ht4Bq_UkkOf9HQUwScdR5zKBZzzuR6hT48Lk7R4XmVmjuE4wBtZRSh6Jp-uQkL3QDklRESBpbt_Bi5yB7mdRGPGkvP-vFhR0yopONOlyHX-r-eG1o435t59XPHsTsvTF0b-epYsgAeu03nmM67NmqgFrsVCylA5aT2A8qzOMjJQaSBaij_nj-eLK32gugReQxYJFigGenAw3CCWeKEHIQ
+    Width: 1080
+
+  2.
+    Height: 1909
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpdTchz0ED463W5HMljvkuR-j7HjHlZCDQXsnLf46vB8ostLfCynkkwlYQcwgwiUI8Px86ObTWodAIuCfkSMcueQeWzbYUWWNh3TYYyv1BCP0kKaGituwhm6Nk0k2jBQG6pLNDinFx8ttXqUpduady33daYS6_Lbf0BggPmcceUl5GdEQS3GZzf7isVTaaitOcAUZ7LVyBuYQOBNU2_LYwg5g9XKEEbfAoHpTos1VqARXaO_cuxhAaP248yKQtCCOjzJ6xCLEhJnoHo1cFf_sVO_fngyYEXLRRAlCwsbeez2Rg
+    Width: 2863
+
+  3.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpd9DPRC22r-3JCVHgAVrI_GJcDBg3-gizc-_gGprpgMbGKKu7abevl_KocjkxApLRYYCNnB0GdIie0WFSZKpo9O2oRws_wne83y8590KQK3TqijtQzH_Dm7OWLSLH1WZ5GBxyBEOim0VeCSWXTUa8KXni__hUZkq0C6VHg9r5X_rKP5QWf68ifFXKi9u1GORtMjni70R2SXJQQizKfzdRzs0FNbNF3Md0Mi8BnHILQRE6thu__6u_rERRikTsh1ZZs7hAR02YZdCKdKjZlYUc5DXHHnmzQrTnwNhKx63GLFaw
+    Width: 4800
+
+  4.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpfY3fFTJHImKp9vdxhoh7m1YLIlGI-Wgzk7Mz7MZ3PmEgs9yGCTekSCaLhcxD33MgGrSN7xjNnzYfhYkx0EMRhiv0yMWm-iM50RnTWgzRCye-0_vSp4a7iVAVNb9DBOMoyBLZ1rF36lsdVmxidiv5uZnfufSrDJFD5tJK8ramyUuTztwGCi6FEi6C7U1tazNGziV4JlsnmuwWzENswjJ2Xh_xUX5BdiMLc0V5IIyTPSrJBSZRfplVAZlj0qSUeMJbuG1uvKHBFKwIPJdDShQUogromQUuO3-Gh_DuzwczotiQ
+    Width: 3364
+
+  5.
+    Height: 1415
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpcZfEq37fby9NYHtnCj1yi_IKnsBS_FLLALNaRt3apORETQcoJfgRPu8HkCBhd10mgJaPkfcqk8tO6Vqa8rtHuBGWWw0QhEEm-UYu8rXhOlYPcSfh2Jso5j6Mmw9nCtvdJ0tikMHGSnmnBmN9u_UTaaT1stUMSaGnOLqaqyzY3S4n5QD9JyKw2TUhUYiDEpsSoQFM79xt8sQQzX2TeWDVhQG9j5NVqebcHbywvef7g6HfZOBZ6SJtM64WWMEj4H5IPocagGk8aOfKAss8hhL7Jm7DGyTXg_LUQXCRnubNqsKQ
+    Width: 2000
+
+  6.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpdFNbUjkFau2clZ49nZ-GzHUOFVh7GH5yHHzqBKq_Xi-VCexbfjIp1_SsOOasOP6eO4UQqqvKIItNB8fBNqecBs_-PZXmBvSwRmiBsWQQVGKGhYum8vd9J-n3230Cm90Uvf3eXTL-dSRXU5GD3x86p9ClUI4kOKSwncAwC8YBAqe0o_87Qrtu11wpSarw2Qo2vE3A_NJOIJJU8VbWTz8Wq-EbJzvG3x9POsNt8isbLDEoRG5RDC2cPDBme1eMjAZjwJTrkMr0o1tPJI25C8AJ3LBYk1Ptkf0Xq6f642h70W_A
+    Width: 3200
+
+  7.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100720366447060737501">Jalal NOURLIL</a>
+    Photo Reference: ATKogpdHQ1lhv6oi608dq9-GHGImndzP6J-SGOX6NOWbZXCdKa9AZI4F7NNL_jSoQVYANpU0ONZfN9zBtJgY3BZAWy3YfA1n56ahRYLKaAXZ79X3DTj22lgoFtOW90sax-r7GmXeWb-nYTmqRRjg8sF0GyuBZC4zTHnSyiQ_KNJhbARCb5DHp5q5Y6in-TA-biJa0095dcDWmFl1dYpXU8ElkHyKWhkWKEZbVWQPEgqvjUGIveCBTKDNKmEG1I8uNlmBMEK-Y5t04R__JN4HCCGBSdNp7E7_58hErjS2-Qs3voJkgFYyH_psoYXzzZsvEuV7sSl78n2yIZfMnkjQf86VQKNqkxQJ-ZgCDnBqKRubyidUBlMlTrqjNSjjB9vmLhVwijThlFrOFd-FnmJEg3bcG0g9Hdpxylhkh1CSH8E5Dw7I4uid
+    Width: 4032
+
+  8.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpfXfNltW3sPKSWoyn3TiPH9RZPCOVPykR339HeZM0gpBkeEFEbgyPh4LpJVki8Bd8wf0Ut6FXxn0KtdpoCIW3DG5f4yROZnPHJ_QkxQxrETWlBYCBiLF29wNMIku3moZLWMSQ_QGTjgbbKegv1uMssCnyVRXjvWDZ2gVVWl5-KRMTo3xdC4dXPA4TMIQfs_TKAdcJa2RSJVt3dR9zK1MyZ3yCwDXAeSW4yewfyHKyAzYkI350SR1DnQIaa1-HImPfyFxbuy18xFb2g_UlqClIgWqOgpwTGC3TA7DxDiZR36bg
+    Width: 4800
+
+  9.
+    Height: 1800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112701278854299303488">Kôya Restaurant Lounge Casa</a>
+    Photo Reference: ATKogpf-2U74AFViDZZx9zwloLrRU16fGi1_jTuCIdxVjNUE2x93cYXGbCPhInqscT_tmNKkhXsfmcrCiKy5ErAjo9UaWNQSr-WFae1Y5kZYHq7tVe834VMXUX_aTxnxMKE_L4vsW5xG3hjXw1DTYyvXHe-pryiJWr_osinZbZZTiK7Pf2y16BBy4bZ5RChexI-TQTBP0C6p95HBWztk03ivxYsZKa2ALic_1ZnsDANbo0VffWNw6C7F9HyhFI37cVKQ3C8bjXp1gNJxCd-UhkHgfb4m3CUZBvgDkAbf5mmvtWeE_Q
+    Width: 1184
+
+  10.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117517373961899504866">Mohamed from Dubai</a>
+    Photo Reference: ATKogpdeuvCRR-b5_IJ6BGiRglIr_PY9cPBgHOJ56dMg9YE3WNjpNlhGJNq8cRQ3M1aupgnsRdNhzOn9f15AARZtlvhA5Eh07Q_szP61rQgOUfFbEZCwxjzvqditT-uuby1Ow37r2UDlvkCwsF6HXZ7O8E8fe4TdESR1ThGfa4bdnrlBrAkMtpBdVEfH6HeL9-ToUVlLHUx4tIlZfWXOWiZ8NGYiVtZOWBGHEmxoVxqqHdU5rTrUEDLXgFd51HibIcb8QwcsuuT_sVrriTe_RfwMfwEq8HDpz4kfjE6Q2l3ZUJPV7MDoY-y2aV_w6HJ_kpRXr3BlMbKZmQvpl0zGTSZy76raamTKie7pI7-BCy44Hk1e6IV7PcfB80nBKSVXeKAcUs-4Sdkv23v6zeQ8yqi5GwfE_FFvUIlEoikYkzO3xiDorzK4
+    Width: 3600
+
+Place Id: ChIJuXBWSFLTpw0Rm59vq1au8Pk
+Plus Code:
+  Compound Code: H8VW+94 Casablanca, Morocco
+  Global Code: 8C5JH8VW+94
+
+Rating: 4.3
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Dinner: true
+Serves Lunch: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=18010086597121253275>
+User Ratings Total: 1102
+Utc Offset: 60
+Vicinity: 408 Bd Driss Slaoui, Casablanca
+Website: <https://koyacasablanca.com/>

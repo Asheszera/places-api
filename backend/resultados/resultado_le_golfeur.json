@@ -1,0 +1,271 @@
+{
+  "address_components": [
+    {
+      "long_name": "Boulevard 9 Avril",
+      "short_name": "Bd 9 Avril",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Maarif",
+      "short_name": "Maarif",
+      "types": [
+        "political",
+        "sublocality",
+        "sublocality_level_1"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20250",
+      "short_name": "20250",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "<span class=\"street-address\">Bd 9 Avril</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20250</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "dine_in": true,
+  "formatted_address": "Bd 9 Avril, Casablanca 20250, Morocco",
+  "formatted_phone_number": "05222-36405",
+  "geometry": {
+    "location": {
+      "lat": 33.5809822,
+      "lng": -7.632332799999999
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.58230688029151,
+        "lng": -7.630876169708498
+      },
+      "southwest": {
+        "lat": 33.57960891970851,
+        "lng": -7.633574130291501
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 5222-36405",
+  "name": "Le Golfeur",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0300"
+        },
+        "open": {
+          "day": 0,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0300"
+        },
+        "open": {
+          "day": 1,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0300"
+        },
+        "open": {
+          "day": 2,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0300"
+        },
+        "open": {
+          "day": 3,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0300"
+        },
+        "open": {
+          "day": 4,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0300"
+        },
+        "open": {
+          "day": 5,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0300"
+        },
+        "open": {
+          "day": 6,
+          "time": "1200"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 12:00 PM – 3:00 AM",
+      "Tuesday: 12:00 PM – 3:00 AM",
+      "Wednesday: 12:00 PM – 3:00 AM",
+      "Thursday: 12:00 PM – 3:00 AM",
+      "Friday: 12:00 PM – 3:00 AM",
+      "Saturday: 12:00 PM – 3:00 AM",
+      "Sunday: 12:00 PM – 3:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 541,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108884233702777346911\">Le Golfeur</a>"
+      ],
+      "photo_reference": "ATKogpeKqUtFphhZiJ8SSce_5vqzVjuLaS8tKNV0oUzrn6CbiLz7jRPKer7rKn10Z44-44wn_7q3cCCIMXihIgTCPXOCAxu3IqnQmVa8T-XtI48Dk_eySU7N3kd9FN8qSrAjV6v8Dt-3rTC0kl7E_-llBe7UWnRKHVoFbBWXsQzCcSNTgi7xLE9ehRYlRdMdUKQHvjnFLaTKzc8DBGW1UOibIqjMviEftBt_4bWVPPrfam2-MkDQ80HhdUdnphYX3Xr8zFggdKnu-Mn-rvJsZePoeulcBezKmKOHm0HgOnY-_eRCtQ",
+      "width": 960
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/118054862304929961173\">ADIL EL MAAZI</a>"
+      ],
+      "photo_reference": "ATKogpc7UHCzubWeyFR5cDpgonaBNyFen0MN8t8TEMGsm400I7nSlY6t97BOkGhGib-g8KkejEDcR5S25WFj1NtENDWOFGKBOeq7uX3mxEF89NE97GK1ngMXwn4WNw2VkIsrbkFmJDExZNt_fM6xSU9jOyUqiN9HqANLS0B40m4dpnd2Hfr_ZBkfC5LSocd4fxqYgkjtG6ONKV76YHshzK51BSi5JuEGzJQA_6riNFeGqM9bKAMe8HcnareZclHoOsHFd-T1wwBX5STTkjYsDTV-vpmICyyGJMiBgMX62JGdLKH6KsthXUA7uvOJ_zye9W2_HXQtYvmvOHU8eI5vzRcNBPUN7-Jc-v63buFwinrOtM7PuCYBlzGr0MO-69-esslKHV19vrOiXRFpQXczUPjXYWbz01U6NIgm3Ha9xgvmlXM",
+      "width": 3000
+    },
+    {
+      "height": 541,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108884233702777346911\">Le Golfeur</a>"
+      ],
+      "photo_reference": "ATKogpfLwqswPjB62grOXWeI8cikfldj9itjCLgv9LoUYmqteSpGHhBjHDSD--YfoqguCzba7YkX50ynmPeBVzE8Fa9ep16M7oTIevO0H2LQnxer2x5ZLOiVdtMDkIZCqn4bc-GexwuTtwZrl_tRyE4nnqv_TqQW1PtItRt9UnRrPSh0tgMAzB8tho1XnCdsu4is3QjbcExC12pH4VjeV0zw22gUZ4mJUm2QJ--QdYlRgbnyDcvxJWBT8dHEKus1_2850FWt14GvlfjjdeMo52PLtNeJiSzup6uUH4di86vx6CsdHg",
+      "width": 960
+    },
+    {
+      "height": 721,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108884233702777346911\">Le Golfeur</a>"
+      ],
+      "photo_reference": "ATKogpenGUtA3hj61uPb20FjpgJdVl0kDgCbslZWjrz5baOkKMGzR81BcjBcXfCSDx14TNN6anktL-_ANBvde6ZoWp-QPokME7fQLitt0Qcqusa-_1KAliJyVnxFjuk2kJAsdS6kCkW2HVBVDuf3SBc-VJv1bl4JPfteRhP_aaT0Pz0RUv5GSBGua6TChb6XYqboOF6T9XlOksxl4dTTt-lIpf-kIQp60hL4PVewDGp_eVXJzfqTzmVwaWfr_DKGsZk_eVpE8OQiZl0jvdbeJwNfCzIAYodYpGrSsgOU-waQ1tL1Hg",
+      "width": 1280
+    },
+    {
+      "height": 3316,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112376836812921071790\">Soufiane Sodki</a>"
+      ],
+      "photo_reference": "ATKogpcA7i23TGjOodNXyfvyE3OSh9rOs_tXE5KIhGuY2K9H4YisQeZjzOV3kA3KltE49pAcAzZkpNpWFuSisRQrBSm1Kk9aRmnGa2AKpQpTJBYFyHPXTN1RAO0yfSZ0KzNP_HgAa7n-BVLOqRk7rLFOqJ_ddlVJ6yJNeQhLTvVrd1gzxyQXn6LMD-2IQt6KeDWjhpOSQ2R6ScB6HVw6HVgY6pF9aMOC3YiBY949wx_GmQfUh9bML_B_hNO7ASV_BKe-q6HwlcqCl7_Y7m2FR3XGdwf7oVh_qIvhtUrPWYWcFsVvEkvmfq2DE31YO7Byr5T7a-6utI9dSKepFIcuEDSuH3Oahc5_vdW1fchXidkNg5rLjZiiQD39LDJnflBtG2iMphTXM-juEVe_le7MaWqQlt957s4l-BYQW49uhc1-TM3ABA",
+      "width": 2736
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101138391840918569745\">Abdelaziz Belghiti</a>"
+      ],
+      "photo_reference": "ATKogpeC5h5_9Ss-AaMvejKKJCKJQ-2NhtJaIZuhobDqs94zxA07PCVgGF8gTWSmYvomQxfu0P_Bx0nn2EW-Wg16kE9q4PPsAaMbpCanJgag4hBDS-k4VOg5ObQzMfRIMjlLOHK94_CUIP0zBrwzlHo89D9voHt5OocYpoiSDStYnRDU3nh5i9QlxZ5tz-qwORxn-ojK5r5oX5H4rT0lmHX8n8eH4QyfhrewNZzmd4n1hCzsplvTS9AD2wTevBuFVz3xGvkcDAJ7xRBTdTa9EtGpfDCx1gR3ie4To2fF41MiGvy2sXtHOsDCUeEqBXdRbHxjuPDe_CvPWdQ0dbEFcxr4y_WGQ6IYIkU7GdDEpqctZ17hPjtOhr1vOVqV2sI-cSYPlS3a1DlhYs0VV3zMdqjbQsdWZe18XGT35lXLb0yPapWnscOM",
+      "width": 2252
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101138391840918569745\">Abdelaziz Belghiti</a>"
+      ],
+      "photo_reference": "ATKogpduQcvohGZcV1DwHZA7pHgeMrQuPgGJnXZ7FcBjs4vpjBZ94Y4OeXCTI0A6pp2K85s3YoZbk7Na9t1OglBXITNEyYawwFNn-SQ998EmMh_99Cj1t8a3XjPE5-Pil9eQDTu-R_c3SMt2P2N5MGq7wuCPzSq8Z3qQlHG861kHFbmri72q1BIkKFOTEXnBZqoAPz4Z-gGjZY_-NHKImty6k7VMIBpSAfwiUFcyPozGBDwjyITW9vNsE6GtKwYOS7O0MdPqYKdgbnZzxMZTbS6OKmzEguHjh2QxP1fOf4YwhexXeioWCaC-ncNomKzPtamYgrsYEYIAUPRdeqf2xrQwQmKkhzMIrDzINvzQiALOoGc-1GA_LL4BeNLwt8OUfahG4z9mnhmzGVh9hyVOODIoB6T0M-ic8Muq0eLZlLDce38",
+      "width": 1848
+    },
+    {
+      "height": 2736,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112376836812921071790\">Soufiane Sodki</a>"
+      ],
+      "photo_reference": "ATKogpfzYIY9swVykmUkY4M8wmPe7tbt-eFpd3RyWZgRXqk9jiPOHkBmlDEpSrtsXb5Z66A408w6N0HtiVTT17al90dC3JSefCFxh5aDYTzqqYGHjxPs30z9Obyo7N-kmVn59Zp9G2mbUpYvBH94JN-WUwWIkEMTJFkpys82dmiwfWJyOjs4rWAc5DEoC7VztzUgW9juSK0oh_d_tl0GjON5-z0m8rRq5fn2UMq1D0lh1O34YtUbhq3Cg-Ona5YJaIIjjtilVkhZkhTBxUwZT4UURQ8106jO5Vl5jj-UOuiq2bUEAI8UGVVaQcqX4hlErBTgnkat6bEX8sP5BFvFYCjGY7yPMd65JdvP28TXZ-5ajMTAUCe7pyDc3VJxmpHR7WZjtf5TD51G686Z8WhKwGvyPa-ho89MMTkPXo-seIBCq_8Crg",
+      "width": 3082
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101138391840918569745\">Abdelaziz Belghiti</a>"
+      ],
+      "photo_reference": "ATKogpckOahr_pkEpEnx17LLLxa3KjJ4SNFZ6urG9qLl3vGoWHUR8MMrxY9YQuLkWRnKg8G0PooeJhpQAcDX7yX_DoNgujOEllgBi7DwLsecn_UYGjgEr4sCGSWbsC7ll6r2rLPBPK5tr5D9Hs6kSgvyF-hOF_6F50eaJ96T_zFEbIO7H02SCiWPgpnVV_wKgqu73ZiYXw-xgNk4RIFLZaYXPLthFswKMIbrWQKyjRDPzieGYFU2kGA0EsRkfiWhIydE7INYkTnEioY7Dbj5Ic87c7lKMYXWzFnA-NgAMFgBIaAvlWzw-Rr_n3NxFUEZvLrVuHx4Z7Tu4953h-dmdWY-5uZZicaSUeOX8WQN7jLOLZSIAMjvJGQpWeds0O39JoK9lZfA736re3B6L7jXKQSXu36TzIxVjNT0HNoFjctIfiebWA",
+      "width": 1848
+    },
+    {
+      "height": 2736,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112376836812921071790\">Soufiane Sodki</a>"
+      ],
+      "photo_reference": "ATKogpcUHD29EFfesswH6A_D1fhJQahDpReQymvtwTmn7ZChifVCpEiLsTFJN2y00LsNVmSxACtnP39acNYETRcIwabLgFsd9OUQDBFnV6u1FmkW4AQzaWL4dPUoDP4Uzdn20NNGVuAl1P9AKtZo0YZ1jPZ1QowtgucX_flODgywgPODvZidrMqIOBLFzpkwBp7_Fle-ihQ0EF1enhbz7DeFmq9P9H2MUCz5UNkaj3EiNp2N6Um8RGozojU89hzWQ0JNRwT_Y2VHWxjX29M8dTQ7t07wQHYmgdp2V6P2M719exJsOPmuIFG4v9ljqjr_eYqrN4LtMEscZ32C1t9ur1czuc89EklE3G9ufH72rIUvspiscjCFMeu74cavU4wmHeVHorCAQ1a7hUJ8RwGU-b9JZNZ2eBqaOt0sQH4kREx-jlNKtTq3",
+      "width": 3287
+    }
+  ],
+  "place_id": "ChIJ0wzaOIPTpw0RGl6PAoP0jKI",
+  "plus_code": {
+    "compound_code": "H9J9+93 Casablanca, Morocco",
+    "global_code": "8C5JH9J9+93"
+  },
+  "rating": 4,
+  "reservable": true,
+  "serves_beer": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "types": [
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=11713005574404660762",
+  "user_ratings_total": 112,
+  "utc_offset": 60,
+  "vicinity": "Bd 9 Avril, Casablanca"
+}

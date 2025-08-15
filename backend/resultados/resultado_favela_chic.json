@@ -1,0 +1,270 @@
+{
+  "address_components": [
+    {
+      "long_name": "25",
+      "short_name": "25",
+      "types": [
+        "street_number"
+      ]
+    },
+    {
+      "long_name": "Rue Zaid Bnou Rifaa",
+      "short_name": "Rue Zaid Bnou Rifaa",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Maarif",
+      "short_name": "Maarif",
+      "types": [
+        "political",
+        "sublocality",
+        "sublocality_level_1"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20000",
+      "short_name": "20000",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "<span class=\"street-address\">25 Rue Zaid Bnou Rifaa</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20000</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "curbside_pickup": false,
+  "delivery": false,
+  "dine_in": true,
+  "formatted_address": "25 Rue Zaid Bnou Rifaa, Casablanca 20000, Morocco",
+  "formatted_phone_number": "0663-417414",
+  "geometry": {
+    "location": {
+      "lat": 33.5851832,
+      "lng": -7.6306258
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.5866143302915,
+        "lng": -7.629347469708498
+      },
+      "southwest": {
+        "lat": 33.5839163697085,
+        "lng": -7.632045430291503
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 663-417414",
+  "name": "FAVELA CHIC",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 2,
+          "time": "0200"
+        },
+        "open": {
+          "day": 1,
+          "time": "1900"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0200"
+        },
+        "open": {
+          "day": 2,
+          "time": "1900"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0200"
+        },
+        "open": {
+          "day": 3,
+          "time": "1900"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0200"
+        },
+        "open": {
+          "day": 4,
+          "time": "1900"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0200"
+        },
+        "open": {
+          "day": 5,
+          "time": "1900"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0200"
+        },
+        "open": {
+          "day": 6,
+          "time": "1900"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 7:00 PM – 2:00 AM",
+      "Tuesday: 7:00 PM – 2:00 AM",
+      "Wednesday: 7:00 PM – 2:00 AM",
+      "Thursday: 7:00 PM – 2:00 AM",
+      "Friday: 7:00 PM – 2:00 AM",
+      "Saturday: 7:00 PM – 2:00 AM",
+      "Sunday: Closed"
+    ]
+  },
+  "photos": [
+    {
+      "height": 3060,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112876625322750584121\">nezha yabari</a>"
+      ],
+      "photo_reference": "ATKogpf0RRohLV0spX6sF9uV9kb9Xc_abX6YgfBdlpDfFMf3Kt4tH2VjCWw-2CtxwJ_aHPIh8Msf4ZcgUmFbhKBffmTlmMNCCX9IGml_-HQ_2xIEj5eIeooz6keZFqRKOVcZMtiH0HcRyNY-vu6EKl1XVjSnVWfZAKXorofT_jNDvN3lpTtON60dLB4xfin1fkYdSGjw0w-XXn70iuKIoLK3rQVPOQn3RLHXbeS8zVf0yTDtF2qB7oPDbgay-1KFYrhbbnTpYL7Mw7BzexVoslIT4PIvoVUMSlZBLYKPh_C_4mLcA7ihto7PKA0PtqQ-Kqi0ADM8ZeRcR0oVmKlTPvoXk321o1mCPXvlAbNE3xrIuV0U_wkIt0ZQE6I_qCgCKJKhjsHhWEdh3iMLo9lRqmDo6TyN08zN4TWcb9GQEOGAIIiGoZI0",
+      "width": 4080
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101128706588128539287\">Majdeline Zahraoui</a>"
+      ],
+      "photo_reference": "ATKogpcnbCZNOHkA5HGvHovZckHb1LbvzI5anko8bu_RNR1ZctTK7mIlf4CP0csD_GAnUtosVfeZuMhDD1qNVjPo97bZgvhkldXd4BKEFcyQetoi9Fl3AmCpCp7jHPOghSxRWtspC6YSRJw3MihIowzUuJl52vMVUS06gF7E95fWY4i4ybkBDvjnurhbmREwsSvmDfuWrrUKIDcbWaze6rYpmK8HvCYPJ9O2ph32eYdiNPV8VDX15hiOxhzaEo3Ioa13UzMSHmpBZ4rY0jhdzk20rR3_y2qkqBxVVIQVxz1e0WnbvB3OD_9dnnbDaiQnKfCkLY--Q2cgMRtmsKWo5wuDVYbtGPx9WJbLNnf6psrrXfqOZCB93kfgjWvJpfl5F6jV8p3knAMhWX6Uo-GbkW3wL3UJHSPvFKC3DASYHQMN9HTWIg",
+      "width": 3600
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100910736459148057367\">Mohammed Bahlawane</a>"
+      ],
+      "photo_reference": "ATKogpedcQxPrjIixZiYmIRmTEuIwK0qpmGzwrJSyEN53YcDCpZCXcCPAuVkERMNDIhV97iypmYRfbk5SA-IfoHGe3cMLNC37w6I53c52h_ZqX3R1wjuEWbStx8Ob-uuEpMyYSBfHOecQBnLwMNSWPW9I0xG7MOGm7nS224zJMHdPIIB9_JmqKaDLnWNk1SuKE6BY19HUgJmOQU5Fh6QPIfh-Uvga35JThR-uQs3Q2b9Y3GkqL1Iis6Fp4SFlEgGD0GUsLG0-FibgShseCA3MdS7ILeYxy-TsAgDFY0JHqPnysZkYBP9zHGeiNnI-cYIHcXvjdYTOa4ikRXUR3sCKmxEDfBlJObCBwoc4prWElLOKKEq-pTACwuKnyvb3sI1PW9UiwSIo8wsof-at3GclOcBJFRJVXUaBVWW3nhhD3g4NMGR6MjGgNanXATDKibg9A",
+      "width": 3024
+    },
+    {
+      "height": 2268,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101162973646773390589\">Miss Sousou</a>"
+      ],
+      "photo_reference": "ATKogpdXe0KwTRVQPZe_uyThPkrVj9zN41wON3wCquI1VdLeHziQ0nLnlzrl9Nac9SrauvMUmlqlaucPym_O6w_alWxUOU9x5rodbjF6nrogvfDwZV14FQVeh8FCoty8o7LZjWkdNSmaIfRgKvvQwwBSmBxJKCQUP9jQGlLAbTkgIUSuMvXVb-H28iSRGmBhIXeY7L3HpjmoTWW59JHQ2urqRFCtxz1RphlyuHw7XEmvi0VRiyNRFiWQ2KmQBBUQRcXtrgnqQa9feEAl7D5-ZPfrYNKOAjHvprW_eYyWnhVxQP258lqcuYUFCvItHxJrgmf8vnTMYEL-p3o8SR_ZedwGt0BKHkJVvAWCnL9sfUdyml1t9Da-c4zLscswjtrDGWptM01XB7bzqeh0xK95hgKFkDSYNvLmG30vczNa47VHhZs",
+      "width": 4032
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100910736459148057367\">Mohammed Bahlawane</a>"
+      ],
+      "photo_reference": "ATKogpcZou1OLF8IdsMCV2KWg_pVlmfRsUhCGqRM4LXNLXkdHJzwSkPVMkjTvgI7APXUztbku4h3zyEGHHChrQR-ZJ12-DYd53cMfSOgO65GXWqpjS9dAS0H0Q8QltKVjxUayUxo9vqak01lqmOmVG0lgALXqQFZy4zHGdtkO2TB0Ok_sY_-8DMY0Wz64TK9arnQviDTQAb7V3qD3862GN8QHK-DLypbysKyKcKMePl63McPZly-5EWKB6S40yzKcjEHabkO0d8BdHVbtdTQuLxeUfH2TmFlU1yPkDnwpqSfZ1IUbTEQiQzRbgY6D1FgDOSOUiDhoVHtZnSj6Ge_HYThmefevydPER6XSIJcBD5B-MlOYVFaqzee9BppbQ2fHNp5K9PPsSO6NKf6HX7N7e8Qo1cKHyCBMTb1WgLrKsIx528ieteqCM0Rw8kLR7Fm3s84",
+      "width": 3024
+    },
+    {
+      "height": 3060,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112876625322750584121\">nezha yabari</a>"
+      ],
+      "photo_reference": "ATKogpeN4b7LkRlzGsAhQb2XKKwA10uqfiRRjUpUGhFlWdcfZRsHoTs_eUkJJqThkOuk-UJUfK0AZXLlCCKASx2GYvJPbpKgkKtx1qnN5yBWxxwfWSE3jJ_qF9F8DxuL_5w04ZFxyRPMO5ITe8ogHeeSpSKGGa7Fz-J4wUhLhWF5U5I2dWyPsC3BiJJCOJZjtrobpFoIh-TYzEtZKLfxvRcJUAUZqkWQbIBKIUsgHDYBuK4z1MUphBJ2hASIgaQnB_xi0kD3C3wT6fTyWqIAUSfQKP64Cg2mCNKiS0Ir6lhniVS8m3_-YSTajAzuZLbSl8wyLO3F88J7ZzlBHxZ5Gw3BgPouCtOaLXII4VEsx6ovcwxHoIkIdpJv8krAg3LJXXZtZKrxgVRH4n00U-galh5Ig4IhQZGbNPsdWUbbW49_DT2w3e8b",
+      "width": 4080
+    },
+    {
+      "height": 845,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/109700712046615860923\">BENJELLOUL IMANE</a>"
+      ],
+      "photo_reference": "ATKogpdo2A9MMyi7awPEdrP8kebUs8nyyi1gUoK4XtkUZ_6CZzwYv0vBH6Ie6vod4c68-wFkhQ-m2e7XdmWwhQbBxEvJoiSR_KrPF8w1DCciK6xLeHAMEnIaY1m1Yd-JnKJLOClKsiliH6KcCVY2nTz8iKZMB5MlmO7SsITWhol16PDHaM--KS05qKxOStdFHunyHLNptNgeh4BaG38yxemqP4w8RT41SPEkF5gkiAfCr6GLPZKuh-B85F6cFNaDXPiqItm0uougp2WWTYw2TULb2qGF1zQt1UGIrI2l0jzjjKHaUmDAq3Z1oMGgFiqfSdnwIER2mgAfuG_yi3FFc7d3fztYG9ahCq2sFUaB0Hz2I64RWkq1xUvTjXQHP_t1rJ-Fsqib2i7rdO3OCQvNBePgmn5IQHywkDFNGRgH6lA9vfDexQ",
+      "width": 1124
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100910736459148057367\">Mohammed Bahlawane</a>"
+      ],
+      "photo_reference": "ATKogpfEavm75rhUVI5BZw48iP5cGReNhwv4U7nKoMNLRPcU5ibCa7chRnt6cMwXphows8qBY-5Wu1rHpUY4V5Jlo3p8DFaYHLYDPPmL215IZ8tsnYc8JKNHvifmxkI4vRySw_N_Qqs8Bz7E7cvXj3wGk3y-wdJ3KmmuRSU_HjYiUC-xBOYyDeqkanXO_I560XlMQshGtR2JMqOjACn332DTZ94dyl9ynSIE8qb8fc7B7GnWNm25YTXGTPTFFiOpFu4gKNsW6reKd395bn-39ECeTUBU18obCQdU3YgAgPJpOGfEIfVjfe2NtBsVYvgDLSMpVesZA5-QnvEzxlGmKlONeKvIN4Ks10XLD8MmgRdtyS9YWudQLPmkacLSGpXecKaK6-Oa_YWXA_0nllunCQbJs3o2yRDhElm1W0d7yDi3I1nw8kCofeVI-pXG_2h4VcBQ",
+      "width": 3024
+    },
+    {
+      "height": 4080,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112876625322750584121\">nezha yabari</a>"
+      ],
+      "photo_reference": "ATKogpcANkJoXGP5qk_OAfEm164zagFLRAfgyipXiBM4LXtnkKJzKR3hjkQTEugs7nPiDAdX1nu6mmuG6sOQqwF3FhyR6GE6f85MHmsCKqNaKGqfeNk3WYi2kkFKl0rQ2ZCon_aqlvrlL9W3dZVvNsXV-JSoQCU073h6uH0BLNrtmeojGuU2dwFcPumtWPM3-gDtrF9XezzW1Nahx__oZtJtdzlgtrsu_ISz93MzNRUCxdYA8XHVm5h004GA3od1x-1pBMZ7Ddb7f3HVmbV9wedAHOxShpVdwcDr4xdY09aMnmyxqijtfSECzpX6_u2ZyWdtYdFR_nmr5oWRGCVIHA5TtQlEjy11T8n0xtn4mlicoCetNYl_ER3O8L-MoBc5HaRWwt9vxSUlh49bUJ7sSBAIHPJfj6k-VM6Me8240p7A_gul3Piy",
+      "width": 3060
+    },
+    {
+      "height": 1460,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/111940064520702102581\">Yasmine Bouzaida</a>"
+      ],
+      "photo_reference": "ATKogpeN5PoGRVNsCibJJeoIbvohItle8ubU2j_zHdBaFGCF9NASkaKBpm5h-ROgLftf04kQfOZJfh8ArIwoqam9TeVx5Mez8fHzP6U3kZeSsaV50DkkiUjg1SnTQCY9QeICJJODqEv8Woaej5tT1eNZlm2xw9c6pOQX8EC-1-gd-tE3COP7YyFeWmnIOOOCYAnuO3ISnV0zGXg-Z-BXr9KjkGwMZSQOnnBERKDZdZRbZxFEkaAqa7d9fr-Km6Xr9ZxJUfTZqbZJT8zjtDh5PM_qOEsO-Xnw28-xdBYnHYIZwKJrDPNfzcqVP9QjMrk9tGNAQtwV_D0vpWiTk4R55xOv4QxbZeTWkSR_Dd4fgloA8fMv0mDj5rpmRqDspqE0P4sFLTWyu3XlTZmYp_cYtxkRCOaNvT448OhgzqLI7piXG3g5EA",
+      "width": 1170
+    }
+  ],
+  "place_id": "ChIJnR45IjTTpw0RWSuiNcgmJEM",
+  "plus_code": {
+    "compound_code": "H9P9+3P Casablanca, Morocco",
+    "global_code": "8C5JH9P9+3P"
+  },
+  "rating": 4.6,
+  "serves_beer": true,
+  "serves_dinner": true,
+  "serves_vegetarian_food": true,
+  "types": [
+    "bar",
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=4838034541037890393",
+  "user_ratings_total": 50,
+  "utc_offset": 60,
+  "vicinity": "25 Rue Zaid Bnou Rifaa, Casablanca"
+}

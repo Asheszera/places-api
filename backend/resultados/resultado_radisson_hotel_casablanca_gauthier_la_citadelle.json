@@ -1,0 +1,187 @@
+{
+  "address_components": [
+    {
+      "long_name": "Angle Boulevard Brahim Roudani",
+      "short_name": "",
+      "types": []
+    },
+    {
+      "long_name": "&",
+      "short_name": "&",
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    {
+      "long_name": "Rue Abou Al Faid Al Masri",
+      "short_name": "Rue Abou Al Faid Al Masri",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Prefecture of Casablanca",
+      "short_name": "Prefecture of Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20320",
+      "short_name": "20320",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "Angle Boulevard Brahim Roudani, &amp;, <span class=\"street-address\">Rue Abou Al Faid Al Masri</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20320</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "formatted_address": "Angle Boulevard Brahim Roudani, &, Rue Abou Al Faid Al Masri, Casablanca 20320, Morocco",
+  "formatted_phone_number": "0520-781000",
+  "geometry": {
+    "location": {
+      "lat": 33.5880191,
+      "lng": -7.627944400000001
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.5892498302915,
+        "lng": -7.626412019708499
+      },
+      "southwest": {
+        "lat": 33.5865518697085,
+        "lng": -7.629109980291503
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png",
+  "icon_background_color": "#909CE1",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet",
+  "international_phone_number": "+212 520-781000",
+  "name": "Radisson Hotel Casablanca Gauthier La Citadelle",
+  "photos": [
+    {
+      "height": 682,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpdVbWg3ozjpVD6eI1j_onKVE8U94mhatSKqsCknvvFGIeEeqMS-Yu7vhpRbWMtd3kj3gvJZF7W5fnU54901d9bz1dS2ohySCqjR2BaGTv8Ba4uFP8yybUllVl_5WwzvI6UZxfMOAloB4W0OQYl6d73Zp6gcDO3okzuPo4IVfG4lfjUqxAHwnbfMIQdAx9j8zDWmAu6NWXWx7Kdg7kBRet2YVza7YYLDgrrb3LPgf70Z9yj5eJ-3t9rdPCDuLmuSgFzExsG3TfosU1glphkbS_8xKw6M0VEXUXru1q1_DI8h3g",
+      "width": 1023
+    },
+    {
+      "height": 682,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpffRHkAy88YFnR4rcSWwPZ5TiPkOq7xaMWgh8UjhrGnfoCFBF7UWidcSxbeGC3CgEvqxjx3IZ-Nhc4SUMwhLaoNP0dNNB7K43AEKUUOd-VggcpzJ4RrptCl_tOYtJYMmy61AvslcAAybpO7Ohg5SFGei36VNn5te9o4z4ewoUybAXe6oyWzcLZ-p0puNwtoohfT-LXE7NfYS3_KkAsSqA74y8j5pvXvCM7po8dvXZ8_EqJRu8ZXSqeltjJVKdYrAW50NNxJSh5uKpEO7DTAaAAbGXt4iNjP_RdmY2bmWME10Q",
+      "width": 1023
+    },
+    {
+      "height": 3200,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpca5NsO1HkCx1jiKhFcQWbl0WHErrS6koqPyS-DepthWqeb2EmroK1XS6JnjYm5aFx2DtxKFDQl-Cq1U9vX5vjBlW4ARMu-umaq3A4__AfzTdyxPLH0-t1ImS4Gh9PXHCyTSvai3zjnxvHcSuwclVETfje3UKJoeyngOqACjTorMpbadxrJWoE8ALXAzyq6HR2jMGPSySySAQ6Jk5f-mMc0bkCObbNfPuTaOpr_Vsa34ACfYKX7bq10soLkYrr8IYAqVPLt7uMvpzRyYasyrcvuIGvJ00g7aN8mVCAJlX69_g",
+      "width": 4800
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116917435294334938229\">Aboudi Ghazal</a>"
+      ],
+      "photo_reference": "ATKogpeHO8CN41CkhEMor-lb2HiaApjm0o9Vcr5Mu7R1OrmEqrWsUx9RAeNH2yaIxodLgsvW3oKZ33lL49D1gqwlneXdpjBsxiPPM9iSnoVFR2qhvFz3c4RHLNqkpTOw34LpaoYt9c-Z4L4W5Asu1m1ndHIBaprdyqGCrv6BLOT_oSA6NI1-SLRf9a0G_UedazrdGLbkXKfa-tWTtHvfq_QG7PYkG97AJlvoqKkh_4wXxkvI8HUSU8zdJFx3wRSQDY1mjnhDCIgq5k4fp3MH9eYfq_Z9k2bf608cHs6odFExSLjqc8XI4-bWIeAxmn01TEtyNVp0a3BhUF0wlXDvIQqoAoCv3HQ0zez2QDukeOte0-8No4fuWOVXKZMfhmuqWYh04EvJz0UuDKo5eMfR-YWL8Eo25knapT81giFsqto8rl9Jrulf",
+      "width": 3600
+    },
+    {
+      "height": 682,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpcSLUbkq54EmiHAacarwSkMuezg9AyXEPKmPOiI48ZTS0qLJnguTv9aUBJmI5nfzbLa-8fr2uA8YRagKU2EnNAkfxYAD9GrBYz3kMWTgLMv3f12cl4ZX-N2Bf_ScsMLLd1esp_Sv4p_c3nq70hrYrsecbAVJdvvhbKppdlarDkae8NcsWzEuu-wEu_OiOScn9NFSlvT9h1kmpQhGA1YYqrZoG1qb9o_cwpCgueqc0qaZYjNhcNKXEc3XYMB8GKMsoLHktjzx7lT1QR1feYb6j-0Rlhz_oUdUwWVInzLj9QeRw",
+      "width": 1023
+    },
+    {
+      "height": 1800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpdimS-vUV2J0pNEGedUSsH9TzlbA8Rw8VeYhQ5NNEfduNOi3teIOKd21jJX9-gHQrawEo2WorTO4ZClT2XoPiJ8fmWlKFBhsRVAXiBxFFpLUiacdRy7_rqpmKrgVdh8YXm2_sdv7a8qAvB5fHcvJuwslcwBbi-HWql5p5tXxcLuo3XwVYQ8dW9_zNBmCoX42gICeVQ0SrNFwROid6ngdJscY2Cr8yte__R5Byx2G2F25j6Tk_aQHILsMGlBzo-lNwsJwUtuRKE4hu7-eNk5OvRC_srQEejdSGr3KGFkDO4Kyw",
+      "width": 1200
+    },
+    {
+      "height": 681,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpdFbCEWaoKRagjF7y-MmMxF_92F1CdQ5vySR_642DUxCC4vIyki3VjKlAzLAcXl2inNFyoI2onpb4GS0rA7bYB-jmSdtxRq-6mSqa8jfvonVYKNGZnOJzGcBw58ceaviOwAUG8u3ZnFCEReq4y9XdkTIY0ynalBS1Gwa8cuK27y-30gkAB0BYkv4s7ua5pdeVBw6HKiHeyf5NeNS1oKnru05h2CJ4wwDfnaBYaAeDBNnuIIIpGL5lUc46TjHzDmi5mZwoMmpo0Ir131ONnRx1_mmXFR3SZ4Wza8H8l3O8Nzqg",
+      "width": 1023
+    },
+    {
+      "height": 682,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpfUCXPZ29k-EuKfGPb3AJEEFZMrOlWDyy8x546ZAh5sk7-xRCjZz1KBiPTu7Imc0CUwoRHKQCl8M-ZpuSh8anoLNUGo5eWouheUVFeSuqC57CEubBtVBxd3SP8YQQhuS-A9JI8TU53JicVXYJlmz0J5wr6O7Iw1W_1YIjN6kTNdTR9BFlifQFIm8xH1SgDtemecBJ3Lurg-9iZL5sdST4xQSRs5trTst1pkrEZPn_WkuXtnOE97XWJjbKRLE4Gz71znk6lsM0FpcxEkIzKlKfNyp6Ibyc_9jkfCm5VliPcBkQ",
+      "width": 1023
+    },
+    {
+      "height": 682,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpdksgo5rkCBHTB4jO1nHlxlC191byrlCU2gMAGAg_Lm-cPzr4QeqhfS0FsUfi9plrzO6NeIa8htqcr_kCH8-UXzMPPwePKJVvnsxZMcWXDjYzX-mOgJTId11BT08hQqQKSffq2snLA1YQ8VoDC2qOxCYDov0tebmJ-EuaF5vUomaTpOBoOWNSX6F1s3qxJQGH9UHXC3zSls_uNHbBUXkpyzsqlj_Mt4-HM-OrhBcceyROMfI38T6_7eNIhx106oXd_7uYy6YRfF88T0FEepCDfhIm6vQ-wrsOh-fv6IYVbN4g",
+      "width": 1023
+    },
+    {
+      "height": 677,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/107393987115440480000\">Radisson Hotel Casablanca Gauthier La Citadelle</a>"
+      ],
+      "photo_reference": "ATKogpfxNUNwKJVMq7PAsjaAGyW_qJDJy1W99F1gpyWpy7jE68zziu4zVPD2RuZels9zfhfe9ldgNEGFxfdm0V5u8rrmwxiAWy0WWWyGwlrdmZDIhfW8Y9l47C0RdT8Sudu3dsTkUZm0rVk0-Ww-_e6C8wRzbiZNm1Q-1csWb72wHRfu6QLL7Cm4KZlG6AYZOkvgZ7i9zcaZIdD2ajk-0A7cASbVXWX_yULOxHxBBh9skDpTc2K1MTZqXmV-xNbYBuqElwLGjNCCrhvxVwZcYK1an3MeOG6lpKEwsliLrVmILmUvvg",
+      "width": 1023
+    }
+  ],
+  "place_id": "ChIJhT2XXQfTpw0Rh8p8DAoIJOk",
+  "plus_code": {
+    "compound_code": "H9QC+6R Casablanca, Morocco",
+    "global_code": "8C5JH9QC+6R"
+  },
+  "rating": 4.5,
+  "types": [
+    "establishment",
+    "lodging",
+    "point_of_interest"
+  ],
+  "url": "https://maps.google.com/?cid=16799561349250992775",
+  "user_ratings_total": 300,
+  "utc_offset": 60,
+  "vicinity": "&, Angle Boulevard Brahim Roudani, Rue Abou Al Faid Al Masri, Casablanca",
+  "website": "https://www.radissonhotels.com/en-us/hotels/radisson-gauthierlacitadelle-casablanca?cid=a:se+b:gmb+c:emea+i:local+e:rad+d:mea+h:MACSAGAU",
+  "wheelchair_accessible_entrance": true
+}

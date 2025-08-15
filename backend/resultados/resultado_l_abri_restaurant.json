@@ -1,0 +1,284 @@
+{
+  "address_components": [
+    {
+      "long_name": "23",
+      "short_name": "23",
+      "types": [
+        "street_number"
+      ]
+    },
+    {
+      "long_name": "Boulevard Bir Anzarane",
+      "short_name": "Boulevard Bir Anzarane",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Maârif",
+      "short_name": "Maârif",
+      "types": [
+        "political",
+        "sublocality",
+        "sublocality_level_1"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Prefecture of Casablanca",
+      "short_name": "Prefecture of Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20100",
+      "short_name": "20100",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "<span class=\"street-address\">23 Boulevard Bir Anzarane</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20100</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "curbside_pickup": false,
+  "delivery": false,
+  "dine_in": true,
+  "formatted_address": "23 Boulevard Bir Anzarane, Casablanca 20100, Morocco",
+  "formatted_phone_number": "05229-49401",
+  "geometry": {
+    "location": {
+      "lat": 33.5867545,
+      "lng": -7.647465399999999
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.5880546802915,
+        "lng": -7.646148269708497
+      },
+      "southwest": {
+        "lat": 33.5853567197085,
+        "lng": -7.6488462302915
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 5229-49401",
+  "name": "L'abri restaurant",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0100"
+        },
+        "open": {
+          "day": 0,
+          "time": "1230"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0100"
+        },
+        "open": {
+          "day": 1,
+          "time": "1215"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0100"
+        },
+        "open": {
+          "day": 2,
+          "time": "1215"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0100"
+        },
+        "open": {
+          "day": 3,
+          "time": "1215"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0100"
+        },
+        "open": {
+          "day": 4,
+          "time": "1215"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0100"
+        },
+        "open": {
+          "day": 5,
+          "time": "1215"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0100"
+        },
+        "open": {
+          "day": 6,
+          "time": "1230"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 12:15 PM – 1:00 AM",
+      "Tuesday: 12:15 PM – 1:00 AM",
+      "Wednesday: 12:15 PM – 1:00 AM",
+      "Thursday: 12:15 PM – 1:00 AM",
+      "Friday: 12:15 PM – 1:00 AM",
+      "Saturday: 12:30 PM – 1:00 AM",
+      "Sunday: 12:30 PM – 1:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 3960,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100487953682374650303\">L&#39;abri restaurant</a>"
+      ],
+      "photo_reference": "ATKogpewUX4qIQcqunRub6tn6cIRzBlelGRPI4IGPVSevNscfF6_VtCwmPZsRbroxiBhrkD4o7-X43PpeObj3ClZX53U7RhWQe9FPl16Sk0Y6paqBft-8zUQ84yCN7hssTEZfTcDpS3442bqNtoxFaSrLYGzifYjCE-XijWNW6ilJwkEUY03mLI1SHkI_wv0YR5pO3pYDRKjTVcBKTSH9TLf1WMUS_GPEgPjQ0tGwrKoZYH_5WVk56P0mFJDWJDpAH3-7d3Hobn0FIEnDJrULylxUnBhWfwtZS-a3P9P7ttb7warPw",
+      "width": 3168
+    },
+    {
+      "height": 3960,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100487953682374650303\">L&#39;abri restaurant</a>"
+      ],
+      "photo_reference": "ATKogpdz0To3Z-nBWfqrqfYoeYRMrvUcWddfn53-Vdb4NF9CXOaw9zBeW1X-DhyJ3T6wOA5ebQ04eRQNeH-mGtQ_HtTy1EW9ap_GB9taPH32rh0-MtLI8zdTe1uXb3kpkNryT6cDkYGuGuGbdjNH1vUT-7JK9HgV_6ZlKhiVkE5bbOIGgFWmUF8YmJsz7wMTDVA_Tm5MwZ0cJdpBw_Q3MzhCYeQdhV04mSKB-cNFMbE5eQOIryoZPI93kYdxEbijGphWy-4nXb__Chq6inaDk5RDdRoY0Djz5RSl9jo0EdZF3vk_mg",
+      "width": 3168
+    },
+    {
+      "height": 4800,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108334607179702772241\">Maryem Rhouni</a>"
+      ],
+      "photo_reference": "ATKogpfbE5MrD0Zh2C_u8JX_vHoF49LBHJei3EpXD-nre_9PuGj7nlb2N-Gk_dQVGsAdl1f9sASUaZ0FCcvlxhAZapBi3C9p6LLyTo9X1vt5Mm-A6VTPsWLR-jK_O1ULlIqZAOlgS3Ulo_UQ3mRU8WmMYVTOzQmIT_MIsyOmSNoTwe-zRAkcx2r127-ojrIOSvf7iWQ-iFFnyY1ThvWy3NITITv3uoZ3TOVQMT8aiquJfMTCKNc_YpqvlqOG_w_wfZu18c6IFJid7385VrZjI-es2IRGQ5p7iPDLWCOE41XP2p235K_el3zJ7hX2OhNkwhzLSMtY3JCY4ELXDDgaHS9z-YLI-9I0FcXsnDhEF6YhZqmp9LxYPWxetleYd-DOb2LBkVOQGRK7yqS8mwa_MfG4_TyrYPVnu-aL6ntW0qUlWopGUFZ7sAVqTQGUDrUUMnCD",
+      "width": 3600
+    },
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/117196275861980016920\">Anne-Laure Jozan</a>"
+      ],
+      "photo_reference": "ATKogpfPQ7Lw7rXhZFwqDSh8drFLL0x455JT-ALH2cazZyx9Hlf0LyTjMi7KHjoHE241NkE15INl1cMN6CugV7VVy7gteaOxvjA4gImzaqCdCF_chErxRc16IW0uC6bRlGPMBO0Lvs3-oVLjfglFEe_gsi64pGESkmzAe7_3hyAkuDhqpYQsD9E0ylzJiGBP1oSes1M8MpK56bPdRuP0JPjlkPNGxxBoPri8L7ScoGNK3cyjCtNcQiGxPVqM9bg3mmw59OkRLgNYgiZGHKomZQ57dwcc4j7jAle9U4ZkILqRclgIlQ7wmDXjlT5rkJzy0IxrfRn_n1O9M13d1Bjk-hBNNPQR79JHQauSqgq8avHPYnWDnG3T6YnbRb4PkwLvydXU3rzw6ZHGgRYFES6TEdrTaR6u12DLHUofQTOzfz1Ar7tx1rye",
+      "width": 4032
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/110209269688026407929\">Safae F.</a>"
+      ],
+      "photo_reference": "ATKogpdrzZRo4E5SnjjngAv20_1rYlzUfthhm8k7ovVE1N7IYDU0DtjWTjxoq5BRXPSxFxNr_Tx6pcQt16CsWwywbVWwXOs3jze6lEMMjHGbaaKCiw9_o7qOoJpkplLhd4XEiILISkWn2iRcVgHb2vR6YLavn80UUKFmPybMOZl1T8txYrgS1yW9xtl88ruMeAhFVJGXo5kKneACMMUHvpQS-haSRAw2L5jMoONK7eFy-zhEpRAtf-EOUXyfypZO3Y8qa1sckdslMRd53XRhGVntYb_9Cvj1tojeJR7jdZFokjnlIaD6HCjpcgK8hk22kCK-Ngq33xKI6LKpbUQSSQOy6dHgAYi62o-vmE-UOL7rvSviM9KHlPtRQkv7yDQNx0-s4Y7zUam3tgXVZL5FcnQUtVmATLPWZ5AmLvL2wLkTuRGjvLi3EBuO6cesnaSFvQ",
+      "width": 3024
+    },
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102246654930200131856\">Chaimae mejbar</a>"
+      ],
+      "photo_reference": "ATKogpeQV5idSpBSjt9sEseQaYuGGMaGY9YA_ReO6HdQnKLLHpELB4jvJDs3aqegJzZQmMlwROfYQA_8k5MJtJXyhGjtg7QGfCLBNMqqPiudROVS9UxAaC6Ui6QqKaiaXx0UiQUirhXj0zvY5TX_gcrbfAdiTohyQzpkL9WcFoM0pkktod_cXrrXvpW_73PW9im3JmWvPKkulJppgZHjpxdAbhF8T3q0os-titwp48l8cRuPYfIBkWMmj2d9_8axvus0HNqys2CowgHkiq26_kssWeM2wjBy14DPM03IxU54k-OklMj53EHd00i61Z1LdT_BA9ZYFJsVgDvjA_CC5VNPDCrzs_A6nd4SzeDOL7sWU2-MkXIggqB8MjeDYBl-hBdV9jRexB2kqe_LEYNdrKV9BFSQpyA529ryi449nj58dyJPFItE",
+      "width": 4032
+    },
+    {
+      "height": 2700,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100142717314260140189\">HAITHAM MADAMANI</a>"
+      ],
+      "photo_reference": "ATKogpdcO4y1cgR259_FjZPw6A7aDc_FiTPITJZZYNLUdv2DbUrbWv7-GwKqugS3ANVTOCGee_90x6-OUYI7ED_F6ZxmCnC4ZyOsl2jOsiYr5jA46sQd2aZV8A0JHdtxhOTgNPJUhxsf38SdWVgy_2p43UVJpNsTb5o6faJRXGmFaWNfBX1fNY26HGEHBel9XwITudUWLAT4MwDWRXUPuFojDrsURJWi7p5StNntcXTfGThC4-ahxkypc9-GUxavTlYNadibUlC1Y-5omotZuV0z93e-tmORAixDYtjyRP0YUDQ0jxiXARXwhB6XU-cNQAKeOvnoMvHeSnf1GQEBtvwZkFygNNQLUB-yGDDZ0a1ljte4YbXsXlSbr3WPqQH8kCfhakahTYcszfxOjMNiVk-ZMWNBYXJg2KGzvXPm-v_zJfidiwIA",
+      "width": 4800
+    },
+    {
+      "height": 2252,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100776885412925693708\">Arnold Wentholt</a>"
+      ],
+      "photo_reference": "ATKogpcSVWLp74puHY0EhVH4Sf8KvZPV_jXsTHaqAYnLoxh4b9jOkNJNn03HseYzoXaYoOVxZweOxWHIMHjgRh_x1mVX4kbjz6TmGWPNo6X0p5Tyoh63D8yYOo7Cna0fQ1OwPmqvfO3lmUr3pGFKtRDs26BVuGtHuDyt0yGL2OQ_4tczChOD05T_ebw3XY7_I30FXacT32FI8ZnFnXRo_gpIU7_SKDX5OYxzXFwMf3ILNwYq4tE_RzLmYQFM-vgYfInIKRWTmKGjiD1tm7Fs6HpCvsysX2MWF72Qo2TogEwnNfGrHarDvSjmNDAtUqmzrJbyrLjTSXTvi9wYIAXeJw2hhPz1nyeCCOtFKa2IIaAJSSv14aJulNIar_SaIRH5F-2cSjl1P6sm4inuxshsH9bh_hOWtGq0oaWpaaJnhTx0xv2LX0nr",
+      "width": 4000
+    },
+    {
+      "height": 1600,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/113890406047300323445\">Zakaria WATAS</a>"
+      ],
+      "photo_reference": "ATKogpfORF5inTdGB2-g7SlKZUnuuUIjvTctdoyoPnGKl-7eagcjcN4KH5_tIdaw-m4XUYISSCERW2Jz87TOgKmZTFKabXq9i9ZqF7dK5DEbxcD7ED1UcovYTeTc4Y4iCPap_-OrAmyu2InAm7dyNjM3AGf2qhaU2xIIaNF_U_cOPEaHQgMdE7zwNXFYQJEoLdKm5zeZD70NO5UcXNq9_54wZNV4DOL1vapaiSn9kY4esmVP-3VbfkriOPDSyrQZ3-ucBc7mCgstDqcD57AcdLYOmOhHibXImVPUsp0LaIMJO1EON0qlH0yGRT-L2axu5nhmy0cxuDUH0CPfPeVDGskB3-eozvnF4ohhAfdaIGF7SVk8XhWkdOVpl2HPHt8iPOc_ubF4zZvq_IhxJurtON31vVG_qVz76FgwLxWUGDbJlbI",
+      "width": 1200
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/112754044110596192468\">Alejandra Rodriguez</a>"
+      ],
+      "photo_reference": "ATKogpeXq5ftZkcPgR4eW-l6DJ0S9ZDuq8DXp3xFbtoTCXquiRAOD2Y-CtE_xTsVl6SG7EXSEHoarH0sdfadSmnZNIK1LioKIeB3bv_75jswbUeCA9KLi493cx4ch1Gco0Mx9L2uQ-BUbaqasU0av-msA0slGF0SuXyq1FLiiZi9Z94A7XfUdTBYMytFu5jDjEzf9SGhxwI2PdahmngMKZ0ewyy7SfT3eiDV_W5jbSzTEuYIsU8PUVQTaXq6WEId7p7k-IDIHqdc655AtQiA1VVwoHG-wlK0prD6okn4mzpkSvOWd5AFN1T_aeU_oPZXGImn-IBKTnNJdQmLMWFrqe2vvzLm_E13FADm1hDAWDJm2Mg8JkZLbLc6R9eu9XX8rEKdMbhVfy7QMGorcwktArqJfBn6nveNCTL90vgdEYV65N9Ft_C0",
+      "width": 3000
+    }
+  ],
+  "place_id": "ChIJ8T9Ms7fTpw0R7Xk_8cMdFHs",
+  "plus_code": {
+    "compound_code": "H9P3+P2 Casablanca, Morocco",
+    "global_code": "8C5JH9P3+P2"
+  },
+  "rating": 4.4,
+  "reservable": true,
+  "serves_beer": true,
+  "serves_breakfast": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "serves_vegetarian_food": true,
+  "types": [
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=8868746293602646509",
+  "user_ratings_total": 829,
+  "utc_offset": 60,
+  "vicinity": "23 Boulevard Bir Anzarane, Casablanca",
+  "website": "http://www.labri.ma/",
+  "wheelchair_accessible_entrance": true
+}

@@ -1,0 +1,276 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: KABANA ROOFTOP FOOD & COCKTAILS
+Endereço: Kissariat Ben Khalid R'mila, 1 Rue Fatima Zahra, Marrakech 40000, Morocco
+Telefone: 0664-464450
+Website: <http://www.kabana-marrakech.com/>
+Google Maps: <https://maps.google.com/?cid=8443695336674491283>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Kissariat Ben Khalid R'mila
+    Short Name: Kissariat Ben Khalid R'mila
+    Types:
+      - premise
+
+  2.
+    Long Name: 1
+    Short Name: 1
+    Types:
+      - street_number
+
+  3.
+    Long Name: Rue Fatima Zahra
+    Short Name: Rue Fatima Zahra
+    Types:
+      - route
+
+  4.
+    Long Name: Médina
+    Short Name: Médina
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  5.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  6.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  7.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  8.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  9.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: Kissariat Ben Khalid R&#39;mila, <span class="street-address">1 Rue Fatima Zahra</span>, <span class="locality">Marrakech</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Delivery: false
+Dine In: true
+Formatted Address: Kissariat Ben Khalid R'mila, 1 Rue Fatima Zahra, Marrakech 40000, Morocco
+Formatted Phone Number: 0664-464450
+Geometry:
+  Location:
+    Lat: 31.6261794
+    Lng: -7.993098600000001
+
+  Viewport:
+    Northeast:
+      Lat: 31.6275245802915
+      Lng: -7.991761919708497
+
+    Southwest:
+      Lat: 31.6248266197085
+      Lng: -7.994459880291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 664-464450
+Name: KABANA ROOFTOP FOOD & COCKTAILS
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0200
+
+      Open:
+        Day: 0
+        Time: 1100
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0200
+
+      Open:
+        Day: 1
+        Time: 1100
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0200
+
+      Open:
+        Day: 2
+        Time: 1100
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0200
+
+      Open:
+        Day: 3
+        Time: 1100
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0200
+
+      Open:
+        Day: 4
+        Time: 1100
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0200
+
+      Open:
+        Day: 5
+        Time: 1100
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0200
+
+      Open:
+        Day: 6
+        Time: 1100
+
+
+  Weekday Text:
+    - Monday: 11:00 AM – 2:00 AM
+    - Tuesday: 11:00 AM – 2:00 AM
+    - Wednesday: 11:00 AM – 2:00 AM
+    - Thursday: 11:00 AM – 2:00 AM
+    - Friday: 11:00 AM – 2:00 AM
+    - Saturday: 11:00 AM – 2:00 AM
+    - Sunday: 11:00 AM – 2:00 AM
+
+Photos:
+  1.
+    Height: 800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117699149007598243607">KABANA ROOFTOP FOOD &amp; COCKTAILS</a>
+    Photo Reference: ATKogpf4Ul19tZEGOXh6rLFMF0BPgy7AQSGoo60x8QrK6eE-rt-n6GzgXdhibKITJ6Gn8wbZFBMUprMXBLZ9Yufr-2wkvHIodNz-kLbI6epLLun7QhsAuRazpc4IC2vFNn7hgVjXnMDFPqkmSTvCzCsRCmtKR-bW4f_Arqj_dFXSXUr6mPT0ZydtWZQ9eZiTYzpkkeq6ymUlz0oiQgos4I0BZQuUH1eQbd7Wg11bxfpRoZptSuqpXV2dXdMrmwAe1n7uePhSZtIsBT1KJyPEfayZKrI7hHEte0_V0m9ZVWQZitsUMA
+    Width: 1920
+
+  2.
+    Height: 2356
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117699149007598243607">KABANA ROOFTOP FOOD &amp; COCKTAILS</a>
+    Photo Reference: ATKogpc2yIMbAwKZ8Jg8YyXtrbUbsuaqK-1is0YHeldVGPI9nbMYMnHriI_BdSvk6CR7shMwMTHZ_t8p5yXdEoOHb0OHiL8XAzigMw2mULfTHZYbGUX3_4X-ZUvcFne4_J2g-VNCWop6Axws0aqTYWan8ZAs7mY54D0S1JJDdqjZioS9sw-KsONVcaqA_oJUEGkORhngg271jym2SQRY4fmIvl-KMS96MszOYnGfHGc07nZFQndEWLNxGl6y-AQnqsFp7_UT6rxoOoHxV2A8UU6UF-RIFzzp3uUBKmaT_ZbwGrhZtQ
+    Width: 3767
+
+  3.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114553202472062957169">Andy Forsey</a>
+    Photo Reference: ATKogpfD4WJ9BPZfjA8XOnfDIFrFLCCEW507kVwtjU_uXCl4tAmTBKh_40NyLdiTtMJfzouW4Fc_6uMeePy5SqVwlFHaSd_bpNuUEvHjigLDjSbRudWRid2WqCYL9KsbLpd8w2Lw-hYjPFUieRexdLUPKMIu6Kb-3v-G45FYb21RSKOJE32BdhFZvUaIDhoxIxnDX3_SxZc6hHc3xO02GSUe1__Ot3TGv65HBEVvb4xYDA3VfB4Arq6MfoW-p5NVWW3jeRKusMGPq1rStmVwtdgccQuZuwlalD8tCt7PmRdGUMfxfT0_Y1RILdAjA0MZyooVYEoFBQIsDCKsR6pBpTX5mnZPynC4I8WbVJI7_DLi5eNRgae8XzRRNYZ0S_6_Ktaz-DHziegVAPbPHTTuEq-n4Ki4Q3YXhWMMXu0WPffGhoWBrV3U
+    Width: 3024
+
+  4.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102065101650441924970">Marleen Boers</a>
+    Photo Reference: ATKogpeXDL-R9RB2DnWEEPp0T8pJMF9X6QONwz_JWWG5Vut_EbdOjV3xLVZsafOT-uBdTGrO5l6BCpXkO2IH5OzN4yCynsIusXXlP0rpE52lC-wD0IWuSvhLVW_FF0P9zomq_8YMZGh3mGn8E4SenJqPaxvZpQtbfi6EwRxakuoQGuCxNyrrPkfJCAarGOh3UjdARG_1wPfMSvEkAxdpLZ8VcFtDS5ZGUYvi-0CZkbzNENtV0MpXAIlRYOiBt7LkEjx_462txza8DX5dLEn7ekfD-h8GY110RQxEN4MvPmtv6xx_GSYeSoqYjnVih5P_Ru4EP8sbXEKcyd89tcQ71CesXHFuM0DEaI98XyEDuipJRpZZ4speeClCxXc5Cos3VRnbQyExOZAOruRoNwBD3Npe-M0aTXfG4ugnlsOscGF_b8zUSQ
+    Width: 4032
+
+  5.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108726074998535029687">Vrignon Val</a>
+    Photo Reference: ATKogpdUMn3CisFhRru5cJYwYFU01wI_R9M2sfZXTQFzn8r1_w5z_j-p4XsOQnkplsXUsEeR84bGevOjCWjRqiccYhlLDURKxVGQxhhV9fD_j6YweF3YHiQRR6MIyQUTgWB5dqHLTe5RlqR3R_lMobZ-VSReMIJAanZu7Wv8ywO0ITgsDSpOAN7tjXeP1wB-sDyuTqNRUj6jh9Pz8U779AyM3orLTqc1jBqWm_NzQoNT0IO9SJ9yuRHziCn1k2Ufdc9l8hfnxSOdgfo2UVfRuL8yQsHVp2f1iueRcnv3YVQKYCPeWw3F-K6j5XLfwri37nzQvUgAs0zamkP_cqEsE45MLSLFKCEcGh8P9r2oanD0aA5E94ZutmuS1OFjhCq8a4CpNNFCojUlMOWMv4R7QNhM3A40-Ru1H4TDZt1iMqhCTU5lfg
+    Width: 3024
+
+  6.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/105826058285868653613">Victoria MacGowan</a>
+    Photo Reference: ATKogpfdLI3vQ338tduEkHLSUGUD1j-lzwstbJtpjPlmhLLOs2eS8m_hJtj1oHu6wJ0CQZK5690Hf0DQK-D06WcxGhf7sex-NDvqPHAa8IwV13h8FbCfk-YcJNIWq_1ii-6w2rbXiwHFTc_sxB8AS4wqvW-gYw-sgqzOyfJ2fJzn7kTlKsgw6JwoI7jgsDWraiOeBUenCJWWszwbqvHqUJaLVZ-Fn5hOL7h-QRin_h94iLBY-YxsmTYRQtjle-WvVD6ELG2OFwfQpbB3oAbWiN_Mx4JbVisINTt2cX9EipyyQBkj7JzHd20DNANZiMAnAmgL6QMIjY7VtUd_kLB3S-OEmUDKP2dvF7Bn8uK4ntmgsCeddHhsEJG1_0BPIvqfnI5xtY6QJzZQgg3iMUhBDrAgnSciITnAoHrnBYBnE-a-3aEmEPMRGpKEsElljW9LnfyT
+    Width: 4032
+
+  7.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109296462148582277730">Irena Mama</a>
+    Photo Reference: ATKogpcrf9VLvQpOwEw6IxrIfVQLBt0CQY-W6fvy1aUjXxvm4P2kuBcW9DgKjI7Zjyt2QthzdWpRDnwoTzrk9HU7yZOxeha8itHNuYvFM0rqHfrk-v87FyBXkHl2cyWBc8ljGdfXVdDnJS7S8lOOTs6n71544atgEw5ANK4H-yLaf6mmfOL_QN9p2y_GrOuQMfUVsjXoKcJgU1JoCtARWMOZ2Kpjb1CnnLM38WF7DswnwVE-f1dfISWmXWk3r3sOxU35xfMmJsp5Z8blsigNuZvTVsrGnR3_PPkmYAcQvHXt7mOK_ShU7fU_-Xk9v3IJE8DSYiB884AaRlvmo4G-MFs4p6dWjV-ADOsRYchO2NiEEXBy72kWZZwQiBZrdKkKmHkfM-dVoZKlHPZSC39IV8Z1DsBNCuFcbiHGR5PTAazy_O4
+    Width: 3024
+
+  8.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/110941363725649954157">faith</a>
+    Photo Reference: ATKogpd9dKsG3WsOKHAGzlefP7yyN5J-0yNOrkeHHalx5VC8TdnRqrNlyDukcj15q-HhHa69r9YH5Vefdi-SGF83RU9RhK-9hrNW8F1ef--b_gTnqaX49Cbm-VnYE88ZOX_2o1qSVK4ntwYwtKPAYZLYUX-4RAVFO4BE2zeENFW5sFcOnIsYd8bwY9eTcTdRuVfAwSAjOhkiWk_rq4DbZw_GUw1j2HySrDP_IDemOFy9dzIPegtSlQ98G7SyGxyh53ndTjw91kXOD3AZKrbY1yyzzDZSBW1tK2O3A1gukDpLKR-Mi6192JFGmkM5qzA1RzjQYzaSf7yW4rv5I4roH4PZMYr38zsrDKTp_HYXH46SzKFWpyhMncOD4aoeeg_oGDxR8u5cSDFWFlqUQMgcVflzx5wgIaQ5OgJ91F4kNTnEZgc
+    Width: 3024
+
+  9.
+    Height: 2252
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/101940983523438997797">Cyrille Lahaye</a>
+    Photo Reference: ATKogpdSRwIweViP-nWm9oPLMB-S_I9i9zKIqQyqhraAUv6q_XBmfC29lHOwpoQA7ppZP7aF3jDFCATdU9tnZwsB124tS9lR0CbCbQRy44yrbNu7s8fr9X9J0T9xLac3BembK1vYky1HK_Kr9JK5qYR1xjj8o89Bo5UeKlPFqlsQwbJEZdlb2WCLKN72a0YvPam3--erBSwUELLUjJzy8Co12LGnMgYC_T47oeMdddlN85sMS3eOpatcs7tA-vlKt9_pZ8rDvxpDAsZ10iMWyyuB89uAWesfWRI17LrJhVNoRIXaRVCwAcYv-4b-9twqYwqzqSlzbkWHzLEVRFmom6MkkSQ7Ok3Hsmld2AI2TLFb8kUWR5fuyJ6wJdgtBhoQwVkpJnCpwwcxM4QVq3ugUo2Q2MQ8EZPmG8vA_YQXgXQNZeklhw
+    Width: 4000
+
+  10.
+    Height: 1440
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103862172312248205053">yassine hadda</a>
+    Photo Reference: ATKogpfm2EJdvco8Zys5J0o16E5egkwb6f2Ss8H4VIvifZ6Kos6hj4S4FO41XlGPYw8AYxBUB3Im9vDcVlDoskkf_ZmcHG0kZanGdIgHOxLzSEOQxhkIjqNhgNT-scxXTkWLRPKXzUlZ8MHI8CkL5dCTu3hSOqB7MQERX7fnhuvuuDAzx4lSKR5op-z2LOFXeynNGe9Nz6OCf-b2TupfkZWcYU5JADVHPdaTlMFmc9SuoRc6KfwhsyllHRpav4UxMjacFUuDEmqe3B5oUrNmLpY84SAehYJf3U7VL8ZKHjWStrnVm4GN84hqRBhX9Y5gWVmQqvpbyOc7Hw4hPaSKT6iLlfv-mDUGIdPmlrg6WYr_iEMe02xI5onSZQGr7bqFz5B-aYz_Zh9L6gbnryHfjyrbn1NbnfY-t8Ap4IJWACS8bPC8baER
+    Width: 1440
+
+Place Id: ChIJ2VSV76Tvrw0Rk_saDiwILnU
+Plus Code:
+  Compound Code: J2G4+FQ Marrakesh, Morocco
+  Global Code: 8C3JJ2G4+FQ
+
+Price Level: 2
+Rating: 4.3
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=8443695336674491283>
+User Ratings Total: 3451
+Utc Offset: 60
+Vicinity: Kissariat Ben Khalid R'mila, 1 Rue Fatima Zahra, Marrakesh
+Website: <http://www.kabana-marrakech.com/>
+Wheelchair Accessible Entrance: false

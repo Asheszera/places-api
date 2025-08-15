@@ -1,0 +1,171 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Les Palmiers Boutique Hôtel & Spa
+Endereço: Km6 Route de Fès Lot Al Hansae, Marrakech 40000, Morocco
+Telefone: 08086-22122
+Website: <https://www.lespalmiers-marrakech.com/lespalmiers>
+Google Maps: <https://maps.google.com/?cid=16224255354555738037>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Km6 Route de Fès Lot Al Hansae
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: Annakhil
+    Short Name: Annakhil
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  3.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: Km6 Route de Fès Lot Al Hansae, <span class="locality">Marrakech</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Formatted Address: Km6 Route de Fès Lot Al Hansae, Marrakech 40000, Morocco
+Formatted Phone Number: 08086-22122
+Geometry:
+  Location:
+    Lat: 31.6498792
+    Lng: -7.9423311
+
+  Viewport:
+    Northeast:
+      Lat: 31.6512222802915
+      Lng: -7.940978419708498
+
+    Southwest:
+      Lat: 31.6485243197085
+      Lng: -7.943676380291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png>
+Icon Background Color: #909CE1
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet>
+International Phone Number: +212 8086-22122
+Name: Les Palmiers Boutique Hôtel & Spa
+Photos:
+  1.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpcFk57_ef3sAwCTI29h9Zz99SGK7a9N-oLMjlInPu6MNW0kRXA1-IGQd9M3UkimE32lYytLi-MIl_LbLZ0ercMKay2ImCgvJLIbvieLH5Xo93aPeItNpAg0Mx0cy1SMvV1VIw8e479q6cFOMgBqJ_0K6YndVAA2XBxJdtE62aPa7oL4fu9-dEvB2Rj4lInqhMnoi4niUDAjosznzMpS5O9RMlloAkz5IKWHc3pR5yin3O6itAbxO33jRG4OgN3vtDqIz2i2jBvDqNJ5I8lmnMQ0xudNfD-LOdWeNWS20T0KiQ
+    Width: 4800
+
+  2.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpf6ZbVFgQ8rsn8SUtUwjwSXK6TpS_uKt_9zXXrPupae1pkAcvPsOLoTtDeRgNsr0JTH7hbRi9Tx0f87XyXjHMuJ-SHnxbdymMfLp1ZY0V2FIa2nKMkuQPw3m8c0NhTA3NhugLw7O9Dyot1AMyOB_ffSDMhzCwyanq9FoWe10cXbOgOfC2HCFIvGRmStT8BCBQxGjQRPZeAAclpQQ0X3ocVdZgEowjYvgzs_sKBjvDCM5Nz5OjvahleXIjvtkUWf9UrQjmHoa2Jn8wPu9JwudD_CR96cYNU7wT9xnbSicWHLPA
+    Width: 4800
+
+  3.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpcQCRH5FgjTtRvbXeIlEMAxqktdFa6P5BK8HTCI9AQxKQ_TEs_gLd6U_TavM0lpK1LVrmxBBLiGO0tWlKnsMaZRcVYMNJdmqMRCQDc-Y8qrTSu5kdTaylrEzmhhYpvlDxWCQ31IEjGASZqaA_xmY1ibg-DwjDGRRCtFnmN7lmVp8O0QPejn83ZLn8Vddl6rhL5AfdLq5CXVD3BkqVvXx_bWDPHdMAD_OFP8F2ttPElnSxreawOOPFhIhrPzxr9YbBl7T6RdjOri8rnhw_b3WS9FhtMeWnCjbm9YQ8YVdFgdPA
+    Width: 4800
+
+  4.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpdJBReaH5AUZTaIfBEhZsRqVCHntBTtGowpg0K38oD5Yllvl_XJWWzpU5HBkVkIEOp7rS9FlIOim-ZKbnwzn8EzqjZHy8lxOwfPtirx7yrHY6f3CelknuYby2gVuxPNCtMKzRTi4NDEjNTfQQLlWVd4CPl-Bs11WIf-ubGXW1n7ZDM-FCCCSNF_S26W6hut7p0nFdQ8wcoLRp1dJgcBKybYgfsw-720K0aRYhlBp-L83vBOMBWMcw98EKEBYbU2miHrFyvXkUz6CMyneni9moPWx1pTveAXBTu6YXGlHKjIRg
+    Width: 4800
+
+  5.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpe8DZ_gM8jm0XyQAY82GWKcjrjsHUTuI4JF5BIAXv0F_Vtcuy0369EyWdd5L0mft1GFEIdB6vpKGDEIrVPMN0wZ4K1JGP2P6y8CENwL-GhEsO8ByCRc16xsz_m2nNXfOcMTAyvQC8d6NeB713n8LGTJfubJO2F1uIWIxMBrGNJVarWxDbiOBs9sJ_p8DRIpy3DSaTqsx5JP3f5aV0L3ZKN_FQFYEOYsNgXumzAbsBDfRAben41qQlD1ayZ6K8rlhH2dJRucHm21WOD7q79bfTwlPFZsa8boQEu9U_DrCk7xbA
+    Width: 4800
+
+  6.
+    Height: 2160
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpfEXKfWRs9nAi6SZodTPN9QsR-kBfGEB_H5Ppy5yyX0JEvDooJaI0SNp9u9f27hXiZDoKIjmsbWYV-E3LeLyIAtY6qB_6wnPr69NzoTZhMth-C0-hmyNMadkjRskEj4awwvk_5OSoW7iRAYHBWinm_EQoXL-OjvNk6SU2FPxaHXuHX2SzmAbfmkOx5cp74ELC7fJYQ02yoD79A4Q8Ar2s6b2rQZfxMZfERUXwQQLNWBCPna32y93v8uQevOPFReRvJcvF3vW17fAnqZo55ks1lzE3Ic9sjKtp2J8j6ZR0ShXw
+    Width: 1440
+
+  7.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpd-1Ul1FKiiYA7IZBTYet0l5ngaBcp-aQfXFcUO13fm89XrQ4SjQ3S_eBaNtBV1qUUuUepAk3-KnyjA3BIDiwPhwENyGDZzbC-ag9m0xKBVaMR4YZBDcqtfLeJd6iDh3vPpNbHEU_MXH84YS4rFUp9cvxVAdCwbcKZnR8yRIa_oDS1VFmK97RwCigu5Ssx36e0IclIRIM-h82H9CABLPXgqmTM-skOlk1IrZ_Qr4H3SvpBnX6ZNMEnUCvgkEZ4II5HsXPNZ_-KNZOWXyKmUrFkSE4Gpi3hwb99bJ99OaQIUOg
+    Width: 4800
+
+  8.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpfepS28ACTCTIgvIER5CAIiTTsjj0OX_WbOzjgneDtWDeF35r7iIsl5J7a7pH1PQJLOQqsjpx5b0xHRHywfYirIAhgjZiEfT4wPabr2dzTd-MsqhRPcPacjZvj2mj7JyINqwiNGgrlh1owa0E0C7fgaHRPWa0KU9hWVrtdBU-y9dQWtpO1ASCpctHZMfkXLslJtemzcNJc-zhI-7vCJ1GCzVjb5Nb2VBpXFfWL7XP2a0BNEE9jHdiCU28AVf9Dj7BQg1eRLAVxiwfXyBX0tm1B1XtUiLnc2ODpqQ2tjgFx-iw
+    Width: 4800
+
+  9.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpd6ygA3AwFJ6EIsxHQWjDGiRqjiXTX9U8yU6Khc33vJvU_ggjrOS6u2zR8F_UQDFPViVuQaArZ26HrvpfoeoOdmw4zWc0SwGnsMFzXQhRoG-PeT4-YSqtA7Kd9lH_qqQHRbxcTrioYxAaeRbC31N7pmSl_t9TaxXowZKeplexHtoUP2LgPiIn0iYtXr8wTqlQQNVKH1wQJTmuHKhjYYjIuuogF6qkpbWgX0xNXX9W3uM3eFJbrM6opQxCR8OMHlxdwiNDCmPpQdL-VkCEVn76W8D5VxRvOj7h9d0hI2p09hjg
+    Width: 4800
+
+  10.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104956880563285324912">Les Palmiers Boutique Hôtel &amp; Spa</a>
+    Photo Reference: ATKogpcFA8AaMaD1-ilmJ5XVoiExCsL8e1mIqV_dSqG4LVMRCuSL3kdyj5Cfmm5Cnp1WQlW54khKqI2lybWEtJQrNCm9p_rGUWVkRpJcdamlhHl1SqvOZGHMtbVhiCDAl4lPd5t7Ze6lKWLzlgxvg_XeqON8ZlhZ7U6jysqmnIHU5lI8UG7Uu-LbfVug8HetSs0mckzRyg8hiDxxGkIO8XIyZhOcUgehjE1VKCobkPsoKXpWVSwxRGl9NGH4gIKoo33HxP7IPMxrjvkrhh_y4WvD13N9cICrwMnru7nPz-mpynrFPg
+    Width: 4800
+
+Place Id: ChIJRy-2MrXxrw0RtSeGAUkiKOE
+Plus Code:
+  Compound Code: J3X5+X3 Marrakesh, Morocco
+  Global Code: 8C3JJ3X5+X3
+
+Rating: 4.6
+Types:
+  - establishment
+  - food
+  - lodging
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=16224255354555738037>
+User Ratings Total: 293
+Utc Offset: 60
+Vicinity: Km6 Route de Fès Lot Al Hansae, Marrakech
+Website: <https://www.lespalmiers-marrakech.com/lespalmiers>
+Wheelchair Accessible Entrance: true

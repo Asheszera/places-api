@@ -1,0 +1,263 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: La Cascade
+Endereço: 92 Boulevard de la Corniche, Casablanca 20000, Morocco
+Telefone: 0665-040062
+Website: <https://complexelacascade.ma/>
+Google Maps: <https://maps.google.com/?cid=3045377957592088445>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 92
+    Short Name: 92
+    Types:
+      - street_number
+
+  2.
+    Long Name: Boulevard de la Corniche
+    Short Name: Boulevard de la Corniche
+    Types:
+      - route
+
+  3.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 20000
+    Short Name: 20000
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">92 Boulevard de la Corniche</span>, <span class="locality">Casablanca</span> <span class="postal-code">20000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: false
+Dine In: true
+Formatted Address: 92 Boulevard de la Corniche, Casablanca 20000, Morocco
+Formatted Phone Number: 0665-040062
+Geometry:
+  Location:
+    Lat: 33.6059074
+    Lng: -7.6575883
+
+  Viewport:
+    Northeast:
+      Lat: 33.6071979802915
+      Lng: -7.656163119708499
+
+    Southwest:
+      Lat: 33.6045000197085
+      Lng: -7.658861080291504
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 665-040062
+Name: La Cascade
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0400
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0400
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0400
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0400
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0400
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0400
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0400
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 4:00 AM
+    - Tuesday: 12:00 PM – 4:00 AM
+    - Wednesday: 12:00 PM – 4:00 AM
+    - Thursday: 12:00 PM – 4:00 AM
+    - Friday: 12:00 PM – 4:00 AM
+    - Saturday: 12:00 PM – 4:00 AM
+    - Sunday: 12:00 PM – 4:00 AM
+
+Photos:
+  1.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114787762492031313636">Complexe La Cascade</a>
+    Photo Reference: ATKogpeTQw4rKiSThHbWgWkPKNgcC8JvY-h7CZ3lBarmbFyRGN-m34O_tEuNDAVtsz9mH1UU9ceo_6jK7hk-1rLWjokfAnjkY6KzAwfWGT23VYacoKT3e8LJOxC4YayPj3r3jW142PLQKr5I0VFRhvqS_xeRZi3XEw62HZr2gdSkOUScGFfzuKUMQT0YISksnS21rSJPiYz02hTC8Q6Dm9DUIB1euNxTnzjzX-5hFM1HM0KkJma0WEDabWEcG_e2t97CyxdQ7jiQWYkPbWTPl-MdwtQ-Gedb_4Ay3cF8es7Jr8b83w
+    Width: 4800
+
+  2.
+    Height: 3000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/115493904618533671340">Ahmed Aldey</a>
+    Photo Reference: ATKogpc30TU8JDNHCIiKJkIhvW5DP39fmssVWUFzemtneDQ17UX0k0bQX7wgpgff46fXYGK0_QbxbC85hYACG_6cXHQazsIcLwXAYBN5hNriByYjnO4EMnFrUL---RIjFpN7t5itBI_pjqhddokYuiCq4jhqgJiHwtN6TkBuH8VGe3pN9z-uwpt7jtmWY3fL208AO6Lwau9_FOB0xRTp_L2uQTeeLNpeJyBleefXfOK9Y_xrMI6b6Z38IFBhVXVqOabODBFJhbo2ksayCH1aRxUclhxijTQMTnM__ctIugLChrfhSUXWsGUIf8IKdK7IKzdWsnPm--ETlx-H-Ssvb4UCUgPiQhtY8XEyVRGPVyma1DTAolPpEhxUY-NsOr7523EWx9S4k7qEIynQNDfeMADQRSarAIsR7AOFpwWzZcFH0OZ0DgerVGQGf9P8CKt7Z5gw
+    Width: 3000
+
+  3.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114787762492031313636">Complexe La Cascade</a>
+    Photo Reference: ATKogpdsyyWvqkboCT-EZ5664BPhllpjUDvodEqWzDcbM6FZYHlSa0f8Wq_ixkHWnEIRfrHnmrzbOSZlLd-nm9kmJ9RilEj30e-Y4_JU0OfWRYUva3N6jfariQHTrUxsHyVIWwtWQOPUcyHtEkYXyo_0N1gxw3hw5e6UiBOi76WstJ7vCF20x_sp4Z8iodFzmvnYZXgKsQUQzSjkpTD0LIug0U0vqYplw26ZgZfCgFb43_SkBBqLRajThwz8lGTjGF7VxPe4I0Mf7TakC68NrBQbC6rgRQdGqg2iqlpQs42guIDECA
+    Width: 4800
+
+  4.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/110507809495168978148">Lou</a>
+    Photo Reference: ATKogpdO-b3fJw0IXy74AR81RzgO883r-_4CWxtgZNDJReDT17RKfj3QSYJCrVJ-UZCOfnPbUyHkmRIAfjaLguZEmIM8CD9pSvnrImxyspUQ9iRYLbqpsOdHv24Dbz9dqMLBmv-v3BtXP7bD6l7IAzYfFMpv7sbdoPMckeU1aMJAxLGldVTwL2SYYzno92QMc8YSexwNTDA5PIV-mRLU_8InThaEmCSAWHTdduHfR2xJxl-vsxazjeG9lTCPvn7EUQbASixWLmXcdDclI6syb8k_8UwwT7vsChdwGcw6bX3bwkepiRIvZp6B51iWBLxhjzn2p21tXzJyClwgHcTvEFFfzY9-v55sd0pjpkc3sDk61TsNDb1dJm3bcQVGTPsAjfdK_5bPpXuup85V2_Akq6WAM0ImWp1gtNFT4xPc4puIM31MWfwQ
+    Width: 3024
+
+  5.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116651048286242878871">هجر المالكي</a>
+    Photo Reference: ATKogpeV19iOylZPbsiVz0LJW2bVw2ci_OjoDQ9kCZgCBiIBnL1OXmGUPtWi5QrUyD3DXAK0e74ONpdulgJ8wYY_7pGxYGY0brHjpAN1i4W9M0NsM-Y1RsJKrG9rWacFyNdFkIXclwd54uYENUQ9bmQD6ktzWRwymtrAK4j8eR3IuaXfK9yscMDV3hdrASDY83YIy3kSE0zG22DnwAyh2XTnZGhrRGd53K6mZLjfPjqFAhHyJYjolS3DG00LBg39sIBhJEZpARu_CxfCwQB6F6fUFPHz6PrpLzjc3RliowzQsXK7-dGgpgefTZpE6xyIt2mBDsFPsilLbiAs6EShCW7Lva7K2jX4GXQoT3gQShvq6jBBaxtJFDhtr8mNzcZN25Iiy3tWSdnlfX4OKJxZHMEtxofNAIrWtF6uqJENCbJN9kUHY2wGwb36aMQSUAKYgcBS
+    Width: 3024
+
+  6.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114787762492031313636">Complexe La Cascade</a>
+    Photo Reference: ATKogpeix-1J4-BmMztsUVjUhBLNSkviFIEgVlbCx_lirkC5qojaJpxLt8RKah0j8CwVJU9PIpfO05RTVMfF-WEIA7DOHnaQMXG_2Q9al1rAGOqhpWBcJgcO_TDgaRfQ9lnwcD6Y8wamE_iZRASHS_nsSVfNrX-Z5S5YS3NG98lcurk_pwEKa9AYtbAfsrQ0N6M4qpouEmU5ZFbzQ0bSuB9u8rWo4mCJowOkCAxj5tPQv9xzgirn587KiH-mSYSaJ_mB3U3qXvQ3siNhVQ7BOk6X4uB_m9GBiwmhmkqX2z4DB7n9aA
+    Width: 4800
+
+  7.
+    Height: 1438
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114787762492031313636">Complexe La Cascade</a>
+    Photo Reference: ATKogpdqrNK_q7FfI9vlQ3kiQZkCJWmxvaoxn42JxXY6VlPIXd0HJhC5ZBEYgHteLoA5IOabIzCLpkiec94JCUGnY66F3cQSMvR_kDMY8DVI8uab9k7a__k-CIC7tFAtoDjv1kBIQ6mVctjxzhlGSeMZavfiGrozbfX1lzvX274WFw8fwRxsF-TrCY63dGlLn-iVCseo82AjME-4G_tLuiFXKPDbD6Tt7AblN14UlLDftwaqAAeDpbMHpa_i9FleEolpIoDOuDlpp_qdXyvFekIC2e8wYyU2wvBB9UcbIX4kaeNq5g
+    Width: 1440
+
+  8.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104627935435786473358">coquelicot sabine</a>
+    Photo Reference: ATKogpfVXQhGD1oE6OJI2PT2yK-vggf9Slv9wqlZEy6fpQ0dWaXSM2-3Q95lAhG5qPc4BdZY5sc-2wYAJsCjFCCfRNkRXwJ2BHjB8JX8evcqG6iq6jiPQrMo3JY94FZduhsauYrjqC0AZIM6fw4YCI3b8k7AMOBrpZPzs4K36N2ptGLhOCWpeD2Kw9eHHCoMscxgMR0pUUehiLxrGV8hkiI2sYDYv9OXPlNo8ltCFYt_14F2hbQREBj8BU9mtK7350P6E_5U9iMIdNexhxlJDUz5rGxKiJedrBgnSxUCzUP3NhJiWqrdzLdi3mg1X6nO1NSGHu_tyiL8tNOdZpg1p9r5pLZsWFCcZzR9Bdu8rv5rwtkHMkgRGWqW_54PZWlByz7LcS5dpz9f1KrLkR7SHVfrMPGBW5tf6ojKwMuNCL8oQwl6CA
+    Width: 3024
+
+  9.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103132243957859177433">Xingya Huang</a>
+    Photo Reference: ATKogpclc8f1huKuf_VZhf-7Fq0bW8jhD2OcJ3TYgx6eZsGuAOjiOAMjBOhyIvTE4wlxqy61oPmGx4HKn8rGNr-L63cCweTDMbxaBg4-3yBF8u87rhfj63Kjavuim5qdBIDopvmFhkDYl-TlXeSdk7iovHlgkCcCQ6KPbAyDA7rO4ilZ1N9_lJbaCj76hUg5cvl3BTOmJJGPKxNZrEtpmUut2_N7tNzKbB0ZcKIGi3LoyqRiH-zWHZGCHsKfCQgHE9yU2rN2r8FG046ZelZvDyI2zGZ2VgnuGob9ffWxhqePsHkM7_B7PXkwq4LTnfNEBkZpNUXrMScIVegNO5RIQB6HAemikoW4knDY4n1Sj2Umn01skuE0njWLOeooO9zZJhHMuPubYZKs6NP5CqWXWf5qlUn6VXmgD9hz1eAKKEpaiwE
+    Width: 3024
+
+  10.
+    Height: 3120
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100437732624669286138">inegmax</a>
+    Photo Reference: ATKogpefo1eZiGcZV_5IAXyAzj3t3nxjwr0ABknAFOeVXomINhoGJI9JHtF_NXYSBOqmBXGZKcMIP1vyl5dIPfydvXxOksf6LRcodhgHLXC9-JZUm2eJ5a5ZsIx_GmAqow35V8M31_lazEusqDFtiQ4fv0BCALxlh-MKm4wgkYR5gXZ8gdL3xn8zEqcKQcaCgTyI4Om-r5FLWi-qNtyACkvNfTh44HbnwAPQhI9YOpi6lsoEUwKPI0ZjIjP6bdYqeJYuOQxmY5OUuNdNNvPkivlq_4J-l4Yfq24ANItjLtUthZUZDuTWD48xFdO3lsJDf8U1Rish8BTnANYHcqkNeFhZt9vpgjnfMqppNwduUr55GfWJQWf2DoXBcuAQPapCv8G1j6i-fouYLX27KjdjCDkjfAnZL6_wHZEd3I1QSND1qkc43Qk
+    Width: 4160
+
+Place Id: ChIJ6zFRX6rTpw0Rfb8UCR5bQyo
+Plus Code:
+  Compound Code: J84R+9X Casablanca, Morocco
+  Global Code: 8C5JJ84R+9X
+
+Price Level: 3
+Rating: 4.2
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=3045377957592088445>
+User Ratings Total: 4012
+Utc Offset: 60
+Vicinity: 92 Boulevard de la Corniche, Casablanca
+Website: <https://complexelacascade.ma/>
+Wheelchair Accessible Entrance: false

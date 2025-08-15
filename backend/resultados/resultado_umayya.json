@@ -1,0 +1,269 @@
+{
+  "address_components": [
+    {
+      "long_name": "94 Boulevard de la Corniche Phare d'El Hank",
+      "short_name": "",
+      "types": []
+    },
+    {
+      "long_name": "Dar-el-Beida",
+      "short_name": "Dar-el-Beida",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Prefecture of Casablanca",
+      "short_name": "Prefecture of Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20160",
+      "short_name": "20160",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "94 Boulevard de la Corniche Phare d&#39;El Hank، <span class=\"locality\">Dar-el-Beida</span> <span class=\"postal-code\">20160</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "curbside_pickup": false,
+  "delivery": true,
+  "dine_in": true,
+  "formatted_address": "94 Boulevard de la Corniche Phare d'El Hank، Dar-el-Beida 20160, Morocco",
+  "formatted_phone_number": "0666-116549",
+  "geometry": {
+    "location": {
+      "lat": 33.60797950000001,
+      "lng": -7.655893
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.6092199302915,
+        "lng": -7.654338319708497
+      },
+      "southwest": {
+        "lat": 33.6065219697085,
+        "lng": -7.657036280291502
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 666-116549",
+  "name": "Umayya",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0100"
+        },
+        "open": {
+          "day": 0,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0100"
+        },
+        "open": {
+          "day": 1,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0100"
+        },
+        "open": {
+          "day": 2,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0100"
+        },
+        "open": {
+          "day": 3,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0100"
+        },
+        "open": {
+          "day": 4,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0100"
+        },
+        "open": {
+          "day": 5,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0100"
+        },
+        "open": {
+          "day": 6,
+          "time": "1200"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 12:00 PM – 1:00 AM",
+      "Tuesday: 12:00 PM – 1:00 AM",
+      "Wednesday: 12:00 PM – 1:00 AM",
+      "Thursday: 12:00 PM – 1:00 AM",
+      "Friday: 12:00 PM – 1:00 AM",
+      "Saturday: 12:00 PM – 1:00 AM",
+      "Sunday: 12:00 PM – 1:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102066128928745118248\">Restaurant Umayya</a>"
+      ],
+      "photo_reference": "ATKogpdCkDVtSaHeAAKDUXWSAVdfKSoCU1ZmpIicJkwVJF2LSq20kB1HthJWw4PcHn0-5rWYLczl4p7Z3r1TH8reeu85HFWnrWRkL9sGzEljTW7GwG9jAiJAvvoEGRHNi8rI4Xp6RKqXUDMRGc8FyBla6GCnto6xkwfhOIUqfGSfDTesoKZzu8NpaSTmGddXnskUatjElA3R3t3hF7ybJph3q1ZFROvz_JIyx-AZH-PdvHGZ7lZ8FVeyUL0bemLYXpFv13SuLvOhJwZR4F8E08fEkvav4ZjtHB12aVHfDziPWZDY1g",
+      "width": 3024
+    },
+    {
+      "height": 3201,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102066128928745118248\">Restaurant Umayya</a>"
+      ],
+      "photo_reference": "ATKogpcxkBWMI4B_lpaAVJ-Mo8vXs2hzbeJl2txZdWYzHBjnF_AHkT0Fy5j2cA9U-rtqt2uTBKtUXVSVYNcrce-y5AIKhjcKpJmgTZp85zyR5xtza58lQshG-fFDlWPh_B9wXzwImHh0Phybc-U7Rc3DhE0y5ecKHxEHqKgLRNR_O5FeN8xxfr2cRnyjoaf5CHx6kiFW-TFE3D-p8yktzd5JQ-md8rKrmwIFnhot7W_gcQ-mTLF6Zyx7AxhcBJSqZ_xrebl4C1yeKzzldieVb_PpDf9t5AZGdVaNjIIA7OUB_u5t-Q",
+      "width": 4800
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/109658895424560789109\">Julien NICOLINI</a>"
+      ],
+      "photo_reference": "ATKogpcevKRNCcAEuniZE9R6H7mq83jmnAr1Po0hdjuQAzpjnfdvn76tvyuH1iO6jGhOmbE6tCkNZCa_DwiAj409vjsyEU5tjzE6UdEKYCIDpxSBfuFY0umbD6-qKRgTdI4QO0zSo9-v6jwyyR-NMgoiuCmgQ3xVGrWUett9wK7oLh_YmXM5wGwUg8V_w2CP-10_8wkTaM6PDR80kHpG-0yI1pBulws0tgFfq-WjzESa4ERbLNcfyXJ15I9LVIVfirvmQYO76pKSNU4WP9t_Y0tk3_lSh3uZ-RvKhZ0w7SfyC9mpktIlq3ChPHbWkHH2FfPT37ljkQ_sASaAIyatZbaZvtqh3nQIcOcllVpdo8BLD2eOBGSpwKeFzkfIDMggdUonC7Yx3js-BfvVBYTBP0Cgz0NtdumKgJhNHuSyuGRhKz3vbXlVqTQa261PsMMK2j_7",
+      "width": 3024
+    },
+    {
+      "height": 4624,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116648705308706408530\">Amy Leese</a>"
+      ],
+      "photo_reference": "ATKogpeqPsdXZmwJJBktRvXrZilLwQeejYGTC2zatx-mveFwCs3yFl8bmICLAS1WqzdAYlG_sd0ir0VT7NMrJAADnT8iU5bhasheGZ-g_jXEHsUbvHqH501wtECjz0Uj29xGFrfJDXWCyO1bONkJ5Zyz_lAxKtEjBT5roNUv2irSFsNjM732-5hnJzQnVoRxBqFMFwRZ_NN_Fq41zigO7uN4K4OIVvy8VxKAaNrKd-irZ8mD1fi0-0-VMdLhiIm5UQLg5yPtRVSnMswcKDGf0XAps8hRSlknRGIvCLOeqS1qje2z4SgjS1Tp4F7kVtnqdPgDt5cEQCRXVGuWt_iOJjpBOuF4B2SlB3PNXrYVlsGi1s4bzTqorEv1KKiBdm-P0Ll9CRMGTna2mGE-THtITrUHxzCNP5ZREtGwJKMdC3-4UxtDueAdWFP2arDU-a88sOfD",
+      "width": 3468
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/101340302379768717429\">Saad</a>"
+      ],
+      "photo_reference": "ATKogpdlLyi1cRQzUpUqHIyb9o-FvIOa03GP7KFlik5Np2x8R5b3s7QlYdwrtR9hbO6XPnkawhZTwguTVm1n3M6DYYJUyDPQD-Mb_0PiSzmjkJuRcWDVHeCbAuwDlRVYteAvqzKTDKGVpRRFoMrXYE4ajRoAqUT2h-s77gTW443FoZZf9AgYqPoywnxdUq9J0hUMUoYSMW1vIjTrR2VmlqZJnRPrR6SHWvwyzfYkFJbR0QXcmyA--wRxw9ZPwwaBMVLILVB-xoby9QED3LoyRNA-arUWKhXMPRU8nfCuKKnNx7X_YZP7ZrSePi_EtWpOjheVqBgdnC8eKVTeXOsOliJCDgdTvn38c3GatkDWs4cm1gDCQ1Hs4e0JYARCMxdkwvjxCB3kMC9vcmxGrzsbzPo0Vht601x2NO9M1Cian48sUhN4ihU_KpG0vtUdT3CSwg",
+      "width": 3024
+    },
+    {
+      "height": 4000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102625805616887739743\">تركي alsawa6</a>"
+      ],
+      "photo_reference": "ATKogpeuSQdur9penf1ERIg6FD5NsO6RQ_cOyedU96Aa8W1EvplaEYAb_0s9zzUDQVvaHQ37hks-FvpUuC6GYYXSqWH3uDTQ3G95t_LJKMeTwTqY2wA2Jz--rYc6n7FRPPNlHsqmazbsl5sDvgj6FZTIyeiqv9mVg9j8OS5flr8ESrwcNKJiDqDEW4e8b5dgZAr6hlWc3PNKATtNW2LWU5Qy78LlEH4bEcELxMv91xrBVJfM8Gquj9Gm7b2PVU1ZJpxTs0ygg90AmRs-e_D9d2cwQfHEOCDHTXV7veAKybsPHShIYpMMYNypt9GPOW7p0L1__-FE6CFWpKFMF0kLgSYHch7HgG3GL4eudantoyaK_RyEIqaflXxgt7ZVVcX0Xc9rVUgv4z9Pauabi9a976y7niZDeyzparadyI7s4NBwYrdSdcb3",
+      "width": 3000
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/102066128928745118248\">Restaurant Umayya</a>"
+      ],
+      "photo_reference": "ATKogpejBocVw5tcqZ8UBaKAZvELdoyvScD4tBkkSTct3OSjaCeG-QpOTafnh1l1FC9X-imiPjUHmwFP7ZilpDuvkWQeeUnJX6vgSaFRw5Lbg-T5M_Pei1riXpMv3RoZ9CCNBDv12TXmkisVco8KMAIoMuovDpdO_2i_Fc3j7oFTVZqRJ0v32jDlKy17XADDTespQgORfAqSUR6QEhio6E6GpnR6t6sdck5ZXZtqg1pzOgbinCs50aBcQgOyXqA0zJOqGXj5sdsQfMpLZfapZ1x_VJU6kx9i6pca7dz3VNhgCi8T-g",
+      "width": 3024
+    },
+    {
+      "height": 3024,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100982078482021952763\">Poblenc</a>"
+      ],
+      "photo_reference": "ATKogpd3XZT4nBcJcIhBVcJ8fqKSGZeuAgPjb_bejzd4upg-1oAM0y2dvu5pV9d2KvV8GitKIO-3lwBaFUawh9mlt2Sapdlql2j3bRvHHCLHJlKng5z-ef6bJ-mkvgEh_PqqX6u3d8mf9WZg5kKnblqKN0SlNQvS938IIJMGW6vRi_eVymVeGgIrkymmHK11Rqi7P8n7tm6ZuAoFX-PalzfeOLcGsXjvAmrRYm05K1HEMRUZLLntSoa7VjO5TalTLqcqbp5-95c0DYymrYRF0W9aAW_xTq5oz9liZ3oRADDwP7IbUVx9v16oo-pFiL5-Gw3bW9K2GBmCH3fvZcAXTderYGBVnoYVszv2ghcjOXS0UCpk3TyEu6bfAbBdW859j0yDx9hB3Ekxe59Cq4iczKvAOYQNsA0y6u4EYfSqXjArzHM",
+      "width": 4032
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/108030788898170974954\">sofia borbeggiani</a>"
+      ],
+      "photo_reference": "ATKogpchIbFHVrDQNtJoAuyUawFUfu9Ubet6AshfW6dkUFIRnf43jUOpgbkgbREnLaAjuh9k4FScqGbLk8Z9xGoEKyLx-u3nTTqpb9SorqAO5vP7en4v_K857aGePEGKfNRnyRK0mgzd2GQEfIvxjxF-KjRNv0O_Ft-QCTOlQaLSGfPqZq58GDzU0OLoEwOoAZIbpi4woEiUISyfhti2o1dGja2Ly3hNShln0nLHxRk9zbXQZrzUkiQ0MAu9Pxai-YCA0k_Ooudhd2jjwCaVCcoqZ_7d-aFZXndFdqEdsQOuUF-W8T-dPDcH5JpNE0qIaL3rHKVFneJuBmyfgtYyTI5Mite-NhqrZzAh_lNsrkH82OiQKun4fsaBIWxR-045cw4TXSt21BRPRQO_Dsv60u4sa9bJbXFhpRKhz0QgNCvgUdlY5A",
+      "width": 3024
+    },
+    {
+      "height": 4624,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116648705308706408530\">Amy Leese</a>"
+      ],
+      "photo_reference": "ATKogpdtMCUlw4SZp7nWEoQzQhaea9czsPO6nPm_RH4uDpxC3zHr36QqCgFTE7gPISh2u_XVmcEwfriGLaafo4GP6Oh-WeybgpKc2wzZ2DZO6sJSJC37Th5e0XikpaOnw9RkREb2EQkC1WAI8nScAn8RmREa29u_ckIjiE5VaDHSOf2cEi2whUITaBuFt4IW9yygYjFoB2YDlV3J4FAqEjradGcPcgbzGR70PefNn7W5el7P9sCrLzDjp4zEE19B838QxSoEtT2ZcbfyVfqPnseTNvk26grHmPWl8DXuhTcjpsvUQGzSdlJUB3KlMzLpe5ATAS3Nh2rv2EOKLOTd6CyrNHpiWv3qi5cIviEg9FZtddB6GCfGkWjMT3fPdfM4jQ3Kas3NxB4dZRWrzXzIhea4yPloo-IsnTRD08lXcyrldpcNsQ",
+      "width": 3468
+    }
+  ],
+  "place_id": "ChIJbUt-yFXSpw0RVedwLSuzaT0",
+  "plus_code": {
+    "compound_code": "J85V+5J Casablanca, Morocco",
+    "global_code": "8C5JJ85V+5J"
+  },
+  "price_level": 3,
+  "rating": 4.1,
+  "reservable": true,
+  "serves_beer": false,
+  "serves_breakfast": true,
+  "serves_brunch": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "serves_vegetarian_food": true,
+  "takeout": true,
+  "types": [
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=4425265106895562581",
+  "user_ratings_total": 1190,
+  "utc_offset": 60,
+  "vicinity": "94 Boulevard de la Corniche Phare d'El Hank, Dar-el-Beida",
+  "website": "http://www.umayya.ma/",
+  "wheelchair_accessible_entrance": true
+}

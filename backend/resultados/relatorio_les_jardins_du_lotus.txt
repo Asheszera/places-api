@@ -1,0 +1,276 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Les Jardins Du Lotus
+Endereço: Dar El Bacha, 9 Derb Sidi Ali Ben Hamdouch, Marrakech 40000, Morocco
+Telefone: 05243-87318
+Website: <https://www.instagram.com/lesjardinsdulotus/?hl=en>
+Google Maps: <https://maps.google.com/?cid=9534112139951081128>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Dar El Bacha
+    Short Name: Dar El Bacha
+    Types:
+      - premise
+
+  2.
+    Long Name: 9
+    Short Name: 9
+    Types:
+      - street_number
+
+  3.
+    Long Name: Derb Sidi Ali Ben Hamdouch
+    Short Name: Derb Sidi Ali Ben Hamdouch
+    Types:
+      - route
+
+  4.
+    Long Name: Médina
+    Short Name: Médina
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  5.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  6.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  7.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  8.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  9.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: Dar El Bacha, <span class="street-address">9 Derb Sidi Ali Ben Hamdouch</span>, <span class="locality">Marrakech</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: true
+Delivery: false
+Dine In: true
+Formatted Address: Dar El Bacha, 9 Derb Sidi Ali Ben Hamdouch, Marrakech 40000, Morocco
+Formatted Phone Number: 05243-87318
+Geometry:
+  Location:
+    Lat: 31.633074
+    Lng: -7.991278800000001
+
+  Viewport:
+    Northeast:
+      Lat: 31.63444738029149
+      Lng: -7.989992519708499
+
+    Southwest:
+      Lat: 31.63174941970849
+      Lng: -7.992690480291504
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 5243-87318
+Name: Les Jardins Du Lotus
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0200
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0200
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0200
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0200
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0200
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0200
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0200
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 2:00 AM
+    - Tuesday: 12:00 PM – 2:00 AM
+    - Wednesday: 12:00 PM – 2:00 AM
+    - Thursday: 12:00 PM – 2:00 AM
+    - Friday: 12:00 PM – 2:00 AM
+    - Saturday: 12:00 PM – 2:00 AM
+    - Sunday: 12:00 PM – 2:00 AM
+
+Photos:
+  1.
+    Height: 2048
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111871981912141236065">Les Jardins Du Lotus</a>
+    Photo Reference: ATKogpfmkFLKs2Dk9MdyBcTwZOd3iGd3k8MmCpQYN7-xcFj3k67q6oloOK420GS12ll4qru5G-5nQlh3ze_E98FdYpTk4S6JK5cs66idaEkEYEg9O3qzXqAvCA1c8sXCBtyZpnFR2pJefftRX-faRvLV86HqdmXKpeOSW0ymdu965B7lpqdzXoSlTANQEBAXDkT_QGwK_UrbDSd-jaBqfSeA8uQa9ZOKvsq4OtWZTrw-GhJY3C8aMJTY2A0synRNpf1bmfHSdA0EfKcb5SxqXQgggpI5V9LPwGNjQoENbxnaxs1UTQ
+    Width: 1365
+
+  2.
+    Height: 4716
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102974647430090154849">Supreme DECO</a>
+    Photo Reference: ATKogpfu_gz5DQ3lIeY0uFJgCBEpSbN9BXwy_F9qwD7SPcSZiqr8BpsuCXyACt8bJJN3ljX8PPQSqhgun9XQSm3_-QX1t8Idk1BG8Y1GyQfPgLLctoGZAgl5USbOOwhg8XDkRgWLL3E9i1H1otwlgWTBW4NaMkEuM8-b1JVEEwcLXG9Z66ifCZ3x8PyQRP4I75FPtk0m1QXs4ZPrkWYJmMzrpZPyam1bIpzxzyGT6kUrawO3HRhpU2Uiz3JGG5LpH1XrX3EhiQSiyu7CiFqKHNwWISYAPuwqkQIUmnbZdQXtUfi8hb1nPVVA7pAHJM2kXOU6sLG5n_Ysznqnzk_FrJuw9RS-tFkZiF7HdTRlik-YIU315_aYPauY8qWFeoJb9lXnYxMZl6yVE7tcrKh9nkcPIbVrUgHE8_SfJbYdhxgDFmvlxSgAPCkfBvagc-SjNg
+    Width: 3540
+
+  3.
+    Height: 720
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111871981912141236065">Les Jardins Du Lotus</a>
+    Photo Reference: ATKogpcI7olMFVuvnrKGz6X9qTwTfNyRkzXuQIZVbRDxYpszjF41WU88wronyIZtQydhzj9fpRKaMUVopMe2dI8c7Fc9_81xkAWmxWxZPEw6hQ5BcQqJf9BPL2L_kdW7rWRLeEcSG-vTO0Uullw9aJiF1d8ZXvGZ1-3v6jENf6et8U6O4-vHHN0fm4r-fWn6Usfx4m9A3jbbPnMiCQKuktuGm2llf_RGgD0gsGF6FLrKA23s_uLz6tQooBHLj7gjLk_dePW4-5kJq87EG0hNDxLNJuSW6wZYQASA2522RQsv2ESx6g
+    Width: 1280
+
+  4.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114482468116946560844">Eman Dossary</a>
+    Photo Reference: ATKogpdgcbLUx7nxuq_z6K-scjgeRn33_BRjK4rU_S6d1C6mB1VFQYjNYZYTuCIEOLRhUGACJYnbnkH7kKSzvFpJJOtxBgQXgfKSe1vByJuN3VJhUYC6ZUvgORAd_OKB2kT7E8je3al2diNxPBPwjwlYSKgr7E5QSR3oBPfLUbWT2KuLXLFNUyTZRjkk1Te8SzKSTKL1vZfsBYFCa9UL1D8SbYKvHbFWM2qjfFWBdw0Gs_X7jW86APu4JGFN7adweSrgoQJ1CK8QI5o1xIG-niFy0minylcSM8JIkftfP6-6NdgZltSkr74LBKguuR4cxjZy0OcLzPtCwoNrxMhof-eKxzHRVs15vYGytmuP71d8D70bbuEwbvzjTINap_6U3TLKU9_Zxd-iOC71z1Rmg-zbYAgbqQJqijdiyfNptNkXyVtWjgM2MJYug0v4RXi8c-cb
+    Width: 3024
+
+  5.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112693485444261302122">Melinda Mata</a>
+    Photo Reference: ATKogpfyK9u6RaSfIesmdxDTTsicLBJE-uTvNh9YCgeTmT__kfUH8uCJ-3J3iPULBqBR9A9LQRQCN1ArgwtCc3njE9KNtoGubLqN5X-buBNfeGrEVsnG0EaHgSpRdbA-fK-wptddUweE5Z-Jd6nEG7xZ8i-pcKcHwVPcY90la4Q9fhf0E0OtrqseynXqiapUnbKZCclBci83H-W99xcPNfMMb5rRXaXjLi5DdpXgnZfNYOesLmVcGZdirRysSv2Kicz2EnEoonsIeokOpNT0OsFrHYYbU0hOpQW3sVY3PZ3Di8cu6FENJyU_M4X0p7uMWmALyHYSpClFADSH1LYJ7RF4zAwgbskNiSpLfmShkliaMHtO_GJLc2J7SxEq5pWgGWjyu9j2r2f6olfcmya3KefjaknblXbOWWNEJD7qUu_Ma8p_vsloo3IKRkPxYxzid3_4
+    Width: 3024
+
+  6.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113248580780193852560">Devi</a>
+    Photo Reference: ATKogpfuDo_CyaZmVG_jBMNXx7FzWiVVwDzWq7ukRYW4MkSQtBQHZUqRwzXO9x3ZOLLpAJIy9tO38xEr2iZEMfX18sujjj0p6-Iwy4h30jd-m25t3EqeuWts3Z1wcQs5tWsRDLtQdvNabR81u3yth1jbUeE6v46xlf9LkKlomKJ0YoBb0gdolzHX8zV8EHdAh7kGtGDbX6o4k11TOgUeBBCTZYjI7gzuJXnZEWbRQf8Rndy9cXJwli32yFA_K9NLhIo8huCm0cghJk-DAMYYxjJ3bRCltuZV1HTfHiyEfYubrplivYIxr3mo3WMy9bJ77ctxvU6FLfBEmMeuzPdkb0FPBy8bDXYc8JzlhQVBdBoEc6w1ZSg-dGI4M1KWcx65b1N7vtDLmQA37BVk9wVbjDyL_g906x1HyNrXpB__vK8OD-K9tA
+    Width: 3024
+
+  7.
+    Height: 2880
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117613627475394346752">Emily Anderson</a>
+    Photo Reference: ATKogpfubFzf5jLRKtmSClpVSF0BNq629ZxBMf9gA3jB3ZH3x52XlZ6ufTX15ytJ9z8FJBG6S2S0jjcjYbKNI7DpnpIgAh1n31WRxlvKlva1Zysj99ymeY0oRan0mk6X0micX2Vrz-GB3p-mPVBQGC9MUv8jUySd7TqlbfCfhyY4OMUDCialy7kG0EZlgtnhCViTpaOUIPoZ85-j7ktSGy3Tw_CcxAEyUZKSu8k4Rr9iCnRJ2fBkqVFQ0LZ5Z15iPMtnBxm7I7K1S8ocn4Qd-qhxPNADw0Mgqd7iNaCOnlTrJAy3AiJGu7ldsZn0fPlwnkJ9hUVLlbrZkWJJZjaz6qZxScAyIK_UoarKeZNWNC1o0zCcQYGc1QU3sTcy4UmuYK0-W_SvxlkL6jWTGcBcLoYuP-AQ3r62a0K569XLh__vDbDh2bdujRZuQmtmHC1Mn248
+    Width: 3630
+
+  8.
+    Height: 2048
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114423720728560747026">Emma Desousa</a>
+    Photo Reference: ATKogpfAwkcc7796bjoYiw5YA-xfDjZ-MfmQ5QPrqShzs_8M3Lhrd3eD7_D8But364ng33nBTQVEl5YNbzoykgyhIMr_Qyy69mGlaBU0Iso7uJZy2kXKMJPJCYcByp2wh__myUgszr_iIkK2xhkxyvhp8yzeLZo4rJCKrVhzSN0E06N_jors-1oIYgSMN5-XU5ZnTgUBPSJvP55jY1x87UfA0TnOhK6WWLicIL_ph6AoQctRhFrUgcrQN1DWoMLYTlcCdnPZAcO5fqVdpn_ynq1qpINb0ogqjW5krWjlummuYe3rBqYIjFjRw46g1fwZx1MS4HYBNHWUzeupnQNklE27ZugcPPzsa6TS1HVvprcz2xrvO5NExPZyCq8XACE0a5i8BlRR9yRdNW_Pxz0CoBIQn2R4nbGy-XQkZm7ReHgf5IpWGQ
+    Width: 1536
+
+  9.
+    Height: 3072
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111749883438587806674">Patricia DULHAZ</a>
+    Photo Reference: ATKogpfujyMMLDjxCBY1K-9JmA0CsSYYPc5a_rk2IUpxN0wOceB9hNxvA42jDVbBG7ySMRiRL05oRmWbgZY7REqon8iFvh8UihRILIsHjNao8i003rCGPDde8RXk66aZRC-0gfzeNqLhLx8DqrhHf8pNpWNWkK6vovdrL1S8Nx-FiEawIPz6y2AKtjB9BFje2U2sdtRHu3-Lb4pFmehfNEbgrtlrBOf7rwB1S4XGQ4vyBB_VH1WNUqyOpRtx7GhtXtUzVy1jjbWaD40eDRgnxCgt1JpnfQKEEJCQcZenAQL48e4FmhihvyKZBBls4wnYbmWe8KWhgBGNlY2qGaqgFOGZ7cT8--4--yX41HruIvFjqoF6OcSOBKT4GmRTpe9yHAqzTpCIy_8uCc8St4oF6GSy5KCQo89qk5pnqHgS9vCv_T6iWirCHUiAl4n2ddT6Ng
+    Width: 4096
+
+  10.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117613627475394346752">Emily Anderson</a>
+    Photo Reference: ATKogpdJanaYPYnyGGmjKPPzrpyMwA1b2YZ7MOAIs2bRvN7fmAACQHvSLfv9VcFev07epQoNe67hofZZJVf1R9DjOAhIvQpQF0Vs-gpJKsxiwk9PpjKtnpkR5K0iw0ZYD3xdblp7fSEp1Zrxm5Xl3fHGNQECAPAm-_gjmM93A-54UGLU8MUlSWLazFOoyxy3QUer5Fszr9GZBBp3lcirw1mMlgicqgSEBxEUYmcxrX_-r-Qv_ebgdxRewzhKgrfJjylhzoUIDYBuVOAfO4MTv_kWzfPG7g-CWJJGvkb8BDfdlsCLZ9CyMgM3LQsYdDCSALYm4MGEf2V3kypSp-J9Lc-Ngbb6940sDlSpmP07Hrcc6PL3d4m5PBFh2AN5MyjgpPk5NYLGFIeBFOw8ZrtZcWzH8I8fcHxKTZiNCnXDxDFQxxjea0ovovO6v4dI4r21aA
+    Width: 3000
+
+Place Id: ChIJC0mBQuHvrw0RqAaGNnr4T4Q
+Plus Code:
+  Compound Code: J2M5+6F Marrakesh, Morocco
+  Global Code: 8C3JJ2M5+6F
+
+Price Level: 3
+Rating: 4.1
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=9534112139951081128>
+User Ratings Total: 2042
+Utc Offset: 60
+Vicinity: Dar El Bacha, 9 Derb Sidi Ali Ben Hamdouch, Marrakech
+Website: <https://www.instagram.com/lesjardinsdulotus/?hl=en>

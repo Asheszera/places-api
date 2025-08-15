@@ -1,0 +1,261 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Nouba Restaurant Marrakech
+Endereço: Zone de l, Bd Mohamed VI, Marrakech, Morocco
+Telefone: 0642-555353
+Website: <https://nouba-marrakech.ma/>
+Google Maps: <https://maps.google.com/?cid=13924614900239908066>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Zone de l
+    Short Name: Zone de l
+    Types:
+      - establishment
+      - point_of_interest
+
+  2.
+    Long Name: Boulevard Mohamed VI
+    Short Name: Bd Mohamed VI
+    Types:
+      - route
+
+  3.
+    Long Name: Méchouar-Kasba
+    Short Name: Méchouar-Kasba
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  4.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  5.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  6.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  7.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+Adr Address: Zone de l, <span class="street-address">Bd Mohamed VI</span>, <span class="locality">Marrakech</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Delivery: false
+Dine In: true
+Formatted Address: Zone de l, Bd Mohamed VI, Marrakech, Morocco
+Formatted Phone Number: 0642-555353
+Geometry:
+  Location:
+    Lat: 31.5782496
+    Lng: -7.982672900000001
+
+  Viewport:
+    Northeast:
+      Lat: 31.5796456302915
+      Lng: -7.981293569708497
+
+    Southwest:
+      Lat: 31.5769476697085
+      Lng: -7.983991530291501
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 642-555353
+Name: Nouba Restaurant Marrakech
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0200
+
+      Open:
+        Day: 0
+        Time: 1930
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0200
+
+      Open:
+        Day: 1
+        Time: 1930
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0200
+
+      Open:
+        Day: 2
+        Time: 1930
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0200
+
+      Open:
+        Day: 3
+        Time: 1930
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0200
+
+      Open:
+        Day: 4
+        Time: 1930
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0200
+
+      Open:
+        Day: 5
+        Time: 1930
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0200
+
+      Open:
+        Day: 6
+        Time: 1930
+
+
+  Weekday Text:
+    - Monday: 7:30 PM – 2:00 AM
+    - Tuesday: 7:30 PM – 2:00 AM
+    - Wednesday: 7:30 PM – 2:00 AM
+    - Thursday: 7:30 PM – 2:00 AM
+    - Friday: 7:30 PM – 2:00 AM
+    - Saturday: 7:30 PM – 2:00 AM
+    - Sunday: 7:30 PM – 2:00 AM
+
+Photos:
+  1.
+    Height: 2624
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111396948746067987838">Nouba Restaurant Marrakech</a>
+    Photo Reference: ATKogpdVHRoDm5nwvxJmaV-0cbCkiX29QQt8pNZB3CXuq2boEhquupeV2mFZEAPHTxJsoM0Iyc7vqLAlO3gVjJ039KC6leppE4wt_lUYsw6F97G4_MDpVKwQpRp1UFpWQ_DbPzzXIlXkUjL23jJkQXYAqW25691jupOEq77amlDkDLyE8RfmdjYtVo7VK_ULaWHqaJq69bw6hTHhXEs_goq8sEQf3b72yx3ucsB4XkEyP_d1qHnFKH3RhJKbKs-81L7yQgcjbN3o-xoCP_e6zgH-C1_B5TFbdsWJ-KFfhPA08Fwqbg
+    Width: 3936
+
+  2.
+    Height: 1441
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111396948746067987838">Nouba Restaurant Marrakech</a>
+    Photo Reference: ATKogpebTdBAoThT9kHpgR4IF2cYCaljVOp6XABiIO0J7Cp5gItKQDFIfgQiS00AulAGjByRmki1hTG6c-0XvobEr-83u5uVOdUc3fG0SFBh4SE6TZf0Dyz_QlQtT0MY4Pyz-q0dNj5hCYqjAoRn89N8To5x48hPni35d3DuLe1CIV5syCbjPIUDjw4UEFFiKHIw8z4B_I3yU1TC1B3MWk3vsCD1owFNQ4xnNBrAqCJnTAVkIEIShIs3dlBhNzoN-Aj4d6i_OHmQll16qUFhKYJT90RSYzmuHQ4mtCpCWRB4PRv42A
+    Width: 2560
+
+  3.
+    Height: 2048
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/106606369491991471381">Muna Satardien</a>
+    Photo Reference: ATKogpcyBpaWPoZAdsAwEXuhvKSGvJDrJI1EvKWJQIGaJ4EWoxmt4jPuWp31OiKmr8r-aqNJfMszyekpPh8HRYcbTxbEltSyYrXs1Dm2f8ouyOqymVSjwMP8T9kBBJsn3kgIH1_Qfp9bUelBRvoI-1Q2ZnejsqLg-exAfAyaFcHnwfAAQp5ZmWsTX7OZdQ-MvO2BTxP10wGVcYAYBNcU9HDYYIoFXbQyOviRVrGFEBHGFe6zu402tGGsVmeW0Cq-J92GdyWkItn23L-Tz1Zb4eM-NjK2GyiKioJ8FQ8Lzj1xGP5OwGWWiAMptvOLFIXAWgfTPnkpJMQ7CNvFSSvizWOWkp_0vgAF52aMBEMGuR-W0ondYw2IBkVyhKNPsdOBHXoG4-KH2PSf-7xSjeaTCo4dpOgtoM6XFA8lDXDroECdFzf9YTeF3eNp66B-ChNfyl28
+    Width: 1536
+
+  4.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/114752347442601103546">romane D</a>
+    Photo Reference: ATKogpe38y8CUcwVz_CCksdn6a61N8raQwURHxZvXJe9Zr5Ji8QJMUTQYA7oC7NfWHpZt83TwQ2C_RXOmOfFeGy7s7EVDLc8nV-HuEMFcF41Vs2TrPwWMATEeSVKvLPVllQxMXu2L5qlyAf8Mm1BkMLgJw9fkwNmU5fhPenikzL0khjxuwGWjhn3Oo3_qRkol7bBfks23pjrPQPTNVfCsM9lK-Hyb2JdplWFotYVPsVqJYqdcfCz8Zs4ohd6jgFC7Hcprgi7M4j0i6lVOO0pDm8M2vva-7uyVriZgDEy6zTqO98qC-B1B1P-CzPKIokF5cM4JKjoV2v4RkOXF2MThrgTi9MkHrS00rREDD2Dy7MZvRR39YDdoyyT50nbe2t6pgAayioxfFE7jzEFFdQ5xIREHhErzaQ6VdiWEr5cEX9OmPGlQw
+    Width: 3024
+
+  5.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/111291436505984770452">Steven Bonnington</a>
+    Photo Reference: ATKogpeNL2b_YRallHn5s0KY_CZ1625JXrkyfJAx91RbNBNjStiTYmJCT_fB3L7p7DzQppcdbIolU7Je3rC-kfrpwa_UVks6RIaPU_F6bE74ZrCalkNsdrtp-axAmIAQnwcKFq7JKfLiW0gExS1LvssAipHeimAFVv8SsdWIu8avw4JUwWzqtYBxMtW-lXxBBs8JySfb3QzhA0tv2E7Q72hJQdO14ciepU4WX2Mm-lHzg0NTUKkIDmNB5LAt7FrGP8USSPu8eYvwQXKw6PIc1LH9VP47RItetG2D34GYpClPHbp7NnmDhbpS4TrVgpvNt2yos64z5J5YI9m2o8Lffcg9Xzh80B_nxMRVdgosKjFUBjaEp4WsDPqNo0euQRI94HDT-n-5dwnKkVPTf8LlG7C1hJyHlAOv5RvTzoC2Uxoy1RFDOQImiyaOwtMMBgvJFIuo
+    Width: 3600
+
+  6.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/105161211140744495051">Amal Echafaie</a>
+    Photo Reference: ATKogpfRJfhjqWz7jHhz9h6U-RPx4kaGkMdIPhPlsXMcO-czcHRKXjAFoxR5Xfz-_LZ_EJx0PlUMG_E3BElZDYCDUIGh9KJPA4ZNdyGR9uVn4BlDkHmXieP2iC4a3Zulf4RlyL_wdlqRgElAxYgy8X995qCNI4-OaFXksaTSBdipywGPvOwyC71jgw2q9S5QX9cwR47eErcsyAgwZytfUb3Bi1hefcuVxpu3XqxpVCsNE4egItw1ZDfrceVgcBH4yeN6ePr6IGvUlcVNJWJb75Tk9HnxLXw41BgHtkCchUcv_L_5QatE9z3TiE1RE-S_nZ5pYwVHGWsrbhgbvykE6QOoqueQWoaBYSebVrZYPm0IsAY7psDwdbsxsd_adgrIGE00qODBffGxh4K9otnVHA582lCPF1ng361iTnl6TBJ5xcLJBA
+    Width: 3024
+
+  7.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108511490476411659769">L</a>
+    Photo Reference: ATKogpe76d3EJDDTEn4MH3GrVvO7gO-EMnsFRRh29ht9Pb22lbR7dLBSu_fXM9CbNTvRHA-HVonK6Mgjp-QX1KQdD8QzSqQy8GIMnE5gFFmKRA35zX1U3Y5qIpBg80_kVCoKDczPgw5yizPxWrcbEnP3ewqskDMQgNUhBJt8KK4EkXcCu8zmUtltzNrMqG8ynHp9FU14KplH3-G9sg2FdIzJS_4DNH4z2r1Q49r6r9MUeXH_uil2rV49kUmGYecoNKRsvqJQIe3pk2PHaLQyGdijzFqjeBb9eAAgvYgjdpztHUR_Klym_0PF3HzMArLStDQ3jcTfuKf10f3b3JnJ_s1CfH3C62-nPyM02dGAO7ocKtkxgSns3z1xqkWwqXPMbL9eThJ1Ozd6WBIUzFk6qCzHm4yUSBGwH07JErgEU3XodO0
+    Width: 3600
+
+  8.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103667346864425787498">Maria Chiara Gadoni</a>
+    Photo Reference: ATKogpdooEGMcuQ4VqP_QMMZ8tV4rQNhgROJRus1XpWT5ByjX014B8yfccrsNVu62N_lRSiKSu6WDPVWIrEziFdS_FBXA94BafkaHQR0ZhblNaUI49L-QcnhuZHf2GNpHb0sRHrQRYKPcPSyaCMs1HiGFXbrVT9t44n0MeaPFThNwdmDXOva1gsuxryxbI_d5M-kiJnsb2hvh4zAAS7dZzY_ia638uUhzwS4pxV-iFlzj9KXxjuBsLQneKhNw-dMk_C8W17BhkYcLYVLz4oB7zOqq-tuY7vmaBX3iNUQXyRutYnECOPU6KAUygWPaMUclJt3_VkVgjo7KOySHX3pAc4uCQl4NMAdIQi8yp0tBg5YHoLO10eUKMYRpww_g1dS1FZvPwpGC6dcgB8ZZwjGMP928LC6QGB5vNApjvYhSe1Ob-k
+    Width: 3600
+
+  9.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108866497629799659366">Daniel Maclaren</a>
+    Photo Reference: ATKogpd_XegVZCYg_6yCVTSLJ1dhgFZ5JGFGIyMTKjuJHYath80fBCAH__58-lsihe7Kwavsr275TTgB5GId-Mj8YatWSnVictOYeWP_9mxepdqgbEEEYZwZDrzz2a9yj7SwP6OjWkFCOo_tuWr4tkQ-bMN7tuZRSKSIdONOhs3fv8uVz_B7NgPVjgegNHrV4VyzmGcdIhi_hzZSP0wrwY-9V45QNVTXfZixCfTntLCXZKK8AMi0PbUZqdRsU_1dpTHUp8M-QqygdKrclMnf6hjw5UKJ9PDYzqS_kuUZYdRbygZI5pPjFG8Oe_QHkAxE0QbuGQKCZprZKD4JqS2ntpt217F65FJRsMteERvClrY_315_9_v-2-SVV45FRs0OJ-kvr5aCKCALBeXvAciSsJloeV7hvimnNmXG-Cv7_LrzVOMtnQ
+    Width: 3024
+
+  10.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112898905902583804118">Laura Hürlimann</a>
+    Photo Reference: ATKogpcQlYeLgMCugJWI_zlavlJx6IexGXcb3XZe0aSuO5cTWkRY3JkeOVaRt_cDNevtG4uhGq0LoACepHZYanGfyyekeqlyyK4I-R2zYwsPYTzb1chs9sbA_5u-C_vz8qc-3cGVVZiucJ3ubzbP8annGEY_RmsoIzV2mHl5BWPsnuDzf2b1atx_1BbJCfDAe75xx_oHu7pKL1PL8c-12tU5rwHUiYO1Fjk5bGv7f8LIyuHy2kODxzrpUb2NX3PRDKpojw2kj4_HKeiwHPlUkcd150m2nrPdTOW1U3IY44XSPMXNV9J2WEUMQa8q2CVHZ92aiV3z1v45o640UMtT-DWdMUcZ5QQqnE238JaOa1UecO3ZODXFdxMmXds5WpnwYq10I5CXm9eEgrVkkIbx3SdzmbAJ9o5SU_Yf4clxPbywMkkEOJHu
+    Width: 3600
+
+Place Id: ChIJm0bm2sXvrw0R4jzp2nkrPsE
+Plus Code:
+  Compound Code: H2H8+7W Marrakesh, Morocco
+  Global Code: 8C3JH2H8+7W
+
+Rating: 4.3
+Reservable: true
+Serves Beer: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=13924614900239908066>
+User Ratings Total: 2958
+Utc Offset: 60
+Vicinity: Zone de l, Bd Mohamed VI, Marrakech
+Website: <https://nouba-marrakech.ma/>
+Wheelchair Accessible Entrance: true

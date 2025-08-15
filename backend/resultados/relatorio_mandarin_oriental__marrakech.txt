@@ -1,0 +1,172 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Mandarin Oriental, Marrakech
+Endereço: Rte Golf Royal, Marrakech 40000, Morocco
+Telefone: 05242-98888
+Website: <https://www.mandarinoriental.com/en/marrakech/la-medina>
+Google Maps: <https://maps.google.com/?cid=4542686399892572528>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Route Golf Royal
+    Short Name: Rte Golf Royal
+    Types:
+      - route
+
+  2.
+    Long Name: Annakhil
+    Short Name: Annakhil
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  3.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">Rte Golf Royal</span>, <span class="locality">Marrakech</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Formatted Address: Rte Golf Royal, Marrakech 40000, Morocco
+Formatted Phone Number: 05242-98888
+Geometry:
+  Location:
+    Lat: 31.60390469999999
+    Lng: -7.951008799999999
+
+  Viewport:
+    Northeast:
+      Lat: 31.60504198029149
+      Lng: -7.949990369708497
+
+    Southwest:
+      Lat: 31.60234401970849
+      Lng: -7.952688330291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png>
+Icon Background Color: #909CE1
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet>
+International Phone Number: +212 5242-98888
+Name: Mandarin Oriental, Marrakech
+Photos:
+  1.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113878928308040233334">OUSSAMA BOUHAOULA</a>
+    Photo Reference: ATKogpeJv_OZ5woEPiwUsOAOG-9zuhHMiO5YCzX1k--KBBZJN0Tt5xwZiVpkgfmc1j_XOtMGnftjiRC8y_waQz0HvdIPH6djdCObAtKYWVMIj9A46dlfGusrB4Yvy8Ukk1zPbxxoi_rpbEBJpbKCDh1Kag2sKsIOrdasBRbm6ttqvBohyCmIb0Uh2HIeUTkISXNTmvP66pxBzX_FnV-uBoF-vU24moHKSZQbIh5SHLKoVSGDYATirUEbN2hoQoX33AdB_J2sNKdIqBoN__2uyasSgoswzLAljiBU_TKlYTdgkIz3WTDzuZz6TVDEidZLBvUCA5cD3lpQNUvQKE1aUS4XS8Y6W26Jwd8jggWgYPm3HM20nVphMqI8B17yw4FHHYSTN3fzfDLx4Aa9-A9s4xyKQKz8nPYpg9VszgVylZLu-cTdahZD
+    Width: 1024
+
+  2.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113878928308040233334">OUSSAMA BOUHAOULA</a>
+    Photo Reference: ATKogpcrFpqbZebX_5xQx5aK4hJvbPjs9NP289Dj4_VOAtB-RqJpZXMy5zDpoSP3qNqiMYVTzgivYj3KnOo_bw_2hs2JD_4WnnWhYpNWTLKFiGTtfH9GiqAGO4Ux8UXifBEO2a3T5nSl6JBpQlsFmfiPLbdFHODN21D8X19i3NMxbzndbXYhPQ7JmT4A_Na7PRtYAkTy4gyvNqBVzaa7nsT0GeoENz_6yHGHk6F9LZ4J7PNqzgpXKHbZrEd65DpaRIA3N1ACy6dGGGBeW6OowmhOU-BzxAk9WSQT1iIJHYMzl--dsGGULWjkT93Htj68cwPLB0QNmJwffvazEJExvfQvC7KtjqK-vg5SsCwM2Ut3-Cr_uANHjFMw1fM9_o9RSX2eZVEFiCBgOknjcoQMsSIzfRJz0FB8uMNUhlMuZ36dTvc5f_yF
+    Width: 1024
+
+  3.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103475781178080020721">Tristan Plath</a>
+    Photo Reference: ATKogpfXk095vXJw3ebo2e7D2ux2ugeQ9V8lynk-KRYllnQq5Q54zty8_S7oMyPT89nJiN_uo6mmmt-cIRh7H0_MHfDRrO9A9y9ivexVjuRtuaP_kOV9-7-1YsSnakrONHxpPm65E5DSYkJp4CENFddu5bi-XNfExXkBF5fiQQ2f7bbRwf-PdJ1xxARkf9SLZiiVo2gCggOiLtPHvw_jzGpVut8EnLeHJ2puI9u9TZYPIYL6jR-tYjpvomes0A0hQ7SQbXFzZPMHteJvNoFMa6HsshL8vNxQmHGEjqgxSQ0oPrgpfk8eJIpsZlmyIZlUEpApB8TQc3NS9oAjw6CIB0tFGbUYmBNTdbeiV-4levKTnZGhueJAOF9Jvkdqmj21t5h3EcvbttfLNn7aLc_50YJjxCSghp_bBdG8VOicOMXozh_C_R4W
+    Width: 4032
+
+  4.
+    Height: 467
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100351674104365372816">Mandarin Oriental, Marrakech</a>
+    Photo Reference: ATKogpdKRnKVY2tUUU6R4_Lhwb3L6JFORzCmyqe5TVsfEJahEnS07w2l8CRbDsRCpgvI5xW9yF4tXe39cOstjEqyZi333HKBrQcznn_WXyTVe0vzkdGuaDl5KHAtTCYVsGVHEdDV0ola33LX00eTsBzelJYyITe8JHs9GUzv6-J6e041ejFAW-4xRx0w_-42KPbXHKeLgF97N_zhk8trVs-yHcTNmW8oBMoySGBNG-t1eDbTMu86vJy-IQsB8tO-7kXnUiAyAsnJgo-SHXkLC58zxBUuu_TEZ8TllkDVSwsWTRTqrQ
+    Width: 700
+
+  5.
+    Height: 467
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100351674104365372816">Mandarin Oriental, Marrakech</a>
+    Photo Reference: ATKogpfyfJiDJdI_aDrmijDYzE_MmBCyz40SbmD3eKKWvJR0CUroWvosafzFNHXhJ5y__xMJPh9M0RTziW79UmJlQVYJYzTDWFA5WCkKLywp67j3zkbSaAej7r2hEuip8PJUGHgj4Dv9p2dS_ZfAhj5XO65Y4NA1Y01o-bEtBCYN7LQpVHOoAut0xRcyfLZmCABtuMz5OhTs9W95Gbm5sGoZ2QoGGepcSb08GsQywx_vzsjrkN_x9ItcopQSd1PpcXauiy1UuFqFcgM8WU9XpXCDBQbUHmQZVa98zDc3gJsAFRuHBA
+    Width: 700
+
+  6.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113878928308040233334">OUSSAMA BOUHAOULA</a>
+    Photo Reference: ATKogpew2sILF_fEbUqrcpoXQB67KxmKsF8thDdXSYjumGlibcKf_keKQv9P2yz_YGAYIZA0vTWWbGaTQ47XQXVLl_n_tl9230ObFnZXzse9zxGdFVWuai6tWXuaeuDqt3zsRcYMAUdVmhV57a25SrONu_0gAodzt6nRCY_gyoyLXZvvnSvRgcEhnDt24s7e8-pta1Vt_MZ0-DuGh1ObONaqxAnrweQcj5QlqfZLEJl0Vebwe3JFJDj_PYpuMq9s5-D2v8Ll4zDRNK7R1ZzurW1pjfCReVAx8UOqUCtCYs7Owc5Z6gRn51dicK6_RnbBaX3bv-EqB58AVzGfEH1NuBoo-yIDL24VZmoOmYuLJO2HBtkyvttLaae_NEFqVu5tCApu3u6sQmUKJg4srvAxQVGrYQGfoyggMR13rUi07hbd4JdbjUq3
+    Width: 1024
+
+  7.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/115215245218981463369">David</a>
+    Photo Reference: ATKogpdOrzlqIsgOcJkWxYGfuEvDfysnf87Yan7OfXIqrNUWkkjjeFTEBDEW-bymVncul5_egARU3FipZ4L_veaal2XyAizKDKFN8LM7m-MbbWOXNQkPLR0-iQWunQQr6vZCqC0oTsuG7LIICjH9hc8QScE-DGvSLbVVtiE-I17OTirqCPJ-EqDjcJPxCOUAX6yp8llP3blW-GoS4VA-ThZqQa7KsgfLNvcNWOQZ7ItT7lkJc-uwr2afkUI40oY8DQGByrZPHd4FrJoyFuBd_WJH0fqsiOgoCluVKUe6VxqVLF5RrHArSrlWacnPaXz-RquMLPysR526QHFQfjT_mbrpLDz7AiBb_X19tRsYWRDUpqGySqF-lQKNPbmdU2Zf9Fk_3aIs2LppEr-SIZ4zaJNSr74bW3MnQ_OhLG2KKNxiqz07wyxJqaDxm8jP6L8VwEye
+    Width: 3000
+
+  8.
+    Height: 1536
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116398098281528320012">Jihane El Houari</a>
+    Photo Reference: ATKogpdZcvLYTZU62obqpaZyGE9iH_5eYNlA_ww3BNkKyRPUjxQOtfyFPioQEZjtp1uWqMVPrdj6VgG3zRazK_rNKQhPw1rhT05AI1n4PnwPWi1F7F5fq_fY7tqr25vngUa5uc6AAgHMJ_qdoEzywj1ghAF529JJlBkteMa5YNIfzGoBdQDowexz_srn9BIJrkedrOuiV9Efr1BjcZid0Q-0vr-3bIBPayQIkh1r1ERH2MB3quv1yxlzzsyfVDo-eGXba5LDLgx-Z66puR8ltV-DSinIJ82qkfC9VaKlz20eym7_yI6Uu_nclX5xnfliQmP8RE143mKoYC-h7UJkj6NoCdSa7q69kylE4i7DcSeBS2838RyvOSGLmzac_b7bM89Pfh06yLL05jkDRSqT5Cz4TaAixbJSdgGchN9lJpHN5HJxcYAy
+    Width: 2048
+
+  9.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113878928308040233334">OUSSAMA BOUHAOULA</a>
+    Photo Reference: ATKogpdSOk2V4pYAindAMM1WF5v6gTAbMmN28chcREs_5bbyyCwBwieFmpHCidfF9D4oetiPLXXav7nRAIpsQj0B-OcjfHCzmVU5m0JQZvzqM6WVuP5SoGr6iFM64vcfvn5Tb3U1y97lFg9IK0p_597E6K_U5DndPbyjJcxPPgEbCMyq5awprWslYgWaUPotyeiNkDz1mKfGnpWTgFQCQgWby4qzuSEwgz0wDU0ED14sq-o4M6LGXurQP_gR5mrFDEynytE8i7alf11E49GQeodfbaZEPrN9UG0ixV30RZ-1PKOZxJ39pL0rMHtdl3Ss__hGmRRgtayJ3S1tDBIZzaqM3ZbEMG8dT7LOnqVSkCRNQgPgjYyJ5bSpXMa0kYT1OWLkYGwIzSjm9r9ey3h4v4QHWPiZLKQ-cfqSibSomuYVjtcqrg
+    Width: 1024
+
+  10.
+    Height: 1536
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116398098281528320012">Jihane El Houari</a>
+    Photo Reference: ATKogpdicPpoj7OV7_ZxUqvEXv9gjzuJfn3LFYcJ_WHjTyVOJQHsCVnA8Rs0vRe9FKHCzW4XHwEgjTDRAsTUJg7F07BT5qkMiy188vVld-hEvm_3QGWeie-GhQle3nhSgAvZbVrYbs_M8SZWtpKi0F2H6f8bpEfYi8mAFKfSURnz1EkLzS5qnPNdflwUqJaX1DI2DSwuBBpRMweedVlKKWL-Ng10ErsYvEnPVHsIZfmHULqVi6ZS2LRSCpxNF1WLorNPLzdhMn5NLNZ7sanz062DyYe0LFm8uH7TGzMncHCa48NyveUynw5kLBs3vwQQ1BGqmi5c5RESZ5CquKLqhLSPyXvmIoeOE3ddtYxZ3gxTID5bELEkvrdZRSibRrovay0ZDvnrb7Q7TkA3Ypb4id-WcycxLc52cPGlnJExCmCVBwM
+    Width: 2048
+
+Place Id: ChIJo089nizwrw0RcEmYZzbdCj8
+Plus Code:
+  Compound Code: J23X+HH Marrakesh, Morocco
+  Global Code: 8C3JJ23X+HH
+
+Rating: 4.6
+Types:
+  - establishment
+  - food
+  - lodging
+  - point_of_interest
+  - spa
+Url: <https://maps.google.com/?cid=4542686399892572528>
+User Ratings Total: 684
+Utc Offset: 60
+Vicinity: Rte Golf Royal, Marrakech
+Website: <https://www.mandarinoriental.com/en/marrakech/la-medina>
+Wheelchair Accessible Entrance: true

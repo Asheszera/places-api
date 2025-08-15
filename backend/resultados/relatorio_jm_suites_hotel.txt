@@ -1,0 +1,186 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: JM Suites Hotel
+Endereço: 161 Angle Bd Rachidi, Casablanca 20070, Morocco
+Telefone: 05222-60666
+Website: <http://www.jmsuiteshotel.com/>
+Google Maps: <https://maps.google.com/?cid=4837255817152068148>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 161 Angle
+    Short Name: 161 Angle
+    Types:
+      - street_number
+
+  2.
+    Long Name: Boulevard Rachidi
+    Short Name: Bd Rachidi
+    Types:
+      - route
+
+  3.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 20070
+    Short Name: 20070
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">161 Angle Bd Rachidi</span>, <span class="locality">Casablanca</span> <span class="postal-code">20070</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Formatted Address: 161 Angle Bd Rachidi, Casablanca 20070, Morocco
+Formatted Phone Number: 05222-60666
+Geometry:
+  Location:
+    Lat: 33.5921876
+    Lng: -7.625467399999999
+
+  Viewport:
+    Northeast:
+      Lat: 33.5936296802915
+      Lng: -7.624063369708497
+
+    Southwest:
+      Lat: 33.5909317197085
+      Lng: -7.626761330291501
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png>
+Icon Background Color: #909CE1
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet>
+International Phone Number: +212 5222-60666
+Name: JM Suites Hotel
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Open:
+        Day: 0
+        Time: 0000
+
+
+  Weekday Text:
+    - Monday: Open 24 hours
+    - Tuesday: Open 24 hours
+    - Wednesday: Open 24 hours
+    - Thursday: Open 24 hours
+    - Friday: Open 24 hours
+    - Saturday: Open 24 hours
+    - Sunday: Open 24 hours
+
+Photos:
+  1.
+    Height: 660
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/101003388789291482767">JM Suites Hotel Casablanca - Eco Friendly</a>
+    Photo Reference: ATKogpd5MBBBaBu1Wab3XWG7R86CsI9p7OP4BHLLWezCB04LYUvJtSCAbnQpvhRlSrpg8Ua9-VmVb5Kf1pxfT4i-426ZcyjtGOIV6eqRqwIEmWOHKvFOliTdYIFTFPwVoFNy5czS-Z9jXw_DBukSyAR4kcyEb8rbwUu3-sc4tQMrFQM-woTjLnFrR4AzT7KMlOgHwtmA0BofNwtwpbaeELUVMa_uLNRzChQa150U_eWwFCMLlRz9B2D3Tybw3gmpGDh2SHTRJBXK08p7xlXY1RNrwuwgJRFdxx2bngX6hgASWuWPtQ
+    Width: 1170
+
+  2.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109069039695953176211">Cristina Armato</a>
+    Photo Reference: ATKogpcy3f2DR379b5Cd3DC3CjQNMD0SlN5wqmHU31PtmJIrqm_UY9lm1d2WfXzbda7mdMVfANO20VBROTqBm0pO85ZJZ1LBpFUlh-MNXrt3VPQvthCoThz7HtquhBlrO-hdh-7aMsxLsgPw0oXuvr2klLNW_-RKgNLzkXtp4RF6k0G6oP70X1VuPIzoyIJeBv6gTyaJRrcnOegkQkKU6O49rX7rv4LTW0ebaoiBTDNW6-cyWq8J3kfDQAuKEcerO7_YrWodmyMlvh7G-hGMfDjr7enrTHCQg1QM9vecBY_vjPZfxvTiagmGFUVJxMsSAls5-UnmIArofxeyhob2hEVFCgvUSqtiTzmcudL1UrwMPq73QkQYGXavXWDqmffq-JPCCAn9nG1od7_EEKEb0FaWt8CwyiKr9yxm0YVv6Rp43uYOW0iU
+    Width: 4032
+
+  3.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108245033117539756025">Mahmut Emre</a>
+    Photo Reference: ATKogpcV70wxx8U8lHy2UKUd3noxCbW8ObS6tg43MBnXnVvIsqz2CuZfixxMJmMQdFhfL36lOPiK5ikOdCaem0EalLkC4PY694QS5zbs5aFcyC8CwzWE22Mhu9YR6SmjNLGS25nQKRs23Mjm1KS3V6h6qYwXFZxTTp7dbpcAaAwcLJR5nWroAF6yB53bkZyBz0Rw-PW3dYJjYyfGfprxmrT1kKDttwDvZCfKHGHQAvT5vEcjNKH35sNIIQGO5YOmB3_HTeVKiqeYMF7HQMXnojQvAFBhAirlNQtqj3u7C7zlUuBn3ZiAaBB_4fqc70AfepZGqu4prZxG1VXKPC9SeNTehICNRMgv2fJblDMbfK-9xamgYdFN2L3Cxpmm4hHW24dB4mGAZAOyB_nh26_mZG74xMZjGFIc5ZrbuzxzzEwIjoR8EKTF
+    Width: 3000
+
+  4.
+    Height: 3000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/115282584918616123761">Thibault Hoguet</a>
+    Photo Reference: ATKogpecxEI94RxsNRh5Nr0udszGuQM4pw8eZNZ3xl7QBXlXbTnzgyYtBs9Y-vq8KmtOBgbv8jv8oHb6qjRJAMw_t6XAfqN2hbmzz9G3Hf9u0mTzsmO-Y0wbct-wTBL4lRJ3tlYgJ0--AihL021NNe93_uKKlgPUYVUOQ7pwady3pHtwTGYQ2Cu9Xy9fo8Zr79d1Zxn3r150a4xEcV4-Mhq_oLj1Y_WRkqQfpOdgz4r1cDuG71t7i-g_4thj-zlkLepJU79fP5yKG96MQlNjueaxFRQ_9lX_F3AJBQktq5Ws6YF9pWE9W6J_0FtzS_NWFsI8z20CcaXIQC9t_hcHFlR6iPoeomIMPdioSPzJxg9LKJ-Eu_FnRKCoiFyPi_iQrk2ZzeDyAtL5RXnkoa4ym1A9KeavIDKKMFLNI1EXVUnv0c4qnIbD
+    Width: 4000
+
+  5.
+    Height: 4160
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/101128706588128539287">Majdeline Zahraoui</a>
+    Photo Reference: ATKogpcfoHRiA3hPVvA8I3MN8TfRRrLnYhWVqX9dLR49j7nipwPrINcdc5QxlwCxuFiVn5ybHpmOUc92s-wKjdWpffECrWrW7YvcSi1_I0_5MPBOILspnLiZTOpoJklo3kdszwb92RNWphBeLkS8rQYBdBHgLQZbYSWICMHwHjXnevXrM6C80exlaAZBI-fz18Yzsp6fLo8Rt2EJXU1s9vDAcfn4h1S52TIj_8BzhHqg7ZftFfKA7n8ch7qER6RZH-UoOT6NWsWiZe8DcmKUWCWSS4LPV8HBS_WuIg11wQbRUioyBKhH16hNZ04EA2LrAQh_qIhSVlfw7dTWG_RGZsJ90iPreq4xWiWanSzSv1zB_HIn9NeJyHovqrnOb6QC5WUCG4DyQU59pKupyfP7aQCGtj4Oh7_9qbaZTFUdlrKIPlleDbc
+    Width: 3120
+
+  6.
+    Height: 676
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102446782938354114117">Abdellah Garmali</a>
+    Photo Reference: ATKogpeUuwDEZHpUeZkJvjWg0IE8RLJQAszSoG_QVu5xMw95T-GnMlLoZu8PwvevIHKBMbMCEa4nimuSTCdO5STWtSIshPr8DrOvegyRpasx3XMnfOt3C4uwyqaqnHkKaMz7zWkyWHE0VALuaO9TAU5QWl_Uba0s0TlipWqW6nM9GVFqUf8T7GfBFSNGbOKxBLEWA93LHecN7jtNbfukwTdfudnT23CZjCp1sSWTHOZPH4OXy5mSHZnB4lgEJT4DtKoma8kHs1wiH6kl4HBLxHBFloAW5qdnCEiAyk_6woIyfwpqwq4mQEqkWou1qGPXJyF1O2BfO1EGCTXNIGvSAyMNuFeDU8iZMvK893NZF2aMsLfBr4diM3SZLmp6zykJ-iwZXULmKjgsfdTmYYWEkVNH921i_MA-ZbxXy4q6fmCMhTJy6f17
+    Width: 1024
+
+  7.
+    Height: 2976
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103326850547753257722">Xin Fu</a>
+    Photo Reference: ATKogpcuP-pvL_VRtOC85z_oBuVJTgcMpwNwFfnNU0Rn4O55qWELxH3FtueReIAEFHnQbt-jOT2osiftxjUc9znx-jMTO7ONw1uTBw5HeJmJU3QyxDbO-JJza9TALMc-OfUiZHFnxb3yLqpD8eX7z1b-T9uMSlDjhsF0TI1EMZtE4IBDlmbdxe3ABeprDvl9yptUqU2oIaAAp1uMOOFxQDBoqnpazL4kDjGELAneQ_AhHG0C65gwLxMLJWJCv4XNwtDoGpJUrPa8yXwrHtKNPBWLOnpKm4ndXyYFTc9mcO7jOu9Lf3UqVncXnuO0djZO4F6nsvlTycOMMuBG_z-BhtiCJ61cKAjolZHtMh8elUd_4UGdctuZ39_tMT6VkyvSvfSSp0M1Dqom5UTxL7A4XigVfTagDotixc0Hkv8YvJTwqSBSNw
+    Width: 3968
+
+  8.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102446782938354114117">Abdellah Garmali</a>
+    Photo Reference: ATKogpdo1_mrIZRp4oDdBOMUgznJ7AmbCopr6hOZ3HctC_msbDW5G4fLjxoJODD8BU7SyW7uxoYfqpb6owYjliaz72u7asmJLFXqC5JY4PkXklLp4ors0hZsa3Sm5RpeIgkrYEtsokVMyz5XjfPPH55-5FNyffe_CX15tb_CcaXPSR-M_ErVrz1718sc4lhZM8wRQaGErXtvOSkUH6B5ufpMbMs2uZMrp_zTOfHdULVXdgFNDsoYXkh5oViV_16pCue5P_KzrbSZocmsmEWKRq_Ev-3vADoyrPTyudSjM-XqS-GXGhX6O1OKexlSiYJohvjN06Mpi9b9Atc3n-IQFDeoAAMyvtMD9z8KvcCURL7RJ4by0dPplcMCf6M3BLo03FvyA18GnxWP6bPryQL7Hn9WoVKFCrh4EqKiFZHpCph707rzog
+    Width: 1024
+
+  9.
+    Height: 683
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102446782938354114117">Abdellah Garmali</a>
+    Photo Reference: ATKogpeDOIyySTjXrhTqX7BjknQ9US6LZ224W_Jl3WGYJdWd7PEa41U5gAhFXn8Wx2L7jB19xJKGNoGTWPfE_Euu0VNaYQQ4a8smDp9_aFQBzLXDfWDf6fMd-cv-vdZhQsVps0vIt6LBW3xlswHXgtuNMYr4HrixG7Hgr1sluyFLf8Ps2TScnwNQXoEihKU3XpOGmdhE3dqPtenahYB-wWD7bpeP6dsTVBJ0LuLXKwrkYyV-gRQ5r3hmwEW1jGCs_wnzt6NUMiJd3c5vgk7JHxdC2mf_fOEtqqLeMkZdZMloqA-dnfiG5MxCzVed6Z_Te_CPTwd_3YJuSxBdYZca9qXql_-Ea54nKghps9_yPPKSuaJeTwbpiNNwsYe5rKM9m4BCj9_tZFe8XtpvUvVgdZI51X8P_-1i3tqt26hcNBtrDcihAJlh
+    Width: 1024
+
+  10.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/103290905116297299041">Olek Burek</a>
+    Photo Reference: ATKogpf7oLexUItbus1G_yZd3ZMIwbjKHuYIVfDNseVN6Zs75isqeSn-xCEcxFjRhLBE7CXMp1tNWHfw00ROD-ryLYdy9J6fJXlCmjQ0vV-kX71YoVmK8zYkaciAEWu6WGoQqP_XC26EfBbolewiJU7Yrftw6jg4SkyIoMiXVMl6zeiLokfuyPcUJWqAz13n-HpQyqp383lKEm72E5eIKy8tSwCA51cGl468bd_YoRLRmnoFeNr7sX0yPYi9WMPqyLp-3AOpCi8HUMNDEGIobaziKuagKXJDS3Bj5X5D93REmOUCf1OsUao24rZQnaR6sFXzTAQ0J0vJMBxQQMx6_eTKb5S0-C--gSHwPlqX6ZI6_Wt9MnGI9h22yZx8sDLtZt9Amzg3nB3BYKOlCGf-N0bqQm8RgA40t-AJ6wewL7pfCMGijNo
+    Width: 3024
+
+Place Id: ChIJ366ofQLipA0RNHoKbYliIUM
+Plus Code:
+  Compound Code: H9RF+VR Casablanca, Morocco
+  Global Code: 8C5JH9RF+VR
+
+Rating: 4.1
+Types:
+  - establishment
+  - lodging
+  - point_of_interest
+Url: <https://maps.google.com/?cid=4837255817152068148>
+User Ratings Total: 653
+Utc Offset: 60
+Vicinity: 161 Angle Bd Rachidi, Casablanca
+Website: <http://www.jmsuiteshotel.com/>
+Wheelchair Accessible Entrance: true

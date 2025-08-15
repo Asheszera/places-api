@@ -1,0 +1,254 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: The vintage Casablanca
+Endereço: PK 18 Douar Araba, route d’Azemour، Dar-el-Beida 27223, Morocco
+Telefone: 0662-118027
+Website: Não informado
+Google Maps: <https://maps.google.com/?cid=6792900687499839920>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: PK 18 Douar Araba, route d’Azemour
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: Dar-el-Beida
+    Short Name: Dar-el-Beida
+    Types:
+      - locality
+      - political
+
+  3.
+    Long Name: Nouaceur Province
+    Short Name: Nouaceur Province
+    Types:
+      - administrative_area_level_2
+      - political
+
+  4.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  5.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  6.
+    Long Name: 27223
+    Short Name: 27223
+    Types:
+      - postal_code
+
+Adr Address: PK 18 Douar Araba, route d’Azemour، <span class="locality">Dar-el-Beida</span> <span class="postal-code">27223</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: true
+Dine In: true
+Formatted Address: PK 18 Douar Araba, route d’Azemour، Dar-el-Beida 27223, Morocco
+Formatted Phone Number: 0662-118027
+Geometry:
+  Location:
+    Lat: 33.4996923
+    Lng: -7.851268600000001
+
+  Viewport:
+    Northeast:
+      Lat: 33.50084778029149
+      Lng: -7.849978769708498
+
+    Southwest:
+      Lat: 33.4981498197085
+      Lng: -7.852676730291503
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 662-118027
+Name: The vintage Casablanca
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0100
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0100
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0100
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0100
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0100
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0100
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0100
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 1:00 AM
+    - Tuesday: 12:00 PM – 1:00 AM
+    - Wednesday: 12:00 PM – 1:00 AM
+    - Thursday: 12:00 PM – 1:00 AM
+    - Friday: 12:00 PM – 1:00 AM
+    - Saturday: 12:00 PM – 1:00 AM
+    - Sunday: 12:00 PM – 1:00 AM
+
+Photos:
+  1.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpeticQ0chwc_b3LkY1Kw45zQE6pgXWTB_ke4AXWXl06Laz6PHK_MtmlsCHcdK9guDKLb6o0SOqzNPnb5hDuKV3EqgLjeQ6wHOUNaPAff7LMPvvDtOce-2c9Wsd7VBZfVu5mgImCXRvilL3WS-1ITiEUkJ7KVSzPJfLoedxKFR9glyDLv_W6xlbYaZ1Jcd91Yq7qNVxkK93m6Rjov3Jnfat7whD4CF2n-hWHA6J65FaJhLKA9ARuMQYasPgi-JnHIrFQOMzNKF-vW__aGigBehAFZrX6NtXcBKBpgp0eQRUKVw
+    Width: 4800
+
+  2.
+    Height: 2835
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpfa_yUWq2rGGugo3MFkS_g-fBLYoiWWsefQwO-fxmQ00RLWRHmeNNF9tsbrYdGCsdiK6APfBiNePlwdKucRtFZhqF_Km5sObOfTESjk39mm02DgaxX3KDGfEce0TNkFXMjQi1SPDWmkqcRDRIr_9UND75i8uYGfNxm6m5L9IqQWeA4_vhZZeVPlb4423w5OzazuhrWvguSBjISQO9Jas_1d9NGezuKhaDK0va_PVtmkuhrWloJErt0yeUJtfnKTIuCsFofLWeo8Y5JGknK2i1ar4BD4izPEZcE4Eqgy92uiug
+    Width: 2268
+
+  3.
+    Height: 2160
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/106680999346504475100">LZ D</a>
+    Photo Reference: ATKogpdwJP1ZclVSO0LOT0DguCIb6CMKNrpT8SF7NWuWDlOsLv79Aryb5O2RsiRLlJRzIZlO1crH7UXxeymz_rfQg1qLJho-TOVKc3-IR5bzdB2pTvo5bYJQ90ffm87Fo6r6eSiyh8zlCCs7zTnHR9A8hWB7q-OYjDsPYFSJ8S1ZqmulX__3dWjXgCUQeTv51YlnX7NQp_CWr-26165HhZ4MrcJ2fpKRBLLyYeGOaRGQpoyciHuN8EbCBCguC6f_qTQGcv7gbHvVOAi7gf2LkWH-YCtBRn7ish-AS2hhT2QONVY2r64vAvJuAQdNwZ6okE7oidmqL4t-vaGikUI2hgbjjjmEtHQHiKAVBQAgdrh9MZI9fn7s7vJaoz2NRc_PdA_Ya42vLCXRnRzGMWwopgLBop0N0Fo3C5zxL-uPufcDO1hE6gqNZJaEUMyYGFzlmw
+    Width: 3840
+
+  4.
+    Height: 1053
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpfMTz3j4PpFKsl2RRT6xD4j6VmhOtJ3yuVM18TVg61GLffH4OSO5Po_EtVlOlIQ0UVd48U7_N1s0Vt9zt9gmUhz6bjpl0dmPBdPGzj-qA-Ca9tdfYkXES1G812KyaoRXiU-Nc0lfVnQCT1zKbHEmPi-w66TfJ-P5-BOu7DS4OMYkmuxDIFrotjiIPA2AcmYFYalGGSw825KeIemIl0ejgxlU_JPJBo2mjb8jOqORbTRq7SscwTlWy4khXKPaJOhAr9tC7xf36Wn4bX5UuM8mm9ePx9ACtfOfew-I5To18mQiQ
+    Width: 843
+
+  5.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/110733022851230343484">Laila Saadi</a>
+    Photo Reference: ATKogpdG28KMgTqsLvr6N7e1e04Llo6SPHWyNCzVQp9vSZPbnE9lF3CUpGJTk4RbC5XhzwTOFWDZ2-MyS_-C19ivft8jGD3pxolb71tLanSg0ui7ukclO6S-TglZpDlB6ugC_q_1UTN1Wj_WUaiu9nrdVNWPESsQkCXfMPMCSQ_jvFjlaJNtp0IdYnqbeQhDLy0B6tii-R09wMkdqT69RMTB5eb3ocayQpylcGuw33Qv7JqlUBHZlWRa0T9F0r6FQjvLSEBm-dQ1NRXwPvR9oEReKgN08juYE8atmKVWfvtgXx-phkOOihqXAuUBqlDxnEsLf3knMgE7m84u3nEn4U04aYiLxUyMAArarqDFS-bUmq67hmKMLloOlhTmMJnAzisG1sMgkcuIAQshKvVlzTYJPQpiId_oehY8o1h1NdPsyL-K_undmkyJ9_u2oVoG3A
+    Width: 1800
+
+  6.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpccu4gkt4N00LA3tcuww3gUvkNojjykLFTnWdYCANiJsSVZ9T9mHv8BpaYGHGtlR3xRZ6be_wJtBya6gN1qfOiCDJIZvfnddvQY9IoVrIrsoDqMSZGijQs_p8qQxSsjAsFvibqVA4MW1b2QHNX6Te9WB71mMNXoGBGiRGM4VRux2DSktkMniHzj50BokfxgoAB5nsicimTyCjqOiuw6Y6MSFVIXbCB43j53hSjs7nmh3W6x9msnPpu1n_c2tsbNfh-envlCMvavoOzo8in7FL_-mJahxOvjRHlFb1g0oN-cFQ
+    Width: 4800
+
+  7.
+    Height: 1122
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpdf-w9oUrIoVD2HnIsNfir2YqAS2l9i_oJBepiuhz01Y3oni9jKmLLi3vcHvsSKFMG0axGaa_GlkGa2fttnZa3bzwNMxAg-pFGI1UwPyYURir3rmhzbiBA9Z0QvRTG1jEtk0mhKPut6cSFRyosFkbKU86oh_6haxH0SWTcNXoqjkhtmGinOHdD7d0kVqws9GIdalpVntYYiwFUDtcj9RlEAurysJZgTbcAU9aDGIHmUrAfEKJdkaX8sbOjGYR-rJ75hcH9pSDl6-9j6rx79nRoge-ztFUbXbaEXF4aTJSBPoQ
+    Width: 843
+
+  8.
+    Height: 1122
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpcPSxhkhQxKZ7O90GfbcPJsXMuV2iPItpryo9btwQYtGBeNAdT-F4uxcybfomhWSPBEmoWa9o5mLH4zOJVhtpHB3GSuKd0ZxaVMZnrlzwyMgM0Rb2WvpPi0O07XWy01q3e81GgiqKFLqraM11-e42NqbOC1UyK7fLTZP0rTXerYHY5CxkJrigJoiwhOIc_uofBw5W2hcJGiFPcBt6XVTNemehjPmZ0LIt5D7JxJUi5gSI-rYD6bKlhTeo_ruGMiveLGSTbxNDJnNxwnwoSH4IjM9BrRSj7FdBdRB-2Q97ZW1A
+    Width: 843
+
+  9.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109016418000018620230">Adnane</a>
+    Photo Reference: ATKogpfAlOa0SFklZVmULsl2fAaZ8w8hc1supUZyQPFWkhbxeICYXur1jh5w1h4n_mzw1cTOE4w-jSF5q9kTBztCjMUrZQ64vf6_OVvrT-a5bAlrvIkgSDtt84ypQAeD4vDnZAY66bx74FfS58P8QANaYYGnZLNWfegswOS8z7kmpj4W66lta7LFd35vbwi--vCJKqnMBKklD8On4Z2N4t-sIfRMUxtAjZHxNa5z2gFrr-AmtCdKa8UoywbPClnCeKVvSa0gxNohHlb0x9gAxZSNsqCG6c5MRcs0C2juCnLXGSVdLcJ77GRK6Z8Jv09_DdeOFVvhx0CTCfF2QZHZ_G5NbWbE5jB9MIpfGQoo5JHvQmlW6LWvobx6A2jY_6jYcY7BJWF77kXht6H_0GHhCDrGrxTzRd77ktRFtD6xWlv-uK5JsZJSEs0J89Ekk1vMbw
+    Width: 3024
+
+  10.
+    Height: 960
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109322516704081017353">The vintage Casablanca</a>
+    Photo Reference: ATKogpc1PpQ2f_MjDO-8fbRCDbTMo8t5TkwOEQC1VC6gKRAtY_N22p121c36PM3ktkUWElaBoXjCY2k_pXdRUcPAw9U1lROnOMSvK7vi4-v9ynXH9dP1cIzwi4dvyxCOJwDGPRLiPjZuVaVVjwK-7dkEz5VhY9uWqWYdPLBuelPoCRq-7arANWT8_m64KrD4pkeAakCP_tfzhzlBFScmvKvJFcgBnIPOsicY-wm0LmXB0y1daI0dhRdgpPAhv1SjyxFgdWH8y3oa-rmxtUPVrtfZ8cLPZiUS-6U4kAdrqp48QYRHMg
+    Width: 1280
+
+Place Id: ChIJR3HnubCBqA0RsEnvWC87RV4
+Plus Code:
+  Compound Code: F4XX+VF Casablanca, Morocco
+  Global Code: 8C5JF4XX+VF
+
+Rating: 4.1
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=6792900687499839920>
+User Ratings Total: 517
+Utc Offset: 60
+Vicinity: PK 18 Douar Araba, route d’Azemour, Dar-el-Beida
+Wheelchair Accessible Entrance: true

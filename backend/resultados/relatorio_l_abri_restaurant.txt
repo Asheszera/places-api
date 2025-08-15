@@ -1,0 +1,268 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: L'abri restaurant
+Endereço: 23 Boulevard Bir Anzarane, Casablanca 20100, Morocco
+Telefone: 05229-49401
+Website: <http://www.labri.ma/>
+Google Maps: <https://maps.google.com/?cid=8868746293602646509>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 23
+    Short Name: 23
+    Types:
+      - street_number
+
+  2.
+    Long Name: Boulevard Bir Anzarane
+    Short Name: Boulevard Bir Anzarane
+    Types:
+      - route
+
+  3.
+    Long Name: Maârif
+    Short Name: Maârif
+    Types:
+      - political
+      - sublocality
+      - sublocality_level_1
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  5.
+    Long Name: Prefecture of Casablanca
+    Short Name: Prefecture of Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  6.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  7.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  8.
+    Long Name: 20100
+    Short Name: 20100
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">23 Boulevard Bir Anzarane</span>, <span class="locality">Casablanca</span> <span class="postal-code">20100</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: false
+Dine In: true
+Formatted Address: 23 Boulevard Bir Anzarane, Casablanca 20100, Morocco
+Formatted Phone Number: 05229-49401
+Geometry:
+  Location:
+    Lat: 33.5867545
+    Lng: -7.647465399999999
+
+  Viewport:
+    Northeast:
+      Lat: 33.5880546802915
+      Lng: -7.646148269708497
+
+    Southwest:
+      Lat: 33.5853567197085
+      Lng: -7.6488462302915
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 5229-49401
+Name: L'abri restaurant
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0100
+
+      Open:
+        Day: 0
+        Time: 1230
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0100
+
+      Open:
+        Day: 1
+        Time: 1215
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0100
+
+      Open:
+        Day: 2
+        Time: 1215
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0100
+
+      Open:
+        Day: 3
+        Time: 1215
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0100
+
+      Open:
+        Day: 4
+        Time: 1215
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0100
+
+      Open:
+        Day: 5
+        Time: 1215
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0100
+
+      Open:
+        Day: 6
+        Time: 1230
+
+
+  Weekday Text:
+    - Monday: 12:15 PM – 1:00 AM
+    - Tuesday: 12:15 PM – 1:00 AM
+    - Wednesday: 12:15 PM – 1:00 AM
+    - Thursday: 12:15 PM – 1:00 AM
+    - Friday: 12:15 PM – 1:00 AM
+    - Saturday: 12:30 PM – 1:00 AM
+    - Sunday: 12:30 PM – 1:00 AM
+
+Photos:
+  1.
+    Height: 3960
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100487953682374650303">L&#39;abri restaurant</a>
+    Photo Reference: ATKogpewUX4qIQcqunRub6tn6cIRzBlelGRPI4IGPVSevNscfF6_VtCwmPZsRbroxiBhrkD4o7-X43PpeObj3ClZX53U7RhWQe9FPl16Sk0Y6paqBft-8zUQ84yCN7hssTEZfTcDpS3442bqNtoxFaSrLYGzifYjCE-XijWNW6ilJwkEUY03mLI1SHkI_wv0YR5pO3pYDRKjTVcBKTSH9TLf1WMUS_GPEgPjQ0tGwrKoZYH_5WVk56P0mFJDWJDpAH3-7d3Hobn0FIEnDJrULylxUnBhWfwtZS-a3P9P7ttb7warPw
+    Width: 3168
+
+  2.
+    Height: 3960
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100487953682374650303">L&#39;abri restaurant</a>
+    Photo Reference: ATKogpdz0To3Z-nBWfqrqfYoeYRMrvUcWddfn53-Vdb4NF9CXOaw9zBeW1X-DhyJ3T6wOA5ebQ04eRQNeH-mGtQ_HtTy1EW9ap_GB9taPH32rh0-MtLI8zdTe1uXb3kpkNryT6cDkYGuGuGbdjNH1vUT-7JK9HgV_6ZlKhiVkE5bbOIGgFWmUF8YmJsz7wMTDVA_Tm5MwZ0cJdpBw_Q3MzhCYeQdhV04mSKB-cNFMbE5eQOIryoZPI93kYdxEbijGphWy-4nXb__Chq6inaDk5RDdRoY0Djz5RSl9jo0EdZF3vk_mg
+    Width: 3168
+
+  3.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108334607179702772241">Maryem Rhouni</a>
+    Photo Reference: ATKogpfbE5MrD0Zh2C_u8JX_vHoF49LBHJei3EpXD-nre_9PuGj7nlb2N-Gk_dQVGsAdl1f9sASUaZ0FCcvlxhAZapBi3C9p6LLyTo9X1vt5Mm-A6VTPsWLR-jK_O1ULlIqZAOlgS3Ulo_UQ3mRU8WmMYVTOzQmIT_MIsyOmSNoTwe-zRAkcx2r127-ojrIOSvf7iWQ-iFFnyY1ThvWy3NITITv3uoZ3TOVQMT8aiquJfMTCKNc_YpqvlqOG_w_wfZu18c6IFJid7385VrZjI-es2IRGQ5p7iPDLWCOE41XP2p235K_el3zJ7hX2OhNkwhzLSMtY3JCY4ELXDDgaHS9z-YLI-9I0FcXsnDhEF6YhZqmp9LxYPWxetleYd-DOb2LBkVOQGRK7yqS8mwa_MfG4_TyrYPVnu-aL6ntW0qUlWopGUFZ7sAVqTQGUDrUUMnCD
+    Width: 3600
+
+  4.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/117196275861980016920">Anne-Laure Jozan</a>
+    Photo Reference: ATKogpfPQ7Lw7rXhZFwqDSh8drFLL0x455JT-ALH2cazZyx9Hlf0LyTjMi7KHjoHE241NkE15INl1cMN6CugV7VVy7gteaOxvjA4gImzaqCdCF_chErxRc16IW0uC6bRlGPMBO0Lvs3-oVLjfglFEe_gsi64pGESkmzAe7_3hyAkuDhqpYQsD9E0ylzJiGBP1oSes1M8MpK56bPdRuP0JPjlkPNGxxBoPri8L7ScoGNK3cyjCtNcQiGxPVqM9bg3mmw59OkRLgNYgiZGHKomZQ57dwcc4j7jAle9U4ZkILqRclgIlQ7wmDXjlT5rkJzy0IxrfRn_n1O9M13d1Bjk-hBNNPQR79JHQauSqgq8avHPYnWDnG3T6YnbRb4PkwLvydXU3rzw6ZHGgRYFES6TEdrTaR6u12DLHUofQTOzfz1Ar7tx1rye
+    Width: 4032
+
+  5.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/110209269688026407929">Safae F.</a>
+    Photo Reference: ATKogpdrzZRo4E5SnjjngAv20_1rYlzUfthhm8k7ovVE1N7IYDU0DtjWTjxoq5BRXPSxFxNr_Tx6pcQt16CsWwywbVWwXOs3jze6lEMMjHGbaaKCiw9_o7qOoJpkplLhd4XEiILISkWn2iRcVgHb2vR6YLavn80UUKFmPybMOZl1T8txYrgS1yW9xtl88ruMeAhFVJGXo5kKneACMMUHvpQS-haSRAw2L5jMoONK7eFy-zhEpRAtf-EOUXyfypZO3Y8qa1sckdslMRd53XRhGVntYb_9Cvj1tojeJR7jdZFokjnlIaD6HCjpcgK8hk22kCK-Ngq33xKI6LKpbUQSSQOy6dHgAYi62o-vmE-UOL7rvSviM9KHlPtRQkv7yDQNx0-s4Y7zUam3tgXVZL5FcnQUtVmATLPWZ5AmLvL2wLkTuRGjvLi3EBuO6cesnaSFvQ
+    Width: 3024
+
+  6.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102246654930200131856">Chaimae mejbar</a>
+    Photo Reference: ATKogpeQV5idSpBSjt9sEseQaYuGGMaGY9YA_ReO6HdQnKLLHpELB4jvJDs3aqegJzZQmMlwROfYQA_8k5MJtJXyhGjtg7QGfCLBNMqqPiudROVS9UxAaC6Ui6QqKaiaXx0UiQUirhXj0zvY5TX_gcrbfAdiTohyQzpkL9WcFoM0pkktod_cXrrXvpW_73PW9im3JmWvPKkulJppgZHjpxdAbhF8T3q0os-titwp48l8cRuPYfIBkWMmj2d9_8axvus0HNqys2CowgHkiq26_kssWeM2wjBy14DPM03IxU54k-OklMj53EHd00i61Z1LdT_BA9ZYFJsVgDvjA_CC5VNPDCrzs_A6nd4SzeDOL7sWU2-MkXIggqB8MjeDYBl-hBdV9jRexB2kqe_LEYNdrKV9BFSQpyA529ryi449nj58dyJPFItE
+    Width: 4032
+
+  7.
+    Height: 2700
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100142717314260140189">HAITHAM MADAMANI</a>
+    Photo Reference: ATKogpdcO4y1cgR259_FjZPw6A7aDc_FiTPITJZZYNLUdv2DbUrbWv7-GwKqugS3ANVTOCGee_90x6-OUYI7ED_F6ZxmCnC4ZyOsl2jOsiYr5jA46sQd2aZV8A0JHdtxhOTgNPJUhxsf38SdWVgy_2p43UVJpNsTb5o6faJRXGmFaWNfBX1fNY26HGEHBel9XwITudUWLAT4MwDWRXUPuFojDrsURJWi7p5StNntcXTfGThC4-ahxkypc9-GUxavTlYNadibUlC1Y-5omotZuV0z93e-tmORAixDYtjyRP0YUDQ0jxiXARXwhB6XU-cNQAKeOvnoMvHeSnf1GQEBtvwZkFygNNQLUB-yGDDZ0a1ljte4YbXsXlSbr3WPqQH8kCfhakahTYcszfxOjMNiVk-ZMWNBYXJg2KGzvXPm-v_zJfidiwIA
+    Width: 4800
+
+  8.
+    Height: 2252
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100776885412925693708">Arnold Wentholt</a>
+    Photo Reference: ATKogpcSVWLp74puHY0EhVH4Sf8KvZPV_jXsTHaqAYnLoxh4b9jOkNJNn03HseYzoXaYoOVxZweOxWHIMHjgRh_x1mVX4kbjz6TmGWPNo6X0p5Tyoh63D8yYOo7Cna0fQ1OwPmqvfO3lmUr3pGFKtRDs26BVuGtHuDyt0yGL2OQ_4tczChOD05T_ebw3XY7_I30FXacT32FI8ZnFnXRo_gpIU7_SKDX5OYxzXFwMf3ILNwYq4tE_RzLmYQFM-vgYfInIKRWTmKGjiD1tm7Fs6HpCvsysX2MWF72Qo2TogEwnNfGrHarDvSjmNDAtUqmzrJbyrLjTSXTvi9wYIAXeJw2hhPz1nyeCCOtFKa2IIaAJSSv14aJulNIar_SaIRH5F-2cSjl1P6sm4inuxshsH9bh_hOWtGq0oaWpaaJnhTx0xv2LX0nr
+    Width: 4000
+
+  9.
+    Height: 1600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113890406047300323445">Zakaria WATAS</a>
+    Photo Reference: ATKogpfORF5inTdGB2-g7SlKZUnuuUIjvTctdoyoPnGKl-7eagcjcN4KH5_tIdaw-m4XUYISSCERW2Jz87TOgKmZTFKabXq9i9ZqF7dK5DEbxcD7ED1UcovYTeTc4Y4iCPap_-OrAmyu2InAm7dyNjM3AGf2qhaU2xIIaNF_U_cOPEaHQgMdE7zwNXFYQJEoLdKm5zeZD70NO5UcXNq9_54wZNV4DOL1vapaiSn9kY4esmVP-3VbfkriOPDSyrQZ3-ucBc7mCgstDqcD57AcdLYOmOhHibXImVPUsp0LaIMJO1EON0qlH0yGRT-L2axu5nhmy0cxuDUH0CPfPeVDGskB3-eozvnF4ohhAfdaIGF7SVk8XhWkdOVpl2HPHt8iPOc_ubF4zZvq_IhxJurtON31vVG_qVz76FgwLxWUGDbJlbI
+    Width: 1200
+
+  10.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/112754044110596192468">Alejandra Rodriguez</a>
+    Photo Reference: ATKogpeXq5ftZkcPgR4eW-l6DJ0S9ZDuq8DXp3xFbtoTCXquiRAOD2Y-CtE_xTsVl6SG7EXSEHoarH0sdfadSmnZNIK1LioKIeB3bv_75jswbUeCA9KLi493cx4ch1Gco0Mx9L2uQ-BUbaqasU0av-msA0slGF0SuXyq1FLiiZi9Z94A7XfUdTBYMytFu5jDjEzf9SGhxwI2PdahmngMKZ0ewyy7SfT3eiDV_W5jbSzTEuYIsU8PUVQTaXq6WEId7p7k-IDIHqdc655AtQiA1VVwoHG-wlK0prD6okn4mzpkSvOWd5AFN1T_aeU_oPZXGImn-IBKTnNJdQmLMWFrqe2vvzLm_E13FADm1hDAWDJm2Mg8JkZLbLc6R9eu9XX8rEKdMbhVfy7QMGorcwktArqJfBn6nveNCTL90vgdEYV65N9Ft_C0
+    Width: 3000
+
+Place Id: ChIJ8T9Ms7fTpw0R7Xk_8cMdFHs
+Plus Code:
+  Compound Code: H9P3+P2 Casablanca, Morocco
+  Global Code: 8C5JH9P3+P2
+
+Rating: 4.4
+Reservable: true
+Serves Beer: true
+Serves Breakfast: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=8868746293602646509>
+User Ratings Total: 829
+Utc Offset: 60
+Vicinity: 23 Boulevard Bir Anzarane, Casablanca
+Website: <http://www.labri.ma/>
+Wheelchair Accessible Entrance: true

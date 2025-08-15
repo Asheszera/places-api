@@ -1,0 +1,278 @@
+{
+  "address_components": [
+    {
+      "long_name": "92",
+      "short_name": "92",
+      "types": [
+        "street_number"
+      ]
+    },
+    {
+      "long_name": "Boulevard de la Corniche",
+      "short_name": "Boulevard de la Corniche",
+      "types": [
+        "route"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca",
+      "short_name": "Casablanca",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Casablanca-Settat",
+      "short_name": "Casablanca-Settat",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    {
+      "long_name": "Morocco",
+      "short_name": "MA",
+      "types": [
+        "country",
+        "political"
+      ]
+    },
+    {
+      "long_name": "20000",
+      "short_name": "20000",
+      "types": [
+        "postal_code"
+      ]
+    }
+  ],
+  "adr_address": "<span class=\"street-address\">92 Boulevard de la Corniche</span>, <span class=\"locality\">Casablanca</span> <span class=\"postal-code\">20000</span>, <span class=\"country-name\">Morocco</span>",
+  "business_status": "OPERATIONAL",
+  "curbside_pickup": false,
+  "delivery": false,
+  "dine_in": true,
+  "formatted_address": "92 Boulevard de la Corniche, Casablanca 20000, Morocco",
+  "formatted_phone_number": "0665-040062",
+  "geometry": {
+    "location": {
+      "lat": 33.6059074,
+      "lng": -7.6575883
+    },
+    "viewport": {
+      "northeast": {
+        "lat": 33.6071979802915,
+        "lng": -7.656163119708499
+      },
+      "southwest": {
+        "lat": 33.6045000197085,
+        "lng": -7.658861080291504
+      }
+    }
+  },
+  "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png",
+  "icon_background_color": "#FF9E67",
+  "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet",
+  "international_phone_number": "+212 665-040062",
+  "name": "La Cascade",
+  "opening_hours": {
+    "open_now": true,
+    "periods": [
+      {
+        "close": {
+          "day": 1,
+          "time": "0400"
+        },
+        "open": {
+          "day": 0,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 2,
+          "time": "0400"
+        },
+        "open": {
+          "day": 1,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 3,
+          "time": "0400"
+        },
+        "open": {
+          "day": 2,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 4,
+          "time": "0400"
+        },
+        "open": {
+          "day": 3,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 5,
+          "time": "0400"
+        },
+        "open": {
+          "day": 4,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 6,
+          "time": "0400"
+        },
+        "open": {
+          "day": 5,
+          "time": "1200"
+        }
+      },
+      {
+        "close": {
+          "day": 0,
+          "time": "0400"
+        },
+        "open": {
+          "day": 6,
+          "time": "1200"
+        }
+      }
+    ],
+    "weekday_text": [
+      "Monday: 12:00 PM – 4:00 AM",
+      "Tuesday: 12:00 PM – 4:00 AM",
+      "Wednesday: 12:00 PM – 4:00 AM",
+      "Thursday: 12:00 PM – 4:00 AM",
+      "Friday: 12:00 PM – 4:00 AM",
+      "Saturday: 12:00 PM – 4:00 AM",
+      "Sunday: 12:00 PM – 4:00 AM"
+    ]
+  },
+  "photos": [
+    {
+      "height": 3200,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/114787762492031313636\">Complexe La Cascade</a>"
+      ],
+      "photo_reference": "ATKogpeTQw4rKiSThHbWgWkPKNgcC8JvY-h7CZ3lBarmbFyRGN-m34O_tEuNDAVtsz9mH1UU9ceo_6jK7hk-1rLWjokfAnjkY6KzAwfWGT23VYacoKT3e8LJOxC4YayPj3r3jW142PLQKr5I0VFRhvqS_xeRZi3XEw62HZr2gdSkOUScGFfzuKUMQT0YISksnS21rSJPiYz02hTC8Q6Dm9DUIB1euNxTnzjzX-5hFM1HM0KkJma0WEDabWEcG_e2t97CyxdQ7jiQWYkPbWTPl-MdwtQ-Gedb_4Ay3cF8es7Jr8b83w",
+      "width": 4800
+    },
+    {
+      "height": 3000,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/115493904618533671340\">Ahmed Aldey</a>"
+      ],
+      "photo_reference": "ATKogpc30TU8JDNHCIiKJkIhvW5DP39fmssVWUFzemtneDQ17UX0k0bQX7wgpgff46fXYGK0_QbxbC85hYACG_6cXHQazsIcLwXAYBN5hNriByYjnO4EMnFrUL---RIjFpN7t5itBI_pjqhddokYuiCq4jhqgJiHwtN6TkBuH8VGe3pN9z-uwpt7jtmWY3fL208AO6Lwau9_FOB0xRTp_L2uQTeeLNpeJyBleefXfOK9Y_xrMI6b6Z38IFBhVXVqOabODBFJhbo2ksayCH1aRxUclhxijTQMTnM__ctIugLChrfhSUXWsGUIf8IKdK7IKzdWsnPm--ETlx-H-Ssvb4UCUgPiQhtY8XEyVRGPVyma1DTAolPpEhxUY-NsOr7523EWx9S4k7qEIynQNDfeMADQRSarAIsR7AOFpwWzZcFH0OZ0DgerVGQGf9P8CKt7Z5gw",
+      "width": 3000
+    },
+    {
+      "height": 3200,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/114787762492031313636\">Complexe La Cascade</a>"
+      ],
+      "photo_reference": "ATKogpdsyyWvqkboCT-EZ5664BPhllpjUDvodEqWzDcbM6FZYHlSa0f8Wq_ixkHWnEIRfrHnmrzbOSZlLd-nm9kmJ9RilEj30e-Y4_JU0OfWRYUva3N6jfariQHTrUxsHyVIWwtWQOPUcyHtEkYXyo_0N1gxw3hw5e6UiBOi76WstJ7vCF20x_sp4Z8iodFzmvnYZXgKsQUQzSjkpTD0LIug0U0vqYplw26ZgZfCgFb43_SkBBqLRajThwz8lGTjGF7VxPe4I0Mf7TakC68NrBQbC6rgRQdGqg2iqlpQs42guIDECA",
+      "width": 4800
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/110507809495168978148\">Lou</a>"
+      ],
+      "photo_reference": "ATKogpdO-b3fJw0IXy74AR81RzgO883r-_4CWxtgZNDJReDT17RKfj3QSYJCrVJ-UZCOfnPbUyHkmRIAfjaLguZEmIM8CD9pSvnrImxyspUQ9iRYLbqpsOdHv24Dbz9dqMLBmv-v3BtXP7bD6l7IAzYfFMpv7sbdoPMckeU1aMJAxLGldVTwL2SYYzno92QMc8YSexwNTDA5PIV-mRLU_8InThaEmCSAWHTdduHfR2xJxl-vsxazjeG9lTCPvn7EUQbASixWLmXcdDclI6syb8k_8UwwT7vsChdwGcw6bX3bwkepiRIvZp6B51iWBLxhjzn2p21tXzJyClwgHcTvEFFfzY9-v55sd0pjpkc3sDk61TsNDb1dJm3bcQVGTPsAjfdK_5bPpXuup85V2_Akq6WAM0ImWp1gtNFT4xPc4puIM31MWfwQ",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/116651048286242878871\">هجر المالكي</a>"
+      ],
+      "photo_reference": "ATKogpeV19iOylZPbsiVz0LJW2bVw2ci_OjoDQ9kCZgCBiIBnL1OXmGUPtWi5QrUyD3DXAK0e74ONpdulgJ8wYY_7pGxYGY0brHjpAN1i4W9M0NsM-Y1RsJKrG9rWacFyNdFkIXclwd54uYENUQ9bmQD6ktzWRwymtrAK4j8eR3IuaXfK9yscMDV3hdrASDY83YIy3kSE0zG22DnwAyh2XTnZGhrRGd53K6mZLjfPjqFAhHyJYjolS3DG00LBg39sIBhJEZpARu_CxfCwQB6F6fUFPHz6PrpLzjc3RliowzQsXK7-dGgpgefTZpE6xyIt2mBDsFPsilLbiAs6EShCW7Lva7K2jX4GXQoT3gQShvq6jBBaxtJFDhtr8mNzcZN25Iiy3tWSdnlfX4OKJxZHMEtxofNAIrWtF6uqJENCbJN9kUHY2wGwb36aMQSUAKYgcBS",
+      "width": 3024
+    },
+    {
+      "height": 3200,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/114787762492031313636\">Complexe La Cascade</a>"
+      ],
+      "photo_reference": "ATKogpeix-1J4-BmMztsUVjUhBLNSkviFIEgVlbCx_lirkC5qojaJpxLt8RKah0j8CwVJU9PIpfO05RTVMfF-WEIA7DOHnaQMXG_2Q9al1rAGOqhpWBcJgcO_TDgaRfQ9lnwcD6Y8wamE_iZRASHS_nsSVfNrX-Z5S5YS3NG98lcurk_pwEKa9AYtbAfsrQ0N6M4qpouEmU5ZFbzQ0bSuB9u8rWo4mCJowOkCAxj5tPQv9xzgirn587KiH-mSYSaJ_mB3U3qXvQ3siNhVQ7BOk6X4uB_m9GBiwmhmkqX2z4DB7n9aA",
+      "width": 4800
+    },
+    {
+      "height": 1438,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/114787762492031313636\">Complexe La Cascade</a>"
+      ],
+      "photo_reference": "ATKogpdqrNK_q7FfI9vlQ3kiQZkCJWmxvaoxn42JxXY6VlPIXd0HJhC5ZBEYgHteLoA5IOabIzCLpkiec94JCUGnY66F3cQSMvR_kDMY8DVI8uab9k7a__k-CIC7tFAtoDjv1kBIQ6mVctjxzhlGSeMZavfiGrozbfX1lzvX274WFw8fwRxsF-TrCY63dGlLn-iVCseo82AjME-4G_tLuiFXKPDbD6Tt7AblN14UlLDftwaqAAeDpbMHpa_i9FleEolpIoDOuDlpp_qdXyvFekIC2e8wYyU2wvBB9UcbIX4kaeNq5g",
+      "width": 1440
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/104627935435786473358\">coquelicot sabine</a>"
+      ],
+      "photo_reference": "ATKogpfVXQhGD1oE6OJI2PT2yK-vggf9Slv9wqlZEy6fpQ0dWaXSM2-3Q95lAhG5qPc4BdZY5sc-2wYAJsCjFCCfRNkRXwJ2BHjB8JX8evcqG6iq6jiPQrMo3JY94FZduhsauYrjqC0AZIM6fw4YCI3b8k7AMOBrpZPzs4K36N2ptGLhOCWpeD2Kw9eHHCoMscxgMR0pUUehiLxrGV8hkiI2sYDYv9OXPlNo8ltCFYt_14F2hbQREBj8BU9mtK7350P6E_5U9iMIdNexhxlJDUz5rGxKiJedrBgnSxUCzUP3NhJiWqrdzLdi3mg1X6nO1NSGHu_tyiL8tNOdZpg1p9r5pLZsWFCcZzR9Bdu8rv5rwtkHMkgRGWqW_54PZWlByz7LcS5dpz9f1KrLkR7SHVfrMPGBW5tf6ojKwMuNCL8oQwl6CA",
+      "width": 3024
+    },
+    {
+      "height": 4032,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/103132243957859177433\">Xingya Huang</a>"
+      ],
+      "photo_reference": "ATKogpclc8f1huKuf_VZhf-7Fq0bW8jhD2OcJ3TYgx6eZsGuAOjiOAMjBOhyIvTE4wlxqy61oPmGx4HKn8rGNr-L63cCweTDMbxaBg4-3yBF8u87rhfj63Kjavuim5qdBIDopvmFhkDYl-TlXeSdk7iovHlgkCcCQ6KPbAyDA7rO4ilZ1N9_lJbaCj76hUg5cvl3BTOmJJGPKxNZrEtpmUut2_N7tNzKbB0ZcKIGi3LoyqRiH-zWHZGCHsKfCQgHE9yU2rN2r8FG046ZelZvDyI2zGZ2VgnuGob9ffWxhqePsHkM7_B7PXkwq4LTnfNEBkZpNUXrMScIVegNO5RIQB6HAemikoW4knDY4n1Sj2Umn01skuE0njWLOeooO9zZJhHMuPubYZKs6NP5CqWXWf5qlUn6VXmgD9hz1eAKKEpaiwE",
+      "width": 3024
+    },
+    {
+      "height": 3120,
+      "html_attributions": [
+        "<a href=\"https://maps.google.com/maps/contrib/100437732624669286138\">inegmax</a>"
+      ],
+      "photo_reference": "ATKogpefo1eZiGcZV_5IAXyAzj3t3nxjwr0ABknAFOeVXomINhoGJI9JHtF_NXYSBOqmBXGZKcMIP1vyl5dIPfydvXxOksf6LRcodhgHLXC9-JZUm2eJ5a5ZsIx_GmAqow35V8M31_lazEusqDFtiQ4fv0BCALxlh-MKm4wgkYR5gXZ8gdL3xn8zEqcKQcaCgTyI4Om-r5FLWi-qNtyACkvNfTh44HbnwAPQhI9YOpi6lsoEUwKPI0ZjIjP6bdYqeJYuOQxmY5OUuNdNNvPkivlq_4J-l4Yfq24ANItjLtUthZUZDuTWD48xFdO3lsJDf8U1Rish8BTnANYHcqkNeFhZt9vpgjnfMqppNwduUr55GfWJQWf2DoXBcuAQPapCv8G1j6i-fouYLX27KjdjCDkjfAnZL6_wHZEd3I1QSND1qkc43Qk",
+      "width": 4160
+    }
+  ],
+  "place_id": "ChIJ6zFRX6rTpw0Rfb8UCR5bQyo",
+  "plus_code": {
+    "compound_code": "J84R+9X Casablanca, Morocco",
+    "global_code": "8C5JJ84R+9X"
+  },
+  "price_level": 3,
+  "rating": 4.2,
+  "reservable": true,
+  "serves_beer": true,
+  "serves_breakfast": true,
+  "serves_brunch": true,
+  "serves_dinner": true,
+  "serves_lunch": true,
+  "serves_vegetarian_food": true,
+  "takeout": true,
+  "types": [
+    "establishment",
+    "food",
+    "point_of_interest",
+    "restaurant"
+  ],
+  "url": "https://maps.google.com/?cid=3045377957592088445",
+  "user_ratings_total": 4012,
+  "utc_offset": 60,
+  "vicinity": "92 Boulevard de la Corniche, Casablanca",
+  "website": "https://complexelacascade.ma/",
+  "wheelchair_accessible_entrance": false
+}

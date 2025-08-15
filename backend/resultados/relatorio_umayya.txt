@@ -1,0 +1,256 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Umayya
+Endereço: 94 Boulevard de la Corniche Phare d'El Hank، Dar-el-Beida 20160, Morocco
+Telefone: 0666-116549
+Website: <http://www.umayya.ma/>
+Google Maps: <https://maps.google.com/?cid=4425265106895562581>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 94 Boulevard de la Corniche Phare d'El Hank
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: Dar-el-Beida
+    Short Name: Dar-el-Beida
+    Types:
+      - locality
+      - political
+
+  3.
+    Long Name: Prefecture of Casablanca
+    Short Name: Prefecture of Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  4.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  5.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  6.
+    Long Name: 20160
+    Short Name: 20160
+    Types:
+      - postal_code
+
+Adr Address: 94 Boulevard de la Corniche Phare d&#39;El Hank، <span class="locality">Dar-el-Beida</span> <span class="postal-code">20160</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: true
+Dine In: true
+Formatted Address: 94 Boulevard de la Corniche Phare d'El Hank، Dar-el-Beida 20160, Morocco
+Formatted Phone Number: 0666-116549
+Geometry:
+  Location:
+    Lat: 33.60797950000001
+    Lng: -7.655893
+
+  Viewport:
+    Northeast:
+      Lat: 33.6092199302915
+      Lng: -7.654338319708497
+
+    Southwest:
+      Lat: 33.6065219697085
+      Lng: -7.657036280291502
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 666-116549
+Name: Umayya
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0100
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0100
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0100
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0100
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0100
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0100
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0100
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 1:00 AM
+    - Tuesday: 12:00 PM – 1:00 AM
+    - Wednesday: 12:00 PM – 1:00 AM
+    - Thursday: 12:00 PM – 1:00 AM
+    - Friday: 12:00 PM – 1:00 AM
+    - Saturday: 12:00 PM – 1:00 AM
+    - Sunday: 12:00 PM – 1:00 AM
+
+Photos:
+  1.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102066128928745118248">Restaurant Umayya</a>
+    Photo Reference: ATKogpdCkDVtSaHeAAKDUXWSAVdfKSoCU1ZmpIicJkwVJF2LSq20kB1HthJWw4PcHn0-5rWYLczl4p7Z3r1TH8reeu85HFWnrWRkL9sGzEljTW7GwG9jAiJAvvoEGRHNi8rI4Xp6RKqXUDMRGc8FyBla6GCnto6xkwfhOIUqfGSfDTesoKZzu8NpaSTmGddXnskUatjElA3R3t3hF7ybJph3q1ZFROvz_JIyx-AZH-PdvHGZ7lZ8FVeyUL0bemLYXpFv13SuLvOhJwZR4F8E08fEkvav4ZjtHB12aVHfDziPWZDY1g
+    Width: 3024
+
+  2.
+    Height: 3201
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102066128928745118248">Restaurant Umayya</a>
+    Photo Reference: ATKogpcxkBWMI4B_lpaAVJ-Mo8vXs2hzbeJl2txZdWYzHBjnF_AHkT0Fy5j2cA9U-rtqt2uTBKtUXVSVYNcrce-y5AIKhjcKpJmgTZp85zyR5xtza58lQshG-fFDlWPh_B9wXzwImHh0Phybc-U7Rc3DhE0y5ecKHxEHqKgLRNR_O5FeN8xxfr2cRnyjoaf5CHx6kiFW-TFE3D-p8yktzd5JQ-md8rKrmwIFnhot7W_gcQ-mTLF6Zyx7AxhcBJSqZ_xrebl4C1yeKzzldieVb_PpDf9t5AZGdVaNjIIA7OUB_u5t-Q
+    Width: 4800
+
+  3.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109658895424560789109">Julien NICOLINI</a>
+    Photo Reference: ATKogpcevKRNCcAEuniZE9R6H7mq83jmnAr1Po0hdjuQAzpjnfdvn76tvyuH1iO6jGhOmbE6tCkNZCa_DwiAj409vjsyEU5tjzE6UdEKYCIDpxSBfuFY0umbD6-qKRgTdI4QO0zSo9-v6jwyyR-NMgoiuCmgQ3xVGrWUett9wK7oLh_YmXM5wGwUg8V_w2CP-10_8wkTaM6PDR80kHpG-0yI1pBulws0tgFfq-WjzESa4ERbLNcfyXJ15I9LVIVfirvmQYO76pKSNU4WP9t_Y0tk3_lSh3uZ-RvKhZ0w7SfyC9mpktIlq3ChPHbWkHH2FfPT37ljkQ_sASaAIyatZbaZvtqh3nQIcOcllVpdo8BLD2eOBGSpwKeFzkfIDMggdUonC7Yx3js-BfvVBYTBP0Cgz0NtdumKgJhNHuSyuGRhKz3vbXlVqTQa261PsMMK2j_7
+    Width: 3024
+
+  4.
+    Height: 4624
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116648705308706408530">Amy Leese</a>
+    Photo Reference: ATKogpeqPsdXZmwJJBktRvXrZilLwQeejYGTC2zatx-mveFwCs3yFl8bmICLAS1WqzdAYlG_sd0ir0VT7NMrJAADnT8iU5bhasheGZ-g_jXEHsUbvHqH501wtECjz0Uj29xGFrfJDXWCyO1bONkJ5Zyz_lAxKtEjBT5roNUv2irSFsNjM732-5hnJzQnVoRxBqFMFwRZ_NN_Fq41zigO7uN4K4OIVvy8VxKAaNrKd-irZ8mD1fi0-0-VMdLhiIm5UQLg5yPtRVSnMswcKDGf0XAps8hRSlknRGIvCLOeqS1qje2z4SgjS1Tp4F7kVtnqdPgDt5cEQCRXVGuWt_iOJjpBOuF4B2SlB3PNXrYVlsGi1s4bzTqorEv1KKiBdm-P0Ll9CRMGTna2mGE-THtITrUHxzCNP5ZREtGwJKMdC3-4UxtDueAdWFP2arDU-a88sOfD
+    Width: 3468
+
+  5.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/101340302379768717429">Saad</a>
+    Photo Reference: ATKogpdlLyi1cRQzUpUqHIyb9o-FvIOa03GP7KFlik5Np2x8R5b3s7QlYdwrtR9hbO6XPnkawhZTwguTVm1n3M6DYYJUyDPQD-Mb_0PiSzmjkJuRcWDVHeCbAuwDlRVYteAvqzKTDKGVpRRFoMrXYE4ajRoAqUT2h-s77gTW443FoZZf9AgYqPoywnxdUq9J0hUMUoYSMW1vIjTrR2VmlqZJnRPrR6SHWvwyzfYkFJbR0QXcmyA--wRxw9ZPwwaBMVLILVB-xoby9QED3LoyRNA-arUWKhXMPRU8nfCuKKnNx7X_YZP7ZrSePi_EtWpOjheVqBgdnC8eKVTeXOsOliJCDgdTvn38c3GatkDWs4cm1gDCQ1Hs4e0JYARCMxdkwvjxCB3kMC9vcmxGrzsbzPo0Vht601x2NO9M1Cian48sUhN4ihU_KpG0vtUdT3CSwg
+    Width: 3024
+
+  6.
+    Height: 4000
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102625805616887739743">تركي alsawa6</a>
+    Photo Reference: ATKogpeuSQdur9penf1ERIg6FD5NsO6RQ_cOyedU96Aa8W1EvplaEYAb_0s9zzUDQVvaHQ37hks-FvpUuC6GYYXSqWH3uDTQ3G95t_LJKMeTwTqY2wA2Jz--rYc6n7FRPPNlHsqmazbsl5sDvgj6FZTIyeiqv9mVg9j8OS5flr8ESrwcNKJiDqDEW4e8b5dgZAr6hlWc3PNKATtNW2LWU5Qy78LlEH4bEcELxMv91xrBVJfM8Gquj9Gm7b2PVU1ZJpxTs0ygg90AmRs-e_D9d2cwQfHEOCDHTXV7veAKybsPHShIYpMMYNypt9GPOW7p0L1__-FE6CFWpKFMF0kLgSYHch7HgG3GL4eudantoyaK_RyEIqaflXxgt7ZVVcX0Xc9rVUgv4z9Pauabi9a976y7niZDeyzparadyI7s4NBwYrdSdcb3
+    Width: 3000
+
+  7.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/102066128928745118248">Restaurant Umayya</a>
+    Photo Reference: ATKogpejBocVw5tcqZ8UBaKAZvELdoyvScD4tBkkSTct3OSjaCeG-QpOTafnh1l1FC9X-imiPjUHmwFP7ZilpDuvkWQeeUnJX6vgSaFRw5Lbg-T5M_Pei1riXpMv3RoZ9CCNBDv12TXmkisVco8KMAIoMuovDpdO_2i_Fc3j7oFTVZqRJ0v32jDlKy17XADDTespQgORfAqSUR6QEhio6E6GpnR6t6sdck5ZXZtqg1pzOgbinCs50aBcQgOyXqA0zJOqGXj5sdsQfMpLZfapZ1x_VJU6kx9i6pca7dz3VNhgCi8T-g
+    Width: 3024
+
+  8.
+    Height: 3024
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100982078482021952763">Poblenc</a>
+    Photo Reference: ATKogpd3XZT4nBcJcIhBVcJ8fqKSGZeuAgPjb_bejzd4upg-1oAM0y2dvu5pV9d2KvV8GitKIO-3lwBaFUawh9mlt2Sapdlql2j3bRvHHCLHJlKng5z-ef6bJ-mkvgEh_PqqX6u3d8mf9WZg5kKnblqKN0SlNQvS938IIJMGW6vRi_eVymVeGgIrkymmHK11Rqi7P8n7tm6ZuAoFX-PalzfeOLcGsXjvAmrRYm05K1HEMRUZLLntSoa7VjO5TalTLqcqbp5-95c0DYymrYRF0W9aAW_xTq5oz9liZ3oRADDwP7IbUVx9v16oo-pFiL5-Gw3bW9K2GBmCH3fvZcAXTderYGBVnoYVszv2ghcjOXS0UCpk3TyEu6bfAbBdW859j0yDx9hB3Ekxe59Cq4iczKvAOYQNsA0y6u4EYfSqXjArzHM
+    Width: 4032
+
+  9.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108030788898170974954">sofia borbeggiani</a>
+    Photo Reference: ATKogpchIbFHVrDQNtJoAuyUawFUfu9Ubet6AshfW6dkUFIRnf43jUOpgbkgbREnLaAjuh9k4FScqGbLk8Z9xGoEKyLx-u3nTTqpb9SorqAO5vP7en4v_K857aGePEGKfNRnyRK0mgzd2GQEfIvxjxF-KjRNv0O_Ft-QCTOlQaLSGfPqZq58GDzU0OLoEwOoAZIbpi4woEiUISyfhti2o1dGja2Ly3hNShln0nLHxRk9zbXQZrzUkiQ0MAu9Pxai-YCA0k_Ooudhd2jjwCaVCcoqZ_7d-aFZXndFdqEdsQOuUF-W8T-dPDcH5JpNE0qIaL3rHKVFneJuBmyfgtYyTI5Mite-NhqrZzAh_lNsrkH82OiQKun4fsaBIWxR-045cw4TXSt21BRPRQO_Dsv60u4sa9bJbXFhpRKhz0QgNCvgUdlY5A
+    Width: 3024
+
+  10.
+    Height: 4624
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116648705308706408530">Amy Leese</a>
+    Photo Reference: ATKogpdtMCUlw4SZp7nWEoQzQhaea9czsPO6nPm_RH4uDpxC3zHr36QqCgFTE7gPISh2u_XVmcEwfriGLaafo4GP6Oh-WeybgpKc2wzZ2DZO6sJSJC37Th5e0XikpaOnw9RkREb2EQkC1WAI8nScAn8RmREa29u_ckIjiE5VaDHSOf2cEi2whUITaBuFt4IW9yygYjFoB2YDlV3J4FAqEjradGcPcgbzGR70PefNn7W5el7P9sCrLzDjp4zEE19B838QxSoEtT2ZcbfyVfqPnseTNvk26grHmPWl8DXuhTcjpsvUQGzSdlJUB3KlMzLpe5ATAS3Nh2rv2EOKLOTd6CyrNHpiWv3qi5cIviEg9FZtddB6GCfGkWjMT3fPdfM4jQ3Kas3NxB4dZRWrzXzIhea4yPloo-IsnTRD08lXcyrldpcNsQ
+    Width: 3468
+
+Place Id: ChIJbUt-yFXSpw0RVedwLSuzaT0
+Plus Code:
+  Compound Code: J85V+5J Casablanca, Morocco
+  Global Code: 8C5JJ85V+5J
+
+Price Level: 3
+Rating: 4.1
+Reservable: true
+Serves Beer: false
+Serves Breakfast: true
+Serves Brunch: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Takeout: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=4425265106895562581>
+User Ratings Total: 1190
+Utc Offset: 60
+Vicinity: 94 Boulevard de la Corniche Phare d'El Hank, Dar-el-Beida
+Website: <http://www.umayya.ma/>
+Wheelchair Accessible Entrance: true

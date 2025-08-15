@@ -1,0 +1,174 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Radisson Hotel Casablanca Gauthier La Citadelle
+Endereço: Angle Boulevard Brahim Roudani, &, Rue Abou Al Faid Al Masri, Casablanca 20320, Morocco
+Telefone: 0520-781000
+Website: <https://www.radissonhotels.com/en-us/hotels/radisson-gauthierlacitadelle-casablanca?cid=a:se+b:gmb+c:emea+i:local+e:rad+d:mea+h:MACSAGAU>
+Google Maps: <https://maps.google.com/?cid=16799561349250992775>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: Angle Boulevard Brahim Roudani
+    Short Name: 
+    Types:
+
+  2.
+    Long Name: &
+    Short Name: &
+    Types:
+      - establishment
+      - point_of_interest
+
+  3.
+    Long Name: Rue Abou Al Faid Al Masri
+    Short Name: Rue Abou Al Faid Al Masri
+    Types:
+      - route
+
+  4.
+    Long Name: Casablanca
+    Short Name: Casablanca
+    Types:
+      - locality
+      - political
+
+  5.
+    Long Name: Prefecture of Casablanca
+    Short Name: Prefecture of Casablanca
+    Types:
+      - administrative_area_level_2
+      - political
+
+  6.
+    Long Name: Casablanca-Settat
+    Short Name: Casablanca-Settat
+    Types:
+      - administrative_area_level_1
+      - political
+
+  7.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  8.
+    Long Name: 20320
+    Short Name: 20320
+    Types:
+      - postal_code
+
+Adr Address: Angle Boulevard Brahim Roudani, &amp;, <span class="street-address">Rue Abou Al Faid Al Masri</span>, <span class="locality">Casablanca</span> <span class="postal-code">20320</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Formatted Address: Angle Boulevard Brahim Roudani, &, Rue Abou Al Faid Al Masri, Casablanca 20320, Morocco
+Formatted Phone Number: 0520-781000
+Geometry:
+  Location:
+    Lat: 33.5880191
+    Lng: -7.627944400000001
+
+  Viewport:
+    Northeast:
+      Lat: 33.5892498302915
+      Lng: -7.626412019708499
+
+    Southwest:
+      Lat: 33.5865518697085
+      Lng: -7.629109980291503
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/lodging-71.png>
+Icon Background Color: #909CE1
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/hotel_pinlet>
+International Phone Number: +212 520-781000
+Name: Radisson Hotel Casablanca Gauthier La Citadelle
+Photos:
+  1.
+    Height: 682
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpdVbWg3ozjpVD6eI1j_onKVE8U94mhatSKqsCknvvFGIeEeqMS-Yu7vhpRbWMtd3kj3gvJZF7W5fnU54901d9bz1dS2ohySCqjR2BaGTv8Ba4uFP8yybUllVl_5WwzvI6UZxfMOAloB4W0OQYl6d73Zp6gcDO3okzuPo4IVfG4lfjUqxAHwnbfMIQdAx9j8zDWmAu6NWXWx7Kdg7kBRet2YVza7YYLDgrrb3LPgf70Z9yj5eJ-3t9rdPCDuLmuSgFzExsG3TfosU1glphkbS_8xKw6M0VEXUXru1q1_DI8h3g
+    Width: 1023
+
+  2.
+    Height: 682
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpffRHkAy88YFnR4rcSWwPZ5TiPkOq7xaMWgh8UjhrGnfoCFBF7UWidcSxbeGC3CgEvqxjx3IZ-Nhc4SUMwhLaoNP0dNNB7K43AEKUUOd-VggcpzJ4RrptCl_tOYtJYMmy61AvslcAAybpO7Ohg5SFGei36VNn5te9o4z4ewoUybAXe6oyWzcLZ-p0puNwtoohfT-LXE7NfYS3_KkAsSqA74y8j5pvXvCM7po8dvXZ8_EqJRu8ZXSqeltjJVKdYrAW50NNxJSh5uKpEO7DTAaAAbGXt4iNjP_RdmY2bmWME10Q
+    Width: 1023
+
+  3.
+    Height: 3200
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpca5NsO1HkCx1jiKhFcQWbl0WHErrS6koqPyS-DepthWqeb2EmroK1XS6JnjYm5aFx2DtxKFDQl-Cq1U9vX5vjBlW4ARMu-umaq3A4__AfzTdyxPLH0-t1ImS4Gh9PXHCyTSvai3zjnxvHcSuwclVETfje3UKJoeyngOqACjTorMpbadxrJWoE8ALXAzyq6HR2jMGPSySySAQ6Jk5f-mMc0bkCObbNfPuTaOpr_Vsa34ACfYKX7bq10soLkYrr8IYAqVPLt7uMvpzRyYasyrcvuIGvJ00g7aN8mVCAJlX69_g
+    Width: 4800
+
+  4.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/116917435294334938229">Aboudi Ghazal</a>
+    Photo Reference: ATKogpeHO8CN41CkhEMor-lb2HiaApjm0o9Vcr5Mu7R1OrmEqrWsUx9RAeNH2yaIxodLgsvW3oKZ33lL49D1gqwlneXdpjBsxiPPM9iSnoVFR2qhvFz3c4RHLNqkpTOw34LpaoYt9c-Z4L4W5Asu1m1ndHIBaprdyqGCrv6BLOT_oSA6NI1-SLRf9a0G_UedazrdGLbkXKfa-tWTtHvfq_QG7PYkG97AJlvoqKkh_4wXxkvI8HUSU8zdJFx3wRSQDY1mjnhDCIgq5k4fp3MH9eYfq_Z9k2bf608cHs6odFExSLjqc8XI4-bWIeAxmn01TEtyNVp0a3BhUF0wlXDvIQqoAoCv3HQ0zez2QDukeOte0-8No4fuWOVXKZMfhmuqWYh04EvJz0UuDKo5eMfR-YWL8Eo25knapT81giFsqto8rl9Jrulf
+    Width: 3600
+
+  5.
+    Height: 682
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpcSLUbkq54EmiHAacarwSkMuezg9AyXEPKmPOiI48ZTS0qLJnguTv9aUBJmI5nfzbLa-8fr2uA8YRagKU2EnNAkfxYAD9GrBYz3kMWTgLMv3f12cl4ZX-N2Bf_ScsMLLd1esp_Sv4p_c3nq70hrYrsecbAVJdvvhbKppdlarDkae8NcsWzEuu-wEu_OiOScn9NFSlvT9h1kmpQhGA1YYqrZoG1qb9o_cwpCgueqc0qaZYjNhcNKXEc3XYMB8GKMsoLHktjzx7lT1QR1feYb6j-0Rlhz_oUdUwWVInzLj9QeRw
+    Width: 1023
+
+  6.
+    Height: 1800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpdimS-vUV2J0pNEGedUSsH9TzlbA8Rw8VeYhQ5NNEfduNOi3teIOKd21jJX9-gHQrawEo2WorTO4ZClT2XoPiJ8fmWlKFBhsRVAXiBxFFpLUiacdRy7_rqpmKrgVdh8YXm2_sdv7a8qAvB5fHcvJuwslcwBbi-HWql5p5tXxcLuo3XwVYQ8dW9_zNBmCoX42gICeVQ0SrNFwROid6ngdJscY2Cr8yte__R5Byx2G2F25j6Tk_aQHILsMGlBzo-lNwsJwUtuRKE4hu7-eNk5OvRC_srQEejdSGr3KGFkDO4Kyw
+    Width: 1200
+
+  7.
+    Height: 681
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpdFbCEWaoKRagjF7y-MmMxF_92F1CdQ5vySR_642DUxCC4vIyki3VjKlAzLAcXl2inNFyoI2onpb4GS0rA7bYB-jmSdtxRq-6mSqa8jfvonVYKNGZnOJzGcBw58ceaviOwAUG8u3ZnFCEReq4y9XdkTIY0ynalBS1Gwa8cuK27y-30gkAB0BYkv4s7ua5pdeVBw6HKiHeyf5NeNS1oKnru05h2CJ4wwDfnaBYaAeDBNnuIIIpGL5lUc46TjHzDmi5mZwoMmpo0Ir131ONnRx1_mmXFR3SZ4Wza8H8l3O8Nzqg
+    Width: 1023
+
+  8.
+    Height: 682
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpfUCXPZ29k-EuKfGPb3AJEEFZMrOlWDyy8x546ZAh5sk7-xRCjZz1KBiPTu7Imc0CUwoRHKQCl8M-ZpuSh8anoLNUGo5eWouheUVFeSuqC57CEubBtVBxd3SP8YQQhuS-A9JI8TU53JicVXYJlmz0J5wr6O7Iw1W_1YIjN6kTNdTR9BFlifQFIm8xH1SgDtemecBJ3Lurg-9iZL5sdST4xQSRs5trTst1pkrEZPn_WkuXtnOE97XWJjbKRLE4Gz71znk6lsM0FpcxEkIzKlKfNyp6Ibyc_9jkfCm5VliPcBkQ
+    Width: 1023
+
+  9.
+    Height: 682
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpdksgo5rkCBHTB4jO1nHlxlC191byrlCU2gMAGAg_Lm-cPzr4QeqhfS0FsUfi9plrzO6NeIa8htqcr_kCH8-UXzMPPwePKJVvnsxZMcWXDjYzX-mOgJTId11BT08hQqQKSffq2snLA1YQ8VoDC2qOxCYDov0tebmJ-EuaF5vUomaTpOBoOWNSX6F1s3qxJQGH9UHXC3zSls_uNHbBUXkpyzsqlj_Mt4-HM-OrhBcceyROMfI38T6_7eNIhx106oXd_7uYy6YRfF88T0FEepCDfhIm6vQ-wrsOh-fv6IYVbN4g
+    Width: 1023
+
+  10.
+    Height: 677
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/107393987115440480000">Radisson Hotel Casablanca Gauthier La Citadelle</a>
+    Photo Reference: ATKogpfxNUNwKJVMq7PAsjaAGyW_qJDJy1W99F1gpyWpy7jE68zziu4zVPD2RuZels9zfhfe9ldgNEGFxfdm0V5u8rrmwxiAWy0WWWyGwlrdmZDIhfW8Y9l47C0RdT8Sudu3dsTkUZm0rVk0-Ww-_e6C8wRzbiZNm1Q-1csWb72wHRfu6QLL7Cm4KZlG6AYZOkvgZ7i9zcaZIdD2ajk-0A7cASbVXWX_yULOxHxBBh9skDpTc2K1MTZqXmV-xNbYBuqElwLGjNCCrhvxVwZcYK1an3MeOG6lpKEwsliLrVmILmUvvg
+    Width: 1023
+
+Place Id: ChIJhT2XXQfTpw0Rh8p8DAoIJOk
+Plus Code:
+  Compound Code: H9QC+6R Casablanca, Morocco
+  Global Code: 8C5JH9QC+6R
+
+Rating: 4.5
+Types:
+  - establishment
+  - lodging
+  - point_of_interest
+Url: <https://maps.google.com/?cid=16799561349250992775>
+User Ratings Total: 300
+Utc Offset: 60
+Vicinity: &, Angle Boulevard Brahim Roudani, Rue Abou Al Faid Al Masri, Casablanca
+Website: <https://www.radissonhotels.com/en-us/hotels/radisson-gauthierlacitadelle-casablanca?cid=a:se+b:gmb+c:emea+i:local+e:rad+d:mea+h:MACSAGAU>
+Wheelchair Accessible Entrance: true

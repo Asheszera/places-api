@@ -1,0 +1,258 @@
+📍 RELATÓRIO COMPLETO DO LOCAL
+
+Nome: Mizaan
+Endereço: 255 Av. Mohammed V, Marrakech 40000, Morocco
+Telefone: 05244-39560
+Website: <https://www.mizaan-marrakech.com/>
+Google Maps: <https://maps.google.com/?cid=5725060395519975098>
+
+🧾 DADOS DETALHADOS:
+Address Components:
+  1.
+    Long Name: 255
+    Short Name: 255
+    Types:
+      - street_number
+
+  2.
+    Long Name: Avenue Mohammed V
+    Short Name: Av. Mohammed V
+    Types:
+      - route
+
+  3.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - locality
+      - political
+
+  4.
+    Long Name: Marrakech
+    Short Name: Marrakech
+    Types:
+      - administrative_area_level_2
+      - political
+
+  5.
+    Long Name: Marrakech-Safi
+    Short Name: Marrakech-Safi
+    Types:
+      - administrative_area_level_1
+      - political
+
+  6.
+    Long Name: Morocco
+    Short Name: MA
+    Types:
+      - country
+      - political
+
+  7.
+    Long Name: 40000
+    Short Name: 40000
+    Types:
+      - postal_code
+
+Adr Address: <span class="street-address">255 Av. Mohammed V</span>, <span class="locality">Marrakech</span> <span class="postal-code">40000</span>, <span class="country-name">Morocco</span>
+Business Status: OPERATIONAL
+Curbside Pickup: false
+Delivery: false
+Dine In: true
+Formatted Address: 255 Av. Mohammed V, Marrakech 40000, Morocco
+Formatted Phone Number: 05244-39560
+Geometry:
+  Location:
+    Lat: 31.63024699999999
+    Lng: -8.0047078
+
+  Viewport:
+    Northeast:
+      Lat: 31.6316822802915
+      Lng: -8.0032930697085
+
+    Southwest:
+      Lat: 31.6289843197085
+      Lng: -8.005991030291504
+
+
+
+Icon: <https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png>
+Icon Background Color: #FF9E67
+Icon Mask Base Uri: <https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet>
+International Phone Number: +212 5244-39560
+Name: Mizaan
+Opening Hours:
+  Open Now: true
+  Periods:
+    1.
+      Close:
+        Day: 1
+        Time: 0000
+
+      Open:
+        Day: 0
+        Time: 1200
+
+
+    2.
+      Close:
+        Day: 2
+        Time: 0000
+
+      Open:
+        Day: 1
+        Time: 1200
+
+
+    3.
+      Close:
+        Day: 3
+        Time: 0000
+
+      Open:
+        Day: 2
+        Time: 1200
+
+
+    4.
+      Close:
+        Day: 4
+        Time: 0000
+
+      Open:
+        Day: 3
+        Time: 1200
+
+
+    5.
+      Close:
+        Day: 5
+        Time: 0100
+
+      Open:
+        Day: 4
+        Time: 1200
+
+
+    6.
+      Close:
+        Day: 6
+        Time: 0100
+
+      Open:
+        Day: 5
+        Time: 1200
+
+
+    7.
+      Close:
+        Day: 0
+        Time: 0100
+
+      Open:
+        Day: 6
+        Time: 1200
+
+
+  Weekday Text:
+    - Monday: 12:00 PM – 12:00 AM
+    - Tuesday: 12:00 PM – 12:00 AM
+    - Wednesday: 12:00 PM – 12:00 AM
+    - Thursday: 12:00 PM – 1:00 AM
+    - Friday: 12:00 PM – 1:00 AM
+    - Saturday: 12:00 PM – 1:00 AM
+    - Sunday: 12:00 PM – 12:00 AM
+
+Photos:
+  1.
+    Height: 589
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109926902671270325081">Mizaan</a>
+    Photo Reference: ATKogpfWC_RCtsj60kWRgNQ2fvOrNCSg8WpQDT9SR0P4OYi9alI4pnOo4op-C1tYRgXiUvD2ABZgA0OwWlYZCbZZ65eDrY_8kvINDsIO4RjvSMrHrMYBCeRFrp2pwJupm8SMEEhtirJY9UoK_rjaYZRrBoPnKHphNB-FUkdC-7M_JelGNYfzHPP6s_FhrTNDZx5Aa1B7izfOa8ob_BpNpenMGoj_QZi4wNKMFW2oeXU9zp4gmkjDoI_T70wrPAQdiVzxiJeN3jIbM46Uo6seItRNSy0_Ndh4YXLW7Pd3C51Yeh7g6Q
+    Width: 1024
+
+  2.
+    Height: 4800
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100998019228758297817">Izabela Piotrowiak</a>
+    Photo Reference: ATKogpfQEa3Q_81vcdOySkOXVnS77Dsg3eKn5iGVQHgaiytSrBZ1PB_B9hSpHuwl-CAJYFsJ-3S8PbjbzHp_fBj-4wB7Gf1osXo6UtU_U6QbwBw0FM8WyBAeGFgls743p-e16_BVrtoqDZ368MoMW5-v41t67asp19MkkTO74J6NKNaaKdafjX9UMelpXrrvXqCHFnVgXrOvbWnq-QSJM54lwazP3lB0u3gHNsAeHBV-M41QhBt2s597LX0fp6T9J85hyevSJ7ifXr6qgWWGHg0XE2TSq0LgJqk-DzoCQhg3zxNZWYCNmHGbRVq6cILURJ6fH7gKz6UIjhEajXgDbNa7SRrcXas_64ks5KyEKdx0WZfwnUOvhjyL6rS81LfIT3LQcWsrHHLK_HXIyXw3kFtcGDH0KttzkzdnwUUP7Bi0j19wy-cfI8wHwBo0_1bYuuEm
+    Width: 3600
+
+  3.
+    Height: 1218
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109926902671270325081">Mizaan</a>
+    Photo Reference: ATKogpf6iMeIlI_utdesst9eNTuVZ5TnbpYDDIMXqeifyglf4QtGWNs0BKTt-rONpxZzFJFzLzXZQbM4ug7Sg5fK8Sbb19wTwadvqoNuiemDUhk2B9qC2NG4r7qfNAY2kXGr4DY4F1INU1W-6jC7cIannQceX4W31xu-0udMRa-VwcXo-ubtkatRxD07A_7nhsLWxAw329eKxVq2x8MKCUHu9v-40sjtZEJ52BSUxKg1QYBNkBwhJC9g8IeJ-Yu7td7IVqa2-bXpsjGx1Wy9idPe3syac0yLzvCgfX3fc3LjTFmgrg
+    Width: 1024
+
+  4.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/113459730949798264814">Michelle McLennan</a>
+    Photo Reference: ATKogpeS1rxGwnc896FO6BOJ9wRUrqZO6P7D9hzm_5A9cum5g0wAihLL6YnXEcOno525iKjaYfJ0a4KUFiyEiRvRPWEbxUnukadErlV1rF3Stv0vUWVNyVPPZN7Pq35PzSu65tq0hQRVx8EalbnEGdhbpXM_vqgtx4Hs6zOYCptJ2bLz_zDqbC8LbuMlV9ptSUPPl8hFF9x3W-3wEe_G5jmRBldI8Hh2G-29BuAG29RDZu577SBNJSYnDAvf_GLUI_VtAOIqfdCq1LYILwqrpFOy0gq-sWTbH8XLV5V4K9bEyH2JquY7GwL-TM1vK-a3x-Wxlh_JHCa6KafsKo1iqt1r8BKVnZfZf1UfH7eBc_iesCF0n6RsQnOD11yarTNGhjwbVftBQqVAkPvohMCJOwCQe8jSzUAl995m3olqlONc9IfCKfXeUgnyHlYSKFYz74M9
+    Width: 4800
+
+  5.
+    Height: 1582
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/104214129206297451442">E</a>
+    Photo Reference: ATKogpcquokbKiu2eEgqJO56Yqx5A32ZZSPY5LzBWvDVQHw-Bia6m1qHvWX4rYiPxHmSqb_KNxwQI8ZMTanBPItl8Fpx5rO1ZU-Z6ha8aY-yhvS-WL8-9fz0NGCOr7kG1RiQESjzsMvQj5zwaJReW9Vl-izvb99jqHq1Kz7v45dPH-uNoXHDv2p0b8MIoJ2qQfF_0IRUd-itnx3IaFL-hH1KYpc2YW2S0yPWMlkbrjZcBZ4jQPeuaWvQFiueTM5-5qgvSOVkITVJLQca_q-Gf6YZm9fLmFc6Hl_a_3YsCjuqdozFTXnfowOW53iEGuO7PUfY9-0rvVOLw3YkHRQk2BmcBaEjKQ9kG5hvfINkWO6nzfJHOXcpA3weymKgGRXcTlu5PFQq934ClHFuuZWkBsHJ_wxgGG8sGYkcvGaHfKVnCD6O61uKHXxgtLm2xqwzEZgj
+    Width: 1291
+
+  6.
+    Height: 4032
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/100172822349199966408">martin ansbro</a>
+    Photo Reference: ATKogpen6kXg7axQBmWZFiGSsCn0XNhuPP4cmwHZjIMDSMKjZJSWTxPGORklK6EMZ6nXTxpB-OfEb3Y8muOzKQlDUPxegMwPa7HEe3wqBrDV0lt6nNnazCYlIm10Te2pXqOwO6iYyRDNo6Phecw44YTIQ4cg-QKdJn7sUe6bxB9G_ubsvnsMLlq6T6l5IQMtEpz43_YrvENG6TskPNL5y7wnmTItgFusrs_u-qSYllgK3r2PmujIi4UUNOtoXowDaprIPHfG8PblxmFjD8e4K-J-Bo-8TX_kznRyKIA1fw_bO8rXnPjkIjFQNxNWI5YFeNbA14S1C9Mrey0PTmSd3Jom0DZwWbsPc7H4tPwfcWCeXiMxg0q1cCVPC3azKz_vDQJiYERR86ieyXUjK3IFPfRO5hn9iqFTQPDjFGtAfe6KlXiq5h2v
+    Width: 3024
+
+  7.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109148936395990932221">François Durupt</a>
+    Photo Reference: ATKogpfeMBr9WCeUExtZC7uOr2nWYKG2O_cq27dBLXtBG_IJ1t6vSLpUU1hoOyYh4RCZInjnyKJ2HlZnMoyFZmU48-9848l8neCh1x0fgnBmTiSuwyZMOrIevZyQkMzSRxnts8Zw164-vU6-1T3s5XeascSoX5pZ1qHA0Ry7lnh4BehdZe1GNL_9qGOHGFfPQnsH299zpQGnU2B1IEu9Knav5EQKygygY1bO5MLTLysWQ6_PTzYCkTh0alUVeXVbhMDpeP6lJBZkJlVEUqI169LLqQd3_NxjlACG9PSDjmD4ZWrHHuRLdHivDSrZCGyJODrGdGuxJ-0PfvqRjJYzHbLzIC_307XeRoQmiohFHY2HbUKyR2JqRHQirrUl7-bp6TydXKrxRusiUIFQS4_l_uhXELVrEo9mz0OzXj8QMGh4CMnLkw
+    Width: 4800
+
+  8.
+    Height: 4013
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/105715152719457975257">Janett Anastasia</a>
+    Photo Reference: ATKogpci6PupCdA-OT6AAOFAVcmY93uiY4qHS7uVxy8TDas13pNehDTziVvMBVXmCcKfIuenrTqRCWLNBb--CBo2GPLxTexJTB8A8g2SBmfKgzvWEG-N_kH7hIkhO3O_D4CHAuO7dx3qo1SVU_1SlfTL9QQLJ6ptCkfBe_D5rZwuv4GcdE4Xp76nqPwpkzP08oVXBQC-jYLFxO1YVY5L9EzZ7FoGe7-NtGlNzmatc5F4qa1Tb0XTUM2LrR7tiCHbpzqCJ6XZA5s2luAOI55pX0yJ8O8R66hnUlqQ62VJjeSlSMRNki4BVlRXYu5TPQsrDPXZPTVnJg_EtaRcqnEePe46V1zGp_g2wuxLaC4bfZjPDNcHRPVVvKPsmDzCtLw4kkPQhYqfnd33nb5TxmJDwU3PQk7HHtlpcoUy51tFrE1MPLgZ7A
+    Width: 3010
+
+  9.
+    Height: 3600
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/109148936395990932221">François Durupt</a>
+    Photo Reference: ATKogpeu9Pz_lqgkJt_WfG9YWEMX1m3Yy-SqceMtKd9o8RlmNqUnWgsWmGSkjMunziN8xTlMj2fwMru3JQ554wy5bgsC6OmBmOv7PqBESv_g_w-PmX0r3JzB4-I_xUM35s_-9oJeo0AJMUaqpJQhfvx8OTTlyoJ0YNVjQ2opVLYClIDPy62s91FMt_fAHqzu-4CZq4o6Isa2Da1UFYy6bfdtvB9b9xejtN3O_nfsjc6Kx0Gt7XutINxl015TeVQ8M0pX82iS10VSTbK5_KuTkrBH0bknZ6MOLlmGZNCAWxoRaWyHslS0ohpcIQxhJ9udj5xZd8Lq06PYbbYLxYPW9BWbrrGLpXgwyNnGKiabuUsbGcEws7uhbnPNbZ9KoxJzW1wYKfVrjsXbKkAGA7Pt92yXV7oX48Z6R09hFEblkmxaVzBtHBDQ
+    Width: 4800
+
+  10.
+    Height: 3072
+    Html Attributions:
+      - <a href="https://maps.google.com/maps/contrib/108831231646450143656">Justin Wagner</a>
+    Photo Reference: ATKogpc5CNwh6fWCUutSzFkqFu9xmU6oa4YwWGmcUFvk1PT0HlhEIV0elt0QxbDPpt3D5YwDtvodgX9MxVpqcP6fX24BepFPXLZ_YAjA2dQl09n70KvInGU4SUBg0Xot7zUoEAwTxYnhRFwjKNm5ZYjXjq2TYCyUfdGQcnsO269J78Kyali4EMWBQDsOhj9qAiD3-5HShc-XjgjibSgbmGVuIk_9oGsIP8jlnD5Hg7fB4DgdLZYeOch64m4XcFNA5Pf2tpmt4-5QeXnc1Gw6gRksBFloCuXcA1iWUqvGl5aLwfXsRBiVjn43T0-sgEqy01ZlhrNm0GpcPJE1ULNOcLPzu5GVaSHghhlb1m9v86hU28eCPxyXNGLuYEs-OS2g2QS5VdF9AVrA9fyYHM_zPRR2nHT7RNoe3RR8tdEAtDGl_V6Sndls
+    Width: 4080
+
+Place Id: ChIJWW2i3xrvrw0Ruh6g2BiAc08
+Plus Code:
+  Compound Code: JXJW+34 Marrakesh, Morocco
+  Global Code: 8C3HJXJW+34
+
+Rating: 4.7
+Reservable: true
+Serves Dinner: true
+Serves Lunch: true
+Serves Vegetarian Food: true
+Types:
+  - establishment
+  - food
+  - point_of_interest
+  - restaurant
+Url: <https://maps.google.com/?cid=5725060395519975098>
+User Ratings Total: 795
+Utc Offset: 60
+Vicinity: 255 Av. Mohammed V, Marrakech
+Website: <https://www.mizaan-marrakech.com/>
+Wheelchair Accessible Entrance: true
